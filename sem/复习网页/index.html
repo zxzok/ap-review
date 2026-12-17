@@ -64,6 +64,17 @@ ul.plain li{margin:5px 0}
 details.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px}
 details.qa summary{cursor:pointer;font-weight:600}
 details.qa p{margin:8px 0 2px;color:#2f353c}
+.walk{display:flex;flex-direction:column;gap:8px}
+.q .wt{display:block;font-weight:700;margin:0 0 5px}
+.q .why b{color:var(--ink);font-weight:600}
+.q .why p{margin:4px 0 0}
+.evid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.evid .card .ev{font-weight:600;margin:2px 0 6px}
+.evid .card p{font-size:14.5px;margin:4px 0 0}
+.evid .card p b{color:var(--accent)}
+.ctx{font-size:15.5px;line-height:1.55}
+details.qa .qtext{color:var(--muted);font-size:13.5px;margin:6px 0 0}
+.newtag{font-size:11px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--accent);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:2px}
 .terms dt{font-weight:700} .terms dd{margin:0 0 8px;color:#2f353c}
 /* reading two-pane */
 .reading{display:grid;grid-template-columns:minmax(0,1fr) minmax(380px,46%);gap:26px;align-items:start}
@@ -197,7 +208,8 @@ function overview(){
 }
 
 /* ---------- Reading ---------- */
-let viewer = {id:null, pg:null, quote:null};
+let viewer = {id:null, pg:null, hl:null};
+const pgLabel = (r, page) => { const i = r.imgs.find(x=>x.pg===page) || r.imgs[0]; return i.book==="NYT" ? "page "+i.pg : "p. "+i.book; };
 function reading(id){
   const r = R[id];
   const idx = D.readings.indexOf(r);
@@ -210,17 +222,30 @@ function reading(id){
    <div><span class="pill">${esc(r.genre)}</span><span class="pill ${/MISSING/i.test(r.assigned)?"warn":""}">${esc(r.assigned)}</span></div>
    <div class="big">${esc(r.big)}</div>
    <h2>Thesis</h2><div class="card thesis">${esc(r.thesis)}</div>
+   ${r.context?`<h2>Background<span class="newtag">NEW</span></h2><div class="card ctx">${esc(r.context)}</div>`:""}
    <h2>Summary</h2><div class="card"><ol class="sum">${r.summary.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>
+   ${r.walk?`<h2>Section-by-section guide — click a section to see it on the page<span class="newtag">NEW</span></h2>
+   <div class="walk">${r.walk.map((w,i)=>`<button class="q" data-w="${i}"><span class="pg">${pgLabel(r,w.page)}</span><span class="wt">${i+1}. ${esc(w.title)}</span><blockquote>${esc(w.anchor)}</blockquote><div class="why"><p><b>What it says:</b> ${esc(w.says)}</p><p><b>What it does:</b> ${esc(w.does)}</p></div></button>`).join("")}</div>`:""}
    <h2>Key quotes — click to see it on the page</h2>
-   <div class="quotes">${r.quotes.map((q,i)=>`<button class="q" data-q="${i}"><span class="pg">${r.imgs.find(x=>x.pg===q.page).book==="NYT"?"page "+q.page:"p. "+r.imgs.find(x=>x.pg===q.page).book}</span><blockquote>${esc(q.q)}</blockquote><div class="why">${esc(q.why)}</div></button>`).join("")}</div>
+   <div class="quotes">${r.quotes.map((q,i)=>`<button class="q" data-q="${i}"><span class="pg">${pgLabel(r,q.page)}</span><blockquote>${esc(q.q)}</blockquote><div class="why">${esc(q.why)}</div></button>`).join("")}</div>
    <h2>SOAPSTone</h2><div class="soap">${Object.entries(r.soap).map(([k,v])=>`<div class="card"><b>${k}</b>${esc(v)}</div>`).join("")}</div>
    <h2>How the argument works</h2><div class="card"><ul class="plain">${r.moves.map(m=>`<li>${esc(m)}</li>`).join("")}</ul></div>
+   ${r.evidence?`<h2>Evidence check — what it proves and how strong it is<span class="newtag">NEW</span></h2>
+   <div class="evid">${r.evidence.map(e=>`<div class="card"><span class="pill">${esc(e.type)}</span><div class="ev">${esc(e.ev)}</div><p><b>Supports:</b> ${esc(e.use)}</p><p><b>Verdict:</b> ${esc(e.eval)}</p></div>`).join("")}</div>`:""}
    <h2>Evaluate it</h2><div class="two"><div class="card good"><h3>Strengths</h3><ul class="plain">${r.strengths.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>
      <div class="card bad"><h3>Weaknesses / counterarguments</h3><ul class="plain">${r.weaknesses.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div></div>
+   ${r.assume?`<h2>Hidden assumptions<span class="newtag">NEW</span></h2><div class="card"><ul class="plain">${r.assume.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`:""}
+   ${r.objections?`<h2>Strongest objections — and the reply<span class="newtag">NEW</span></h2><div class="two">${r.objections.map(o=>`<div class="card"><h3>Objection</h3><p>${esc(o.obj)}</p><h3>Reply</h3><p>${esc(o.reply)}</p></div>`).join("")}</div>`:""}
    <h2>Connections</h2><div class="links">${r.links.map(l=>{
        const tgt = l.to==="films" ? {href:"#/films", name:"Films"} : {href:"#/r/"+l.to, name:short(R[l.to])};
        return `<a href="${tgt.href}"><b>→ ${esc(tgt.name)}</b><span>${esc(l.note)}</span></a>`;}).join("")}</div>
    <h2>Likely test questions (tap to check)</h2>${r.exam.map(e=>`<details class="qa"><summary>${esc(e.q)}</summary><p>${esc(e.a)}</p></details>`).join("")}
+   ${r.model?`<h2>Model EOC Part A answers — try first, then tap<span class="newtag">NEW</span></h2>${[
+     ["q1","Q1 · Argument / thesis","Identify the author's argument, main idea, or thesis."],
+     ["q2","Q2 · Line of reasoning","Explain the author's line of reasoning by identifying the claims used to build the argument and the connections between them."],
+     ["q3","Q3 · Evidence","Evaluate the effectiveness of the evidence the author uses to support the claims made in the argument."]
+   ].map(([k,t,full])=>`<details class="qa"><summary>${t}</summary><div class="qtext">${full}</div><p>${esc(r.model[k])}</p></details>`).join("")}`:""}
+   ${r.essay?`<h2>Essay thesis ideas (EOC Part B)<span class="newtag">NEW</span></h2><div class="card"><ul class="plain">${r.essay.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`:""}
    ${r.terms.length?`<h2>Key terms</h2><dl class="card terms">${r.terms.map(t=>`<dt>${esc(t[0])}</dt><dd>${esc(t[1])}</dd>`).join("")}</dl>`:""}
    <div class="qnav" style="margin-top:28px">${prev?`<a class="btn ghost" href="#/r/${prev.id}">← ${esc(short(prev))}</a>`:""}<span style="flex:1"></span>${next?`<a class="btn" href="#/r/${next.id}">${esc(short(next))} →</a>`:`<a class="btn" href="#/quiz">Quiz yourself →</a>`}</div>
   </div>
@@ -231,7 +256,7 @@ function reading(id){
 function drawViewer(){
   const r = R[viewer.id]; const v = document.getElementById("viewer"); if(!v) return;
   const cur = r.imgs.find(i=>i.pg===viewer.pg) || r.imgs[0];
-  const q = viewer.quote!=null ? r.quotes[viewer.quote] : null;
+  const q = viewer.hl;
   const boxes = (q && q.page===cur.pg) ? q.boxes : [];
   const label = i => i.book==="NYT" ? "page " + i.pg : "p. " + i.book;
   v.innerHTML = `<div class="vbar">
@@ -256,12 +281,12 @@ function drawViewer(){
 }
 
 function bindReading(id){
-  viewer = {id, pg: R[id].quotes[0].page, quote: null};
-  const first = R[id].imgs[0].pg; viewer.pg = first;
+  viewer = {id, pg: R[id].imgs[0].pg, hl: null};
   drawViewer();
   document.querySelectorAll(".q").forEach(b=>b.onclick=()=>{
     document.querySelectorAll(".q").forEach(x=>x.classList.remove("on")); b.classList.add("on");
-    viewer.quote = +b.dataset.q; viewer.pg = R[id].quotes[viewer.quote].page; drawViewer();
+    viewer.hl = b.dataset.w!=null ? R[id].walk[+b.dataset.w] : R[id].quotes[+b.dataset.q];
+    viewer.pg = viewer.hl.page; drawViewer();
     document.getElementById("viewer").classList.add("open");
   });
 }

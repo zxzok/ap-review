@@ -2091,6 +2091,255 @@ window.DATA = {
 "Adding to the pie vs. taking a bigger slice."
 ]
 ],
+"context": "Joseph Stiglitz is an American economist who shared the 2001 Nobel Memorial Prize in Economics, chaired President Clinton’s Council of Economic Advisers, and served as chief economist of the World Bank, so he writes as both a theorist and a former policymaker. This reading is chapter 2 of The Price of Inequality (2012), written in the wake of the 2008 financial crisis and the Great Recession, when millions of Americans lost jobs and homes while government bailouts rescued the big banks. In 2011 Stiglitz had published the Vanity Fair essay “Of the 1%, by the 1%, for the 1%,” and that fall the Occupy Wall Street protests made “the 1 percent” a household phrase. The book’s larger claim is that inequality is a policy choice that also damages the economy and democracy. The textbook excerpt has cuts (marked by ellipses), so a few references, like “We’ve already commented on financiers,” point to passages you did not read.",
+"walk": [
+{
+"pg": 2,
+"title": "Inequality was made, not natural",
+"anchor": "American inequality didn't just happen. It was created. Market forces played a role",
+"says": "Stiglitz opens with his thesis: America’s inequality is the product of choices, not fate. Markets matter, but government policy shapes market forces, and government can move money “from the top to the bottom and the middle, or vice versa.” He warns that the forces behind inequality are “self-reinforcing,” so it will probably get worse.",
+"does": "Thesis plus a quick proof by contrast: since “economic laws are universal” but extreme inequality is “a distinctly American ‘achievement,’” something besides economics must explain it. The ironic “achievement” sets the critical tone, and the point that inequality is not “predestined” supplies the hope that justifies the whole book.",
+"page": 2,
+"boxes": [
+[
+0.1588,
+0.1508,
+0.6649,
+0.0428
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Unusual, and unusually fast",
+"anchor": "America's current level of inequality is unusual. Compared with other countries",
+"says": "U.S. inequality is unusually large compared with other countries and with America’s own past, and it is growing so fast that watching it is no longer “like watching grass grow.” Even the recession broke the normal pattern: profits usually fall faster than wages in a downturn, but this time the wage share fell while many firms stayed profitable. So the cure must have three parts: rein in the top, strengthen the middle, help the bottom.",
+"does": "Frames the problem as an anomaly that demands explanation. The recession detail is his first sign that ordinary market forces are not the whole story, and the three-part program previews his policy goal, which he says requires first understanding the causes.",
+"page": 2,
+"boxes": [
+[
+0.1801,
+0.3981,
+0.6512,
+0.032
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Old excuses: God and force",
+"anchor": "The concentration of economic and political power was in many ways more extreme",
+"says": "Inequality itself is old. In precapitalist Europe it was justified by divine right; before that it rested on raw military power, summed up by Thucydides: “the strong do what they can and the weak suffer what they must.” The powerful always used power to protect their position and to “shape thinking” so that otherwise “odious” income gaps seemed acceptable.",
+"does": "A historical move that plants the chapter’s key idea: inequality is held in place by power plus a justifying story. That primes readers to treat the modern justification, which comes next, with suspicion.",
+"page": 2,
+"boxes": [
+[
+0.1629,
+0.6797,
+0.6817,
+0.0374
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "The modern excuse: you earn your contribution",
+"anchor": "those with higher productivities earned higher incomes that reflected their greater contribution to society",
+"says": "Once the Renaissance and Enlightenment stressed individual dignity, and critics like Marx talked about exploitation, a new defense of inequality was needed: “marginal productivity theory.” Competitive markets supposedly pay each person according to their contribution, with technology deciding which skills are valuable (physical strength in a farm economy, brainpower in a high-tech one).",
+"does": "He states the opposing view fairly before attacking it. This is the counterargument the chapter is built to refute, and the inventors-versus-billionaires section at the end circles back to knock it down.",
+"page": 3,
+"boxes": [
+[
+0.7804,
+0.2862,
+0.0529,
+0.0437
+],
+[
+0.146,
+0.3066,
+0.6872,
+0.0432
+],
+[
+0.1459,
+0.3279,
+0.1825,
+0.0405
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Government writes the rules",
+"anchor": "Inequality is the result of political forces as much as of economic ones.",
+"says": "Technology and scarcity matter, but government sets “the rules of the game”: what counts as fair competition, who gets paid in a bankruptcy, what is fraud. It also gives away resources, redistributes through taxes and spending, and shapes the next generation’s “endowments” through inheritance taxes and free public education. Where it fails to enforce competition or good corporate governance, monopoly profits and outsize CEO pay follow.",
+"does": "The pivot of the argument: it turns “the market decides” into “the rules decide,” and rules are political. His point that many small decisions favoring the top add up to a “very significant” effect explains how inequality can grow without any single dramatic act.",
+"page": 3,
+"boxes": [
+[
+0.395,
+0.5217,
+0.4475,
+0.0275
+],
+[
+0.1408,
+0.5444,
+0.1731,
+0.0246
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "Rent seeking: taking, not making",
+"anchor": "they call them rent seeking, getting income not as a reward to creating wealth",
+"says": "Because the political system gives “inordinate power” to those at the top, they use it to limit redistribution and tilt the rules in their favor. Economists call this rent seeking: getting income by grabbing a larger share of wealth that would have been produced anyway. There are two ways to get rich, creating wealth or taking it, and taking usually destroys value, as when a monopolist restricts production to raise prices; even real creators like the nineteenth-century railroad barons added rents, in their case huge government land grants.",
+"does": "Defines the central concept and draws the moral line between creation and transfer that every later example depends on. Colbert’s goose-plucking quotation adds a key twist: the best rent seeking is the kind the public barely notices, which explains why it persists.",
+"page": 4,
+"boxes": [
+[
+0.1482,
+0.5737,
+0.6363,
+0.0305
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "What “rent” means; the resource curse",
+"anchor": "Rent seeking takes many forms: hidden and open transfers and subsidies from the",
+"says": "He lists the forms (transfers, subsidies, anticompetitive laws, lax enforcement) and traces the word: “rent” first meant income from owning land, then monopoly profits, then returns on any special right, like a sugar import “quota-rent.” Resource-rich countries show rent seeking at its worst: it is easier to get rich by gaining access to resources than by producing, they tend to grow more slowly, and although taxing resource rents could fund health and education, they are among the most unequal. In Venezuela, Latin America’s richest oil producer, half the country lived in poverty before Hugo Chávez rose to power.",
+"does": "Definition by history, then an extreme case. The resource curse works like a natural experiment: abundant wealth does not reach the poor when a politically powerful few capture it, which shows that distribution depends on power, not just on how much wealth exists.",
+"page": 5,
+"boxes": [
+[
+0.1554,
+0.2608,
+0.6853,
+0.0397
+]
+],
+"score": 1.0
+},
+{
+"pg": 6,
+"title": "Rent seeking at home",
+"anchor": "It has also become endemic in modern economies, including our own.",
+"says": "The same tricks work in rich democracies: buying state assets below value (a $1 billion mine for $500 million), selling to the government above market prices (drug companies, military contractors), and open or hidden subsidies. The private sector rent-seeks on its own too, through monopolistic practices, banks’ predatory lending, and CEOs taking a larger share of revenues, and government shares the blame by “not doing what it should”: not banning these practices or not enforcing existing laws.",
+"does": "The bridge from “over there” to “here.” By splitting rent seeking into what government does (giveaways) and what it fails to do (enforcement), he heads off the objection that the fix is simply less government: the fix is better rules.",
+"page": 6,
+"boxes": [
+[
+0.4734,
+0.1453,
+0.3199,
+0.0278
+],
+[
+0.1409,
+0.1659,
+0.2533,
+0.0293
+]
+],
+"score": 1.0
+},
+{
+"pg": 6,
+"title": "Who actually gets rich",
+"anchor": "Think of Alan Turing, whose genius provided the mathematics underlying the modern computer.",
+"says": "The people who contributed most to human well-being (Turing, Einstein, the discoverers of the laser, the inventors of the transistor, Watson and Crick, Tim Berners-Lee) are not among the richest. The richest are “geniuses at business” like Jobs (No. 110 on the Forbes billionaires list) and Zuckerberg (No. 52), who built “on the shoulders of giants,” plus financiers, monopolists (Rockefeller, Gates, Carlos Slim), Russian oligarchs who bought state assets cheaply, and top lawyers who write loopholes into tax law.",
+"does": "The payoff: if pay tracked contribution, as marginal productivity theory claims, the great inventors would top the Forbes list. The mismatch turns the opening suspicion into a conclusion: much top wealth reflects skill at exploiting market power and politics, not at creating value.",
+"page": 6,
+"boxes": [
+[
+0.1996,
+0.6295,
+0.5956,
+0.0207
+],
+[
+0.1182,
+0.6459,
+0.1827,
+0.0273
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "The pattern in “this recession” (the post-2008 downturn): normally profits fall “more than proportionately” when the economy weakens, but this time “the share of wages has actually fallen, and many firms are making good profits.”",
+"type": "observation",
+"use": "Today’s inequality is unusual and is not explained by ordinary market forces alone.",
+"eval": "Highly relevant, because it shows a normal economic pattern breaking, and it comes from a Nobel economist. But the excerpt gives no figures, dates, or source, so the reader has to take it on his authority."
+},
+{
+"ev": "Thucydides: “right, as the world goes, is only in question between equals in power, while the strong do what they can and the weak suffer what they must.”",
+"type": "scripture/authority",
+"use": "Historically, power (not merit or God’s will) decided who got what.",
+"eval": "A famous and credible witness to how the ancient world worked, and it vividly links power to distribution. But it describes war and conquest in antiquity; it shows power shaped inequality in the past, not how much it shapes pay in modern America."
+},
+{
+"ev": "Resource-rich countries grow more slowly “on average” and are among the most unequal; in Venezuela, “the richest oil producer in Latin America,” half the country lived in poverty before Hugo Chávez.",
+"type": "statistic",
+"use": "When the politically powerful capture a country’s wealth, it does not reach the poor; rent seeking is often a “negative-sum game.”",
+"eval": "Strongly relevant, because it tests the idea that more wealth alone reduces poverty and finds it false. But the Venezuela figure is the only hard number in the excerpt and is unsourced, and the slower-growth claim comes without data, so other causes cannot be ruled out."
+},
+{
+"ev": "The government sells “for $500 million a mine that’s worth $1 billion.”",
+"type": "hypothetical",
+"use": "Buying state assets below market value is an easy route to wealth that creates nothing.",
+"eval": "Clear and memorable: the numbers make the transfer obvious. But it is invented, so it shows how the mechanism works, not how often it happens in the U.S.; he even admits American giveaways are “more subtle” than Russia’s."
+},
+{
+"ev": "Carlos Slim, ranked by Forbes the world’s wealthiest person in 2011, acquired a large share of Mexico’s telecommunications system when it was privatized and charges prices “a multiple of those in more competitive markets”; Russian oligarchs bought state assets below market prices and kept profits flowing through monopoly power.",
+"type": "historical example",
+"use": "Many great fortunes come from cheap state assets plus monopoly power, not from creating value.",
+"eval": "Concrete, checkable, and directly on point: the world’s richest man fits the rent-seeking model exactly. The limit is that both are foreign privatization cases; they show the mechanism at its clearest but say little about how much American top wealth comes this way."
+},
+{
+"ev": "Inventors versus the Forbes list: Turing, Einstein, the laser’s discoverers, Bardeen, Brattain and Shockley (the transistor), Watson and Crick (DNA), and Tim Berners-Lee (inventor of the Web, never on the Forbes list) compared with Steve Jobs (No. 110) and Mark Zuckerberg (No. 52).",
+"type": "historical example",
+"use": "Rewards do not track contribution, so marginal productivity theory fails as a justification for inequality.",
+"eval": "Powerful, because readers agree these scientists changed the world, and the rankings are factual. But it is selective: scientists usually work in universities or labs, and Berners-Lee chose to give his idea away; the gap shows that contribution and pay differ, not that the people who did get rich took wealth rather than made it, and Stiglitz concedes Jobs may have been a genius."
+}
+],
+"assume": [
+"Wealth creation and wealth taking can be cleanly told apart; this matters because his own examples (railroad barons, Microsoft, Jobs) mix both, and without a way to separate them he cannot say how much top wealth is rent.",
+"Pay ought to match a person’s contribution to society’s well-being; this matters because the Turing-versus-Zuckerberg contrast only looks unfair if markets are supposed to reward scientific importance rather than what customers choose to buy.",
+"A government he describes as dominated by those at the top can still be reformed to serve everyone; this matters because his remedies (competition law, corporate governance, progressive taxes) must pass through the same political system he calls “self-reinforcing.”"
+],
+"objections": [
+{
+"obj": "The rich mostly earned it. Jobs, Gates, and Zuckerberg built products billions of people chose to buy; big rewards pay for innovation and risk, and the scientists he lists were paid by universities and labs, not markets. Labeling business success “rent” risks treating every large fortune as suspect.",
+"reply": "Stiglitz concedes that some at the top “gained their wealth by producing value” and that Jobs may have been a genius, but argues that “more than a small part of their genius” lies in exploiting market power and politics: Microsoft’s domination of PC software, Slim’s prices at a multiple of competitive levels, loopholes written by top lawyers. That proves rent seeking exists at the top, but the excerpt never measures how much top wealth is rent, so the question of proportion stays open."
+},
+{
+"obj": "Government is the problem, so it cannot be the solution. If the wealthy already capture the state, more government means more favors to sell; cutting subsidies, contracts, and giveaways would starve rent seeking better than new regulation would.",
+"reply": "He answers that much rent seeking is private (monopoly, predatory lending, CEO pay) and thrives precisely when government is “not doing what it should”: not banning or not enforcing. Less government would leave those untouched, so the fix is better rules, not no rules. The logic holds, but he does not explain how such rules could pass against the self-reinforcing power he describes; his hope that inequality is not “predestined” is asserted rather than shown."
+}
+],
+"model": {
+"q1": "Stiglitz argues that America’s extreme and growing inequality was not produced by natural market forces or differences in talent but was “created” by political choices. Those at the top use their outsized power to shape the rules of the market so they can get rich through rent seeking, taking a larger share of existing wealth instead of creating new wealth. Because government policy made this inequality, government policy is also the means to reduce it.",
+"q2": "Stiglitz first claims that U.S. inequality is unusual, larger and faster-growing than elsewhere or in the past, even though “economic laws are universal.” This sets up his central question: if markets alone did not cause it, what did? He then traces how inequality has been justified, from divine right to raw power to today’s “marginal productivity theory,” which says people earn what they contribute. To challenge that theory, he argues that government, not just technology, sets the “rules of the game” for competition, taxes, and education. Building on this, he claims the wealthy use their political power to tilt those rules toward rent seeking: taking wealth rather than creating it. He then shows rent seeking moving from resource-rich countries like Venezuela to the United States, through state giveaways, noncompetitive contracts, and lax enforcement. Finally, he shows that the richest people are monopolists, financiers, and lawyers rather than great inventors like Turing, which refutes marginal productivity theory and leads to his conclusion: policy created inequality, so policy must fix it.",
+"q3": "Stiglitz’s evidence is relevant and generally credible, but it illustrates more than it measures. His strongest evidence is concrete, checkable cases. Carlos Slim, ranked by Forbes as the world’s wealthiest person in 2011, built his fortune by acquiring Mexico’s privatized telecommunications system and charging “a multiple” of competitive prices, an almost perfect example of rent seeking. Likewise, the contrast between inventors such as Turing, Watson and Crick, and Tim Berners-Lee, who never appeared on the Forbes list, and business figures like Zuckerberg (No. 52) directly undercuts the claim that pay reflects contribution. His Nobel Prize and policy experience lend weight to observations like the falling wage share during the recession. However, the excerpt offers almost no statistics: the Venezuela figure (half the country in poverty) is unsourced, the $1 billion mine sold for $500 million is hypothetical, and he never estimates how much top wealth is rent rather than real creation. His clearest cases are also foreign, while he admits U.S. giveaways are “more subtle.” Overall, the evidence convincingly proves that rent seeking exists and fits his definition, but it is weaker on how large a share of American inequality it explains."
+},
+"essay": [
+"Although Hardin argues that rich nations must refuse to share because resources are limited, Stiglitz’s evidence that resource-rich countries are often the most unequal shows that poverty depends more on who controls wealth than on how much exists, which makes scarcity a justification for inequality rather than its cause.",
+"Peter Singer is wrong to place the main duty to end poverty on individual donors, because Stiglitz shows that inequality is produced by rules that keep transferring wealth upward; reforming competition law, corporate governance, and taxes would do more than private charity can.",
+"Stiglitz and Weil both reject the idea that the market measures human worth, but Stiglitz offers the more useful path to equality, because Weil’s ideal of equal respect for the miner and the minister cannot survive in a society where the powerful write the rules to enrich themselves."
+],
 "imgs": [
 {
 "pg": 1,
