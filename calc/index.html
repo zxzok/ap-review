@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="微积分冲刺">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="web/manifest.json">
+<link rel="apple-touch-icon" href="web/icons/apple-touch-icon.png">
+<title>AP Calculus BC 期末冲刺</title>
+<link rel="icon" href="web/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="web/base.css">
+<link rel="stylesheet" href="web/app.css">
+<link rel="stylesheet" href="web/sheets.css">
+<script>
+(function(){try{
+  var r=document.documentElement;
+  var q=new URLSearchParams(location.search).get('lang');   // /?lang=en 或 /?lang=zh 直接进入英文版 / 中文版
+  if(q==='zh'||q==='en') localStorage.setItem('ap.lang',q);
+  var l=localStorage.getItem('ap.lang'); if(l==='zh'||l==='en'){r.dataset.lang=l; r.lang=l==='en'?'en':'zh-CN';}
+  var t=localStorage.getItem('ap.theme'); if(t==='dark'||t==='light') r.dataset.theme=t;
+}catch(e){}})();
+window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'none',macros:{
+  dd:'\\mathrm{d}'}},
+  svg:{fontCache:'global'}, options:{skipHtmlTags:['script','noscript','style','textarea','pre','canvas']},
+  startup:{typeset:false}};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" id="MathJax-script" async></script>
+<script src="web/static-shim.js"></script>
+<script src="web/engine.js"></script>
+<script src="web/detail.js"></script>
+</head>
+<body>
+<div id="app"><p class="boot-msg">Loading…</p></div>
+<script src="web/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+/* 公式卡（content/sheets/*.html，清单在 content/sheets/index.json，class 都带 fs- 前缀）。
+   卡片保持白纸黑字（插图里的线条颜色是写死的深色），页面其余部分跟随网站主题。手机单列，宽屏两到三列。 */
+.fsheet{--fs-fg:#1b2320;--fs-mut:#5b6762;--fs-rule:#cfd8d4;--fs-give:#eef1f0;--fs-must:#b4501b;--fs-mustbg:#fbeee5;--fs-lin:#2a58a6;--fs-linbg:#e6edf9;
+  font-size:15px;line-height:1.55}
+.fs-part{margin:0 0 26px;padding-top:0}
+.fs-part-h{font-family:var(--f-display);font-size:21px;line-height:1.3;margin:18px 0 6px;scroll-margin-top:112px}
+.fs-part-h small{display:block;font-family:var(--f-body);font-size:13.5px;font-weight:400;color:var(--muted);margin-top:2px}
+.fs-legend{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;color:var(--muted);margin:0 0 10px}
+.fs-grid{columns:360px 3;column-gap:14px}
+.fs-box{break-inside:avoid;margin:0 0 14px;border:1px solid var(--fs-rule);border-radius:12px;padding:11px 13px 12px;background:#fff;color:var(--fs-fg);
+  scroll-margin-top:112px;overflow:hidden}
+.fs-box.fs-hit{box-shadow:0 0 0 3px var(--lin)}
+.fs-h{font-size:17px;line-height:1.35;margin:0 0 7px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;color:var(--fs-fg)}
+.fs-h .fs-n{font-size:12px;color:#fff;background:var(--fs-fg);border-radius:4px;padding:0 6px;line-height:1.6;font-weight:700}
+.fs-h .fs-hint{font-size:12.5px;color:var(--fs-mut);font-weight:400;margin-left:auto}
+.fs-tag{display:inline-block;font-size:11px;font-weight:700;padding:0 5px;border-radius:3px;line-height:1.55;vertical-align:1px}
+.fs-tag.fs-g{background:#d9dfdc;color:#46504c}
+.fs-tag.fs-m{background:var(--fs-must);color:#fff}
+.fs-tag.fs-d{background:var(--fs-lin);color:#fff}
+.fs-tag.fs-k{background:#fff;color:#46504c;border:1px solid #9aa7a1;line-height:1.35}
+.fs-cond{display:inline-block;font-size:11px;font-weight:700;color:#7a4a00;background:#fff3cf;border:1px solid #e3c56b;border-radius:3px;padding:0 4px;line-height:1.45;vertical-align:1px}
+.fs-step{display:inline-block;min-width:18px;text-align:center;font-size:11px;font-weight:700;color:#fff;background:var(--fs-fg);border-radius:9px;margin-right:4px;line-height:1.6}
+.fs-g-row{background:var(--fs-give);color:#3d4643;padding:5px 8px;border-radius:5px;margin:5px 0;font-size:14.5px;overflow-x:auto}
+.fs-m-row{background:var(--fs-mustbg);border-left:3px solid var(--fs-must);padding:5px 8px;margin:6px 0;border-radius:0 5px 5px 0;overflow-x:auto}
+.fs-m-row b{color:var(--fs-must)}
+.fs-der{background:#f6f8f7;border:1px dashed #c9d2ce;padding:5px 8px;margin:6px 0;font-size:14.5px;border-radius:5px;overflow-x:auto}
+.fs-ex{border-left:3px solid var(--fs-lin);background:#eef3fb;padding:5px 8px;margin:6px 0;font-size:14.5px;border-radius:0 5px 5px 0;overflow-x:auto}
+.fs-der .fs-lab,.fs-ex .fs-lab{font-size:11px;font-weight:700;color:var(--fs-lin);margin-right:4px}
+.fs-pick{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #e3e8e6;padding:4px 0;font-size:14.5px}
+.fs-pick span{color:var(--fs-fg)}
+.fs-pick b{font-weight:700;color:var(--fs-fg);text-align:right}
+.fs-hook{display:block;font-size:13.5px;color:var(--fs-must);font-weight:500;margin-top:3px}
+.fs-flex{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.fs-flex>svg{flex:none}
+.fs-flex>div{flex:1 1 200px;min-width:0}
+.fs-two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.fs-inertia{display:grid;grid-template-columns:repeat(4,1fr);gap:6px 4px;margin:6px 0}
+.fs-inertia div{text-align:center;font-size:13px;line-height:1.3}
+.fs-inertia svg{margin:0 auto}
+.fs-box table{border-collapse:collapse;width:100%;font-size:14.5px}
+.fs-box td,.fs-box th{border-bottom:1px solid #e3e8e6;padding:3px 5px;text-align:left;vertical-align:middle}
+.fs-box th{font-size:12px;color:var(--fs-mut);font-weight:500}
+.fs-box td.fs-lin{background:var(--fs-linbg)}
+.fs-box td.fs-rot{background:var(--fs-mustbg)}
+.fs-box table.fs-ratio td,.fs-box table.fs-ratio th{text-align:center}
+.fs-box table.fs-ratio td:first-child,.fs-box table.fs-ratio th:first-child{text-align:left}
+.fs-box table.fs-mini td,.fs-box table.fs-mini th{font-size:13.5px;padding:3px 4px}
+.fs-box svg{display:block;max-width:100%;height:auto}
+.fs-box mjx-container svg{display:inline!important;max-width:none}
+.fs-box svg text{font-family:"Noto Sans SC",system-ui,sans-serif;font-size:7px;fill:#1b2320}
+.fs-box mjx-container svg text{font-size:inherit}
+.fs-box svg .fs-it{font-family:Georgia,serif;font-style:italic;font-size:8px}
+.fs-box mjx-container{margin:0!important}
+.fs-box mjx-container[display="true"]{display:inline-block!important}
+.fs-foot{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:8px;margin:2px 0 0}
+
+/* 公式卡页的外壳：选哪一份、目录、打印版 */
+.fs-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.fs-tabs a{padding:8px 14px;border-radius:20px;border:1px solid var(--rule);background:var(--surface);color:var(--fg);text-decoration:none;font-size:15px;font-weight:600}
+.fs-tabs a.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.fs-toc{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.fs-toc button{padding:4px 10px;border-radius:14px;border:1px solid var(--rule);background:var(--surface);color:var(--fg);font-size:13px;cursor:pointer}
+.fs-toc button b{font-family:var(--f-mono);margin-right:4px;color:var(--lin)}
+.fs-toc .fs-toc-part{flex-basis:100%;font-size:12.5px;color:var(--muted);margin-top:4px}
+.fs-print{font-size:13.5px;color:var(--muted);margin:6px 0 0}
+.fs-print a{margin-right:10px;white-space:nowrap}
+
+/* 单元复习页 */
+.unit-card{margin:16px 0 0}
+.unit-card h2{margin:0 0 4px;font-family:var(--f-display);font-size:23px}
+.unit-rows{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}
+.unit-rows>li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:4px 10px;align-items:start;padding:10px 0 0;border-top:1px solid var(--rule)}
+.unit-rows .ic{width:28px;height:28px;border-radius:50%;background:var(--sunk);font-family:var(--f-mono);font-weight:700;font-size:14px;line-height:28px;text-align:center}
+.unit-rows .bd>b{font-size:16.5px}
+.unit-rows .bd .small{display:block;color:var(--muted);margin:1px 0 6px}
+.unit-rows .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.unit-frq{display:grid;gap:6px;margin:4px 0 0;padding:0;list-style:none}
+.unit-frq li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:15px}
+.unit-frq .ft{flex:1 1 250px;min-width:0}
+.unit-topics{display:flex;flex-wrap:wrap;gap:6px}
+.unit-topics a{text-decoration:none;white-space:normal;max-width:100%;border-radius:12px;line-height:1.35;padding:2px 9px;overflow-wrap:anywhere}   /* 英文知识点名字长，手机上要能换行（第三轮审查 F02） */
+.fs-nw{white-space:nowrap}
+@media (max-width:520px){
+  .fs-flex{flex-direction:column;align-items:stretch;gap:4px}
+  .fs-flex>svg{align-self:center}
+  .fs-flex>div{flex:none}
+  .fs-h .fs-hint{margin-left:0;flex-basis:100%}
+  .fs-inertia div{font-size:12px}
+  .fs-two{grid-template-columns:1fr}
+}
+
+/* 手机上顶栏不粘住，跳转时不用给它留位置 */
+@media (max-width:640px){.fs-part-h,.fs-box{scroll-margin-top:10px}}

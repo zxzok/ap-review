@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Seminar · Wealth, Poverty & Social Class — Final Review</title>
+<style>
+:root{
+  --bg:#f6f4ef; --paper:#fffdf8; --ink:#1f2328; --muted:#5f6670; --line:#e3ded3;
+  --accent:#0f5c5c; --accent-soft:#e3efee; --warn:#9a3412; --warn-soft:#fdecdf;
+  --hl:rgba(255,196,0,.38); --hl-line:#d39b00;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans: -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans)}
+a{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+header.top{position:sticky;top:0;z-index:20;background:rgba(246,244,239,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top-inner{max-width:1500px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+nav.tabs{display:flex;gap:4px;flex-wrap:wrap}
+nav.tabs a{padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:14px}
+nav.tabs a.on{background:var(--ink);color:#fff}
+.countdown{margin-left:auto;font-size:13px;color:var(--warn);background:var(--warn-soft);padding:5px 10px;border-radius:8px;font-weight:600}
+.layout{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:230px 1fr;gap:0}
+aside.side{position:sticky;top:57px;height:calc(100vh - 57px);overflow:auto;padding:18px 10px 30px 20px;border-right:1px solid var(--line)}
+.side h4{margin:14px 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.side a{display:block;padding:7px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:14px;line-height:1.3}
+.side a span{display:block;color:var(--muted);font-size:12px}
+.side a.on{background:var(--accent-soft);color:var(--accent)}
+.side a.on span{color:var(--accent)}
+main{min-width:0;padding:24px 28px 80px}
+h1{font-family:var(--serif);font-size:30px;line-height:1.2;margin:0 0 6px}
+h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:30px 0 10px;font-weight:700}
+h3{margin:0 0 6px;font-size:17px}
+.meta{color:var(--muted);font-size:14px}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;background:#ece8de;color:#4b5058;margin:0 6px 6px 0}
+.pill.warn{background:var(--warn-soft);color:var(--warn);font-weight:600}
+.big{margin:16px 0;padding:14px 18px;border-left:4px solid var(--accent);background:var(--paper);font-family:var(--serif);font-size:20px;line-height:1.4;border-radius:0 10px 10px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.thesis{font-size:16.5px}
+ol.sum{margin:0;padding-left:22px}
+ol.sum li{margin:5px 0}
+.soap{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.soap .card b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.quotes{display:flex;flex-direction:column;gap:10px}
+.q{text-align:left;width:100%;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--ink);transition:border-color .15s, box-shadow .15s}
+.q:hover{border-color:#c9c2b2}
+.q.on{border-color:var(--hl-line);box-shadow:0 0 0 3px rgba(255,196,0,.25)}
+.q blockquote{margin:0 0 6px;font-family:var(--serif);font-size:17.5px;line-height:1.4}
+.q blockquote::before{content:"“"} .q blockquote::after{content:"”"}
+.q .why{color:var(--muted);font-size:14px}
+.q .pg{float:right;margin-left:10px;font-size:12px;color:var(--accent);font-weight:600;background:var(--accent-soft);padding:2px 8px;border-radius:999px}
+ul.plain{margin:0;padding-left:20px}
+ul.plain li{margin:5px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two .card h3{font-size:14px;letter-spacing:.05em;text-transform:uppercase}
+.good h3{color:#1d6b3a} .bad h3{color:var(--warn)}
+.links{display:flex;flex-direction:column;gap:8px}
+.links a{display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.links a b{white-space:nowrap;color:var(--accent);min-width:92px}
+details.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px}
+details.qa summary{cursor:pointer;font-weight:600}
+details.qa p{margin:8px 0 2px;color:#2f353c}
+.terms dt{font-weight:700} .terms dd{margin:0 0 8px;color:#2f353c}
+/* reading two-pane */
+.reading{display:grid;grid-template-columns:minmax(0,1fr) minmax(380px,46%);gap:26px;align-items:start}
+.viewer{position:sticky;top:75px;height:calc(100vh - 95px);display:flex;flex-direction:column;background:#2b2d31;border-radius:14px;overflow:hidden}
+.vbar{display:flex;align-items:center;gap:6px;padding:8px 10px;color:#ddd;font-size:13px;flex-wrap:wrap}
+.vbar button{background:#3c3f45;border:0;color:#eee;border-radius:7px;padding:4px 10px}
+.vbar button.on{background:#f2c230;color:#222;font-weight:700}
+.vbar .sp{flex:1}
+.vbar a{color:#9fd7d2;font-size:12px}
+.vscroll{flex:1;overflow:auto;padding:0 10px 10px}
+.pagebox{position:relative;width:100%;background:#fff;border-radius:4px;overflow:hidden}
+.pagebox img{display:block;width:100%;height:auto}
+.hl{position:absolute;background:var(--hl);outline:2px solid var(--hl-line);border-radius:3px;mix-blend-mode:multiply;pointer-events:none}
+.vclose{display:none}
+/* overview */
+.grid-groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.chips a{display:inline-block;margin:6px 6px 0 0;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);text-decoration:none;font-size:13px;font-weight:600}
+table.cmp{width:100%;border-collapse:separate;border-spacing:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+table.cmp th,table.cmp td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+table.cmp th{background:#efebe2;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#4b5058}
+table.cmp tr:last-child td{border-bottom:0}
+table.cmp td a{font-weight:700;text-decoration:none}
+.debates{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.vs{font-size:13px;color:var(--muted);margin-bottom:4px}
+.vs a{font-weight:700;text-decoration:none}
+.tl{display:grid;grid-template-columns:64px 1fr;gap:4px 12px;font-size:14px}
+.tl b{color:var(--accent)} .tl .last{color:var(--warn);font-weight:700}
+.alert{background:var(--warn-soft);border:1px solid #f3c7a8;color:#6b2a0c;border-radius:12px;padding:12px 14px;font-size:14.5px}
+/* quiz */
+.quiz-q{font-family:var(--serif);font-size:21px;line-height:1.4;margin:6px 0 14px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts button{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px;text-align:left}
+.opts button.right{background:#e5f4ea;border-color:#3d9a5e}
+.opts button.wrong{background:var(--warn-soft);border-color:#e08a5a}
+.qnav{display:flex;gap:10px;align-items:center;margin-top:14px}
+.btn{background:var(--ink);color:#fff;border:0;border-radius:10px;padding:9px 16px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-bottom:12px}
+.seg button{border:0;background:transparent;padding:6px 14px}
+.seg button.on{background:var(--ink);color:#fff}
+.files a{display:block;padding:9px 12px;border-bottom:1px solid var(--line);text-decoration:none}
+.files a:last-child{border-bottom:0}
+@media (max-width:1100px){
+  .layout{grid-template-columns:1fr}
+  aside.side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:8px 12px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+  .side h4{display:none}
+  .side a{display:inline-block;flex:none}
+  .side a span{display:none}
+  main{padding:18px 16px 70px}
+  .reading{grid-template-columns:1fr}
+  .viewer{display:none;position:fixed;inset:0;top:0;height:100vh;border-radius:0;z-index:50}
+  .viewer.open{display:flex}
+  .vclose{display:inline-block}
+  .two,.opts{grid-template-columns:1fr}
+  h1{font-size:25px}
+  .countdown{margin-left:0}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-inner">
+  <div class="brand">Wealth, Poverty &amp; Social Class<small>AP Seminar · Callender · Period 4</small></div>
+  <nav class="tabs" id="tabs"></nav>
+  <div class="countdown" id="countdown"></div>
+</div></header>
+<div class="layout">
+  <aside class="side" id="side"></aside>
+  <main id="main"></main>
+</div>
+<script src="data.js"></script>
+<script>
+const D = window.DATA;
+const R = Object.fromEntries(D.readings.map(r => [r.id, r]));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const short = r => r.author.split(" (")[0].replace("New Testament","Luke 16");
+const pdfHref = (file, pg) => encodeURI("../原文PDF/" + file) + (pg ? "#page=" + pg : "");
+
+function countdown(){
+  const exam = new Date(2026, 11, 18, 8, 0);
+  const days = Math.ceil((exam - new Date()) / 86400000);
+  document.getElementById("countdown").textContent =
+    days > 1 ? `Final: Fri Dec 18 · ${days} days` : days === 1 ? "Final: tomorrow (Dec 18)" : days === 0 ? "Final: today" : "Final: Dec 18";
+}
+
+function renderTabs(route){
+  const tabs = [["overview","Overview"],["r/" + (route.id || "sin"),"Readings"],["skills","Skills"],["films","Films"],["quiz","Quiz"],["files","Files"]];
+  document.getElementById("tabs").innerHTML = tabs.map(([h,t]) =>
+    `<a href="#/${h}" class="${(route.page === h.split("/")[0]) ? "on" : ""}">${t}</a>`).join("");
+}
+
+function renderSide(route){
+  let h = `<h4>Start here</h4><a href="#/overview" class="${route.page==="overview"?"on":""}">Unit overview<span>map · comparison · debates</span></a>`;
+  h += `<h4>Readings (in order taught)</h4>`;
+  D.readings.forEach((r,i) => {
+    h += `<a href="#/r/${r.id}" class="${route.id===r.id?"on":""}">${i+1}. ${esc(short(r))}<span>${esc(r.title)}</span></a>`;
+  });
+  h += `<h4>More</h4>
+   <a href="#/skills" class="${route.page==="skills"?"on":""}">Skills<span>SOAPSTone · EOC · OPTIC</span></a>
+   <a href="#/films" class="${route.page==="films"?"on":""}">Films<span>Inequality for All · Born Poor</span></a>
+   <a href="#/quiz" class="${route.page==="quiz"?"on":""}">Quiz yourself<span>who said it?</span></a>
+   <a href="#/files" class="${route.page==="files"?"on":""}">Files<span>original PDFs · your work</span></a>`;
+  document.getElementById("side").innerHTML = h;
+}
+
+/* ---------- Overview ---------- */
+function overview(){
+  let h = `<h1>Final Review: Wealth, Poverty, and Social Class</h1>
+  <div class="meta">Final test Friday, Dec 18 (Period 4 exam slot). Built from the Classroom unit + Ms. Callender's daily agenda.</div>
+  <div class="big">Big question of the unit: <i>Why are some people poor and others rich — and what, if anything, do we owe each other?</i></div>
+  <div class="alert"><b>On the 12/14 review day the class went over:</b> your notes · returned work · <i>Inequality for All</i> · Singer's “Solution to World Poverty” (EOC A) · OPTIC.<br>
+  <b>Heads-up:</b> the Classroom assignment “Lifeboat Ethics, Garrett Hardin” (100 pts, due 12/8) still shows <b>Missing</b>.</div>
+
+  <h2>Unit map — five ways of answering the big question</h2>
+  <div class="grid-groups">${D.groups.map(g => `<div class="card"><h3>${esc(g.name)}</h3><div class="meta">${esc(g.note)}</div>
+     <div class="chips">${g.ids.map(id => `<a href="#/r/${id}">${esc(short(R[id]))}</a>`).join("")}</div></div>`).join("")}</div>
+
+  <h2>Comparison table</h2>
+  <div style="overflow-x:auto"><table class="cmp"><tr><th>Reading</th>${D.compareCols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>
+  ${D.readings.map(r => `<tr><td><a href="#/r/${r.id}">${esc(short(r))}</a><div class="meta">${esc(r.year)}</div></td>${r.compare.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}
+  </table></div>
+
+  <h2>Debates to be ready for</h2>
+  <div class="debates">${D.debates.map(d => `<div class="card"><div class="vs"><a href="#/r/${d.a}">${esc(short(R[d.a]))}</a> vs <a href="#/r/${d.b}">${esc(short(R[d.b]))}</a></div><h3>${esc(d.t)}</h3><div>${esc(d.d)}</div></div>`).join("")}</div>
+
+  <h2>One-line thesis for every reading</h2>
+  <div class="links">${D.readings.map(r => `<a href="#/r/${r.id}"><b>${esc(short(r))}</b><span>${esc(r.big)}</span></a>`).join("")}</div>
+
+  <h2>Unit timeline (from the daily agenda)</h2>
+  <div class="card tl">${D.timeline.map((t,i) => `<b>${t[0]}</b><div class="${i===D.timeline.length-1?"last":""}">${esc(t[1])}</div>`).join("")}</div>`;
+  return h;
+}
+
+/* ---------- Reading ---------- */
+let viewer = {id:null, pg:null, quote:null};
+function reading(id){
+  const r = R[id];
+  const idx = D.readings.indexOf(r);
+  const prev = D.readings[idx-1], next = D.readings[idx+1];
+  const pages = r.imgs.map(i=>i.book).filter((v,i,a)=>a.indexOf(v)===i);
+  const bookPages = pages[0]==="NYT" ? "New York Times, Sept 5, 1999" : `Textbook pp. ${pages[0]}–${pages[pages.length-1]}`;
+  let h = `<div class="reading"><div>
+   <div class="meta">${idx+1} of ${D.readings.length} · ${esc(r.year)} · ${esc(bookPages)}</div>
+   <h1>${esc(r.author)} — <i>${esc(r.title)}</i></h1>
+   <div><span class="pill">${esc(r.genre)}</span><span class="pill ${/MISSING/i.test(r.assigned)?"warn":""}">${esc(r.assigned)}</span></div>
+   <div class="big">${esc(r.big)}</div>
+   <h2>Thesis</h2><div class="card thesis">${esc(r.thesis)}</div>
+   <h2>Summary</h2><div class="card"><ol class="sum">${r.summary.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>
+   <h2>Key quotes — click to see it on the page</h2>
+   <div class="quotes">${r.quotes.map((q,i)=>`<button class="q" data-q="${i}"><span class="pg">${r.imgs.find(x=>x.pg===q.page).book==="NYT"?"page "+q.page:"p. "+r.imgs.find(x=>x.pg===q.page).book}</span><blockquote>${esc(q.q)}</blockquote><div class="why">${esc(q.why)}</div></button>`).join("")}</div>
+   <h2>SOAPSTone</h2><div class="soap">${Object.entries(r.soap).map(([k,v])=>`<div class="card"><b>${k}</b>${esc(v)}</div>`).join("")}</div>
+   <h2>How the argument works</h2><div class="card"><ul class="plain">${r.moves.map(m=>`<li>${esc(m)}</li>`).join("")}</ul></div>
+   <h2>Evaluate it</h2><div class="two"><div class="card good"><h3>Strengths</h3><ul class="plain">${r.strengths.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>
+     <div class="card bad"><h3>Weaknesses / counterarguments</h3><ul class="plain">${r.weaknesses.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div></div>
+   <h2>Connections</h2><div class="links">${r.links.map(l=>{
+       const tgt = l.to==="films" ? {href:"#/films", name:"Films"} : {href:"#/r/"+l.to, name:short(R[l.to])};
+       return `<a href="${tgt.href}"><b>→ ${esc(tgt.name)}</b><span>${esc(l.note)}</span></a>`;}).join("")}</div>
+   <h2>Likely test questions (tap to check)</h2>${r.exam.map(e=>`<details class="qa"><summary>${esc(e.q)}</summary><p>${esc(e.a)}</p></details>`).join("")}
+   ${r.terms.length?`<h2>Key terms</h2><dl class="card terms">${r.terms.map(t=>`<dt>${esc(t[0])}</dt><dd>${esc(t[1])}</dd>`).join("")}</dl>`:""}
+   <div class="qnav" style="margin-top:28px">${prev?`<a class="btn ghost" href="#/r/${prev.id}">← ${esc(short(prev))}</a>`:""}<span style="flex:1"></span>${next?`<a class="btn" href="#/r/${next.id}">${esc(short(next))} →</a>`:`<a class="btn" href="#/quiz">Quiz yourself →</a>`}</div>
+  </div>
+  <div class="viewer" id="viewer"></div></div>`;
+  return h;
+}
+
+function drawViewer(){
+  const r = R[viewer.id]; const v = document.getElementById("viewer"); if(!v) return;
+  const cur = r.imgs.find(i=>i.pg===viewer.pg) || r.imgs[0];
+  const q = viewer.quote!=null ? r.quotes[viewer.quote] : null;
+  const boxes = (q && q.page===cur.pg) ? q.boxes : [];
+  const label = i => i.book==="NYT" ? "page " + i.pg : "p. " + i.book;
+  v.innerHTML = `<div class="vbar">
+     <button class="vclose" id="vclose">✕ Close</button>
+     <button id="vprev" ${cur===r.imgs[0]?"disabled":""}>‹</button>
+     ${r.imgs.map(i=>`<button data-pg="${i.pg}" class="${i.pg===cur.pg?"on":""}">${i.book==="NYT"?i.pg:i.book}</button>`).join("")}
+     <button id="vnext" ${cur===r.imgs[r.imgs.length-1]?"disabled":""}>›</button>
+     <span class="sp"></span><a href="${pdfHref(r.pdf, cur.pg)}" target="_blank">Open PDF ↗</a></div>
+   <div class="vscroll" id="vscroll"><div class="pagebox"><img src="${cur.img}" alt="${esc(r.title)} ${label(cur)}">
+     ${boxes.map(b=>`<div class="hl" style="left:${(b[0]*100-0.6).toFixed(2)}%;top:${(b[1]*100-0.35).toFixed(2)}%;width:${(b[2]*100+1.2).toFixed(2)}%;height:${(b[3]*100+0.7).toFixed(2)}%"></div>`).join("")}
+   </div></div>`;
+  v.querySelectorAll("[data-pg]").forEach(b=>b.onclick=()=>{viewer.pg=+b.dataset.pg; drawViewer();});
+  const i = r.imgs.indexOf(cur);
+  v.querySelector("#vprev").onclick=()=>{ if(i>0){viewer.pg=r.imgs[i-1].pg; drawViewer();}};
+  v.querySelector("#vnext").onclick=()=>{ if(i<r.imgs.length-1){viewer.pg=r.imgs[i+1].pg; drawViewer();}};
+  v.querySelector("#vclose").onclick=()=>v.classList.remove("open");
+  if(boxes.length){
+    const img = v.querySelector("img");
+    const scrollTo = ()=>{ const sc=document.getElementById("vscroll"); sc.scrollTop = Math.max(0, boxes[0][1]*img.clientHeight - sc.clientHeight*0.35); };
+    img.complete ? scrollTo() : img.onload = scrollTo;
+  }
+}
+
+function bindReading(id){
+  viewer = {id, pg: R[id].quotes[0].page, quote: null};
+  const first = R[id].imgs[0].pg; viewer.pg = first;
+  drawViewer();
+  document.querySelectorAll(".q").forEach(b=>b.onclick=()=>{
+    document.querySelectorAll(".q").forEach(x=>x.classList.remove("on")); b.classList.add("on");
+    viewer.quote = +b.dataset.q; viewer.pg = R[id].quotes[viewer.quote].page; drawViewer();
+    document.getElementById("viewer").classList.add("open");
+  });
+}
+
+/* ---------- Skills / Films / Files ---------- */
+function skills(){
+  return `<h1>Skills the final may ask you to use</h1><div class="meta">From the unit agenda: SOAPSTone, rhetorical appeals, EOC A and EOC B practice, OPTIC, infographics.</div>
+  ${D.skills.map(s=>`<h2>${esc(s.name)}</h2><div class="card"><ul class="plain">${s.rows.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="meta" style="margin:10px 0 0">${esc(s.tip)}</p></div>`).join("")}`;
+}
+function films(){
+  return `<h1>Films</h1>${D.films.map(f=>`<h2>${esc(f.name)}</h2><div class="card"><p style="margin-top:0">${esc(f.who)}</p><ul class="plain">${f.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>
+   <p><b>Use it in an essay:</b> ${esc(f.use)}</p><p class="meta" style="margin-bottom:0">${esc(f.caveat)}${f.link?` · <a href="${f.link}" target="_blank">Watch on YouTube ↗</a>`:""}</p></div>`).join("")}`;
+}
+function files(){
+  return `<h1>Files</h1><div class="meta">Everything downloaded from the Classroom unit. Originals open in a new tab.</div>
+  <h2>Readings (original scans)</h2><div class="card files">${D.readings.map(r=>`<a href="${pdfHref(r.pdf)}" target="_blank">${esc(r.author)} — ${esc(r.title)} <span class="meta">(${r.imgs.length} pages)</span></a>`).join("")}</div>
+  <h2>Class handouts and your work</h2><div class="card files">${D.files.map(f=>`<a href="${encodeURI("../"+f[0])}" target="_blank">${esc(f[1])}</a>`).join("")}</div>
+  <h2>Links</h2><div class="card files"><a href="https://www.youtube.com/watch?v=WTbo4gb_c3o" target="_blank">Born Poor (FRONTLINE) on YouTube ↗</a><a href="https://classroom.google.com/w/ODcyMzEyNDUwNTU2/t/all" target="_blank">AP Seminar Classwork on Google Classroom ↗</a></div>`;
+}
+
+/* ---------- Quiz ---------- */
+let quiz = {mode:"quote", item:null, answered:false, right:0, total:0};
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; }
+function newItem(){
+  if(quiz.mode==="quote"){
+    const r = D.readings[Math.floor(Math.random()*D.readings.length)];
+    const q = r.quotes[Math.floor(Math.random()*r.quotes.length)];
+    quiz.item = {prompt:q.q, answer:r.id, why:q.why, quoteMode:true};
+  } else {
+    const s = D.quizExtra[Math.floor(Math.random()*D.quizExtra.length)];
+    quiz.item = {prompt:s.s, answer:s.a, quoteMode:false};
+  }
+  const others = shuffle(D.readings.filter(r=>r.id!==quiz.item.answer)).slice(0,3).map(r=>r.id);
+  quiz.item.opts = shuffle([quiz.item.answer, ...others]);
+  quiz.answered = false;
+}
+function quizView(){
+  if(!quiz.item) newItem();
+  const it = quiz.item;
+  return `<h1>Quiz yourself</h1>
+   <div class="seg"><button data-m="quote" class="${quiz.mode==="quote"?"on":""}">Who said it?</button><button data-m="idea" class="${quiz.mode==="idea"?"on":""}">Who would argue this?</button></div>
+   <div class="meta">Score: ${quiz.right} / ${quiz.total}</div>
+   <div class="card"><div class="quiz-q">${it.quoteMode?"“"+esc(it.prompt)+"”":esc(it.prompt)}</div>
+   <div class="opts">${it.opts.map(id=>`<button data-a="${id}" class="${quiz.answered?(id===it.answer?"right":(id===quiz.picked?"wrong":"")):""}">${esc(R[id].author)}<div class="meta">${esc(R[id].title)}</div></button>`).join("")}</div>
+   ${quiz.answered?`<p class="meta" style="margin:12px 0 0">${it.why?esc(it.why)+" · ":""}<a href="#/r/${it.answer}">Review ${esc(short(R[it.answer]))} →</a></p>`:""}
+   <div class="qnav"><button class="btn" id="qnext">${quiz.answered?"Next →":"Skip →"}</button><button class="btn ghost" id="qreset">Reset score</button></div></div>`;
+}
+function bindQuiz(){
+  document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{quiz.mode=b.dataset.m; newItem(); route();});
+  document.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{ if(quiz.answered) return; quiz.answered=true; quiz.picked=b.dataset.a; quiz.total++; if(b.dataset.a===quiz.item.answer) quiz.right++; route(); });
+  document.getElementById("qnext").onclick=()=>{newItem(); route();};
+  document.getElementById("qreset").onclick=()=>{quiz.right=0; quiz.total=0; newItem(); route();};
+}
+
+/* ---------- Router ---------- */
+function route(){
+  const parts = (location.hash.replace(/^#\/?/,"") || "overview").split("/");
+  const rt = {page: parts[0], id: parts[0]==="r" ? parts[1] : null};
+  if(rt.page==="r" && !R[rt.id]) { location.hash = "#/overview"; return; }
+  renderTabs(rt); renderSide(rt);
+  const m = document.getElementById("main");
+  if(rt.page==="r"){ m.innerHTML = reading(rt.id); bindReading(rt.id); }
+  else if(rt.page==="skills") m.innerHTML = skills();
+  else if(rt.page==="films") m.innerHTML = films();
+  else if(rt.page==="files") m.innerHTML = files();
+  else if(rt.page==="quiz"){ m.innerHTML = quizView(); bindQuiz(); }
+  else m.innerHTML = overview();
+}
+let lastHash = null;
+window.addEventListener("hashchange", ()=>{ route(); window.scrollTo(0,0); });
+document.addEventListener("keydown", e=>{
+  if(!viewer.id || !document.getElementById("viewer")) return;
+  const r = R[viewer.id], i = r.imgs.findIndex(x=>x.pg===viewer.pg);
+  if(e.key==="ArrowRight" && i<r.imgs.length-1){ viewer.pg=r.imgs[i+1].pg; drawViewer(); }
+  if(e.key==="ArrowLeft" && i>0){ viewer.pg=r.imgs[i-1].pg; drawViewer(); }
+  if(e.key==="Escape") document.getElementById("viewer").classList.remove("open");
+});
+countdown(); route();
+</script>
+</body>
+</html>

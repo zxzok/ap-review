@@ -1,0 +1,165 @@
+<div class="fsheet" data-sheet="app">
+<svg width="0" height="0" style="position:absolute"><defs>
+<marker id="fs-app-aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a58a6"/></marker>
+<marker id="fs-app-aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b4501b"/></marker>
+</defs></svg>
+<section class="fs-part" id="fs-app-p1">
+<h2 class="fs-part-h"><span class="zh">积分的应用 ① 面积与体积</span><span class="en">Applications ① Area and volume</span><small><span class="zh">先画草图，标出交点、哪条线在上、绕哪条轴</span><span class="en">sketch first: intersections, which curve is on top, which axis</span></small></h2>
+<div class="fs-legend"><span><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh">核心公式，要能默写</span><span class="en">core formula, write it from memory</span></span><span><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh">常被记错、用错的地方</span><span class="en">often mis-remembered or misused</span></span></div>
+<div class="fs-grid">
+
+<article class="fs-box" id="fs-app-b1"><h3 class="fs-h"><span class="fs-n">1</span><span class="zh">两条曲线之间的面积</span><span class="en">Area between curves</span></h3>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>竖条（对 x 积）</b>：</span><span class="en"><b>Vertical strips (dx)</b>: </span><span class="fs-nw">\(\displaystyle A=\int_a^b\big(y_{\text{top}}-y_{\text{bottom}}\big)\,\dd x\)</span></div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>横条（对 y 积）</b>：</span><span class="en"><b>Horizontal strips (dy)</b>: </span><span class="fs-nw">\(\displaystyle A=\int_c^d\big(x_{\text{right}}-x_{\text{left}}\big)\,\dd y\)</span></div>
+  <div class="fs-der"><span class="fs-lab"><span class="zh">步骤</span><span class="en">STEPS</span></span> <span class="zh"><span class="fs-step">1</span>令两个函数相等，解出交点（就是上下限）；<span class="fs-step">2</span>在区间里取一个点代入，看谁大；<span class="fs-step">3</span>上减下（或右减左）积分。</span><span class="en"><span class="fs-step">1</span>Set the functions equal to find the intersections (these are the limits). <span class="fs-step">2</span>Test one point inside to see which is larger. <span class="fs-step">3</span>Integrate top − bottom (or right − left).</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>曲线在区间内相交、上下关系交换时要分段</b>，每段都用“大的减小的”。面积一定是正数，算出负数说明减反了。</span><span class="en"><b>If the curves cross inside the interval, split there</b> and use larger − smaller on each piece. Area is always positive; a negative answer means the subtraction is backwards.</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>对 y 积分时</b>：曲线要改写成 <span class="fs-nw">\(x=g(y)\)，</span>上下限是 <b>y 的值</b>，不是 x 的值。</span><span class="en"><b>Integrating in y</b>: rewrite the curves as <span class="fs-nw">\(x=g(y)\);</span> the limits are <b>y-values</b>, not x-values.</span></div>
+  <div class="fs-ex"><span class="fs-lab"><span class="zh">例</span><span class="en">EX</span></span> <span class="zh">\(y=x\) 和 \(y=x^2\) 之间<span class="fs-nw">（\(0\le x\le 1\)）：</span></span><span class="en">Between \(y=x\) and \(y=x^2\) <span class="fs-nw">(\(0\le x\le 1\)):</span> </span><span class="fs-nw">\(\displaystyle\int_0^1(x-x^2)\,\dd x=\frac16\)</span><span class="zh">；对 y 积：</span><span class="en">; in y: </span><span class="fs-nw">\(\displaystyle\int_0^1(\sqrt{y}-y)\,\dd y=\frac16\)</span></div>
+</article>
+
+<article class="fs-box" id="fs-app-b2"><h3 class="fs-h"><span class="fs-n">2</span><span class="zh">旋转体：圆盘与垫圈</span><span class="en">Disk and washer</span></h3>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>圆盘</b>（区域贴着转轴）：</span><span class="en"><b>Disk</b> (region touches the axis): </span><span class="fs-nw">\(\displaystyle V=\pi\int_a^b R^2\,\dd x\)</span></div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>垫圈</b>（区域和转轴之间有空隙）：</span><span class="en"><b>Washer</b> (gap between region and axis): </span><span class="fs-nw">\(\displaystyle V=\pi\int_a^b\big(R^2-r^2\big)\,\dd x\)</span></div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>转轴是水平线</b>（x 轴或 <span class="fs-nw">\(y=k\)）：</span>对 <b>x</b> 积，R、r 是竖直距离。<br><b>转轴是竖直线</b>（y 轴或 <span class="fs-nw">\(x=h\)）：</span>对 <b>y</b> 积，曲线写成 <span class="fs-nw">\(x=g(y)\)，</span>R、r 是水平距离。</span><span class="en"><b>Horizontal axis</b> (the x-axis or <span class="fs-nw">\(y=k\)):</span> integrate in <b>x</b>; R, r are vertical distances.<br><b>Vertical axis</b> (the y-axis or <span class="fs-nw">\(x=h\)):</span> integrate in <b>y</b>, curves as <span class="fs-nw">\(x=g(y)\);</span> R, r are horizontal distances.</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>是 <span class="fs-nw">\(R^2-r^2\)，</span>不是 \((R-r)^2\)</b>。两个半径分别平方再相减。\(\pi\) 别忘了。</span><span class="en"><b>It is <span class="fs-nw">\(R^2-r^2\),</span> not \((R-r)^2\)</b>. Square each radius, then subtract. Do not forget <span class="fs-nw">\(\pi\).</span></span></div>
+</article>
+
+<article class="fs-box" id="fs-app-b3"><h3 class="fs-h"><span class="fs-n">3</span><span class="zh">R 和 r 怎么写</span><span class="en">How to write R and r</span><span class="fs-hint"><span class="zh">半径 = 到转轴的距离</span><span class="en">radius = distance to the axis</span></span></h3>
+  <div class="fs-flex">
+    <svg width="210" height="140" viewBox="0 0 120 80" aria-label="region between two curves above the axis y = k; R reaches the far curve, r reaches the near curve">
+      <path d="M20 24 Q60 4 100 16 L100 46 Q60 40 20 50 Z" fill="#eef1f0" stroke="none"/>
+      <path d="M20 24 Q60 4 100 16" fill="none" stroke="#1b2320" stroke-width="1.2"/>
+      <path d="M20 50 Q60 40 100 46" fill="none" stroke="#1b2320" stroke-width="1.2"/>
+      <path d="M8 70 H114" stroke="#1b2320" stroke-dasharray="3 2" stroke-width="1"/>
+      <text x="97" y="77" class="fs-it">y = k</text>
+      <text x="102" y="15" class="fs-it">f</text><text x="102" y="48" class="fs-it">g</text>
+      <path d="M70 69 V12.5" stroke="#b4501b" stroke-width="1.5" marker-end="url(#fs-app-aO)" marker-start="url(#fs-app-aO)"/>
+      <text x="73" y="33" fill="#b4501b" class="fs-it">R = f − k</text>
+      <path d="M46 69 V46" stroke="#2a58a6" stroke-width="1.5" marker-end="url(#fs-app-aB)" marker-start="url(#fs-app-aB)"/>
+      <text x="11" y="61" fill="#2a58a6" class="fs-it">r = g − k</text>
+    </svg>
+    <div>
+      <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>R 到离轴远的那条曲线，r 到离轴近的那条曲线</b>。距离 = 大的减小的，永远是正的。</span><span class="en"><b>R goes to the curve farther from the axis, r to the nearer curve</b>. Distance = larger − smaller, always positive.</span></div>
+    </div>
+  </div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh">绕 <span class="fs-nw">\(y=k\)：</span>轴在区域<b>下方</b>，半径 = 曲线 − k；轴在区域<b>上方</b>，半径 = k − 曲线（这时<b>下面</b>那条曲线离轴远，是 R）。<br>绕 <span class="fs-nw">\(x=h\)：</span>轴在<b>左边</b>，半径 = 曲线 − h；轴在<b>右边</b>，半径 = h − 曲线。</span><span class="en">About <span class="fs-nw">\(y=k\):</span> axis <b>below</b> the region, radius = curve − k; axis <b>above</b>, radius = k − curve (now the <b>lower</b> curve is farther, so it gives R).<br>About <span class="fs-nw">\(x=h\):</span> axis on the <b>left</b>, radius = curve − h; axis on the <b>right</b>, radius = h − curve.</span></div>
+  <div class="fs-ex"><span class="fs-lab"><span class="zh">例</span><span class="en">EX</span></span> <span class="zh">区域：\(y=x\) 与 \(y=x^2\) 之间，\(0\le x\le1\)（对 y：右边 <span class="fs-nw">\(x=\sqrt{y}\)，</span>左边 <span class="fs-nw">\(x=y\)）</span></span><span class="en">Region between \(y=x\) and <span class="fs-nw">\(y=x^2\),</span> \(0\le x\le1\) (in y: right <span class="fs-nw">\(x=\sqrt{y}\),</span> left <span class="fs-nw">\(x=y\))</span></span>
+    <table class="fs-mini">
+      <tr><th><span class="zh">转轴</span><span class="en">Axis</span></th><th>\(R\)</th><th>\(r\)</th><th>\(V\)</th></tr>
+      <tr><td>\(y=0\)</td><td>\(x\)</td><td>\(x^2\)</td><td>\(\tfrac{2\pi}{15}\)</td></tr>
+      <tr><td>\(y=-1\)</td><td>\(x+1\)</td><td>\(x^2+1\)</td><td>\(\tfrac{7\pi}{15}\)</td></tr>
+      <tr><td>\(y=2\)</td><td>\(2-x^2\)</td><td>\(2-x\)</td><td>\(\tfrac{8\pi}{15}\)</td></tr>
+      <tr><td>\(x=0\)</td><td>\(\sqrt{y}\)</td><td>\(y\)</td><td>\(\tfrac{\pi}{6}\)</td></tr>
+      <tr><td>\(x=-1\)</td><td>\(\sqrt{y}+1\)</td><td>\(y+1\)</td><td>\(\tfrac{\pi}{2}\)</td></tr>
+      <tr><td>\(x=2\)</td><td>\(2-y\)</td><td>\(2-\sqrt{y}\)</td><td>\(\tfrac{\pi}{2}\)</td></tr>
+    </table>
+    <span class="zh">每一行都是 <span class="fs-nw">\(V=\pi\int_0^1(R^2-r^2)\)，</span>前三行对 x 积，后三行对 y 积。</span><span class="en">Every row is <span class="fs-nw">\(V=\pi\int_0^1(R^2-r^2)\);</span> the first three in x, the last three in y.</span>
+  </div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>轴不是坐标轴时，半径不是函数本身</b>，要加上或减去 k。<b>轴换到另一侧，R 和 r 对应的曲线会互换</b>（看上表第 2、3 行）。</span><span class="en"><b>When the axis is not a coordinate axis, the radius is not the function itself</b>: add or subtract k. <b>Moving the axis to the other side swaps which curve gives R and which gives r</b> (rows 2 and 3 above).</span></div>
+</article>
+
+<article class="fs-box" id="fs-app-b4"><h3 class="fs-h"><span class="fs-n">4</span><span class="zh">已知截面的立体</span><span class="en">Solids with known cross-sections</span><span class="fs-hint"><span class="zh">s = 截面落在底面上的那条边</span><span class="en">s = the side of the section lying in the base</span></span></h3>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh">截面垂直于 x 轴：</span><span class="en">Sections perpendicular to the x-axis: </span><span class="fs-nw"><span class="fs-nw">\(\displaystyle V=\int_a^b A(x)\,\dd x\),</span></span> <span class="fs-nw">\(s=y_{\text{top}}-y_{\text{bottom}}\)</span><br><span class="zh">截面垂直于 y 轴：</span><span class="en">Sections perpendicular to the y-axis: </span><span class="fs-nw"><span class="fs-nw">\(\displaystyle V=\int_c^d A(y)\,\dd y\),</span></span> <span class="fs-nw">\(s=x_{\text{right}}-x_{\text{left}}\)</span></div>
+  <table>
+    <tr><th><span class="zh">截面形状</span><span class="en">Cross-section</span></th><th><span class="zh">面积 A</span><span class="en">Area A</span></th></tr>
+    <tr><td><span class="zh">正方形</span><span class="en">Square</span></td><td>\(s^2\)</td></tr>
+    <tr><td><span class="zh">长方形，高为 h</span><span class="en">Rectangle of height h</span></td><td>\(s\cdot h\)</td></tr>
+    <tr><td><span class="zh">半圆（直径 s）</span><span class="en">Semicircle (diameter s)</span></td><td>\(\dfrac{\pi}{8}s^2\)</td></tr>
+    <tr><td><span class="zh">等边三角形</span><span class="en">Equilateral triangle</span></td><td>\(\dfrac{\sqrt3}{4}s^2\)</td></tr>
+    <tr><td><span class="zh">等腰直角三角形，<b>直角边</b>在底面</span><span class="en">Isosceles right triangle, <b>leg</b> on the base</span></td><td>\(\dfrac12s^2\)</td></tr>
+    <tr><td><span class="zh">等腰直角三角形，<b>斜边</b>在底面</span><span class="en">Isosceles right triangle, <b>hypotenuse</b> on the base</span></td><td>\(\dfrac14s^2\)</td></tr>
+  </table>
+  <div class="fs-ex"><span class="fs-lab"><span class="zh">例</span><span class="en">EX</span></span> <span class="zh">底面是 \(y=x\) 与 \(y=x^2\) 之间的区域，截面是垂直于 x 轴的正方形：</span><span class="en">Base between \(y=x\) and <span class="fs-nw">\(y=x^2\),</span> square sections perpendicular to the x-axis: </span><span class="fs-nw"><span class="fs-nw">\(s=x-x^2\),</span></span> <span class="fs-nw">\(\displaystyle V=\int_0^1(x-x^2)^2\,\dd x=\frac{1}{30}\)</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>半圆的半径是 \(\frac s2\)</b>，面积 <span class="fs-nw">\(\frac12\pi\left(\frac s2\right)^2=\frac{\pi}{8}s^2\)，</span>不是 <span class="fs-nw">\(\frac{\pi}{2}s^2\)。</span>高是底的 k 倍的长方形：<span class="fs-nw">\(A=k\,s^2\)。</span></span><span class="en"><b>The semicircle's radius is \(\frac s2\)</b>: area <span class="fs-nw">\(\frac12\pi\left(\frac s2\right)^2=\frac{\pi}{8}s^2\),</span> not <span class="fs-nw">\(\frac{\pi}{2}s^2\).</span> A rectangle whose height is k times its base: <span class="fs-nw">\(A=k\,s^2\).</span></span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>这类题没有 π</b>（除非截面是圆或半圆），也不用 <span class="fs-nw">\(R^2-r^2\)：</span><b>先相减得 s，再整体平方</b>，<span class="fs-nw">\((x-x^2)^2\ne x^2-x^4\)。</span></span><span class="en"><b>No π here</b> (unless the section is a circle or semicircle) and no <span class="fs-nw">\(R^2-r^2\):</span> <b>subtract first to get s, then square the whole thing</b>; <span class="fs-nw">\((x-x^2)^2\ne x^2-x^4\).</span></span></div>
+</article>
+</div>
+</section>
+
+<section class="fs-part" id="fs-app-p2">
+<h2 class="fs-part-h"><span class="zh">积分的应用 ② 平均值、弧长、近似和、反常积分</span><span class="en">Applications ② Average value, arc length, sums, improper integrals</span><small><span class="zh">对应 6.5、8.1、5.1–5.2 和 7.7、7.8</span><span class="en">sections 6.5, 8.1, 5.1–5.2 with 7.7, and 7.8</span></small></h2>
+<div class="fs-legend"><span><span class="zh">每格下面的“易错”是最常丢分的地方</span><span class="en">The TRAP rows are where points are lost most often</span></span></div>
+<div class="fs-grid">
+
+<article class="fs-box" id="fs-app-b5"><h3 class="fs-h"><span class="fs-n">5</span><span class="zh">平均值</span><span class="en">Average value</span></h3>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="fs-nw">\(\displaystyle f_{\text{avg}}=\frac{1}{b-a}\int_a^b f(x)\,\dd x\)</span></div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="fs-cond"><span class="zh">f 在 [a, b] 连续</span><span class="en">f continuous on [a, b]</span></span> <span class="zh"><b>积分中值定理</b>：[a, b] 内至少有一个 c 使 </span><span class="en"><b>Mean Value Theorem for Integrals</b>: there is at least one c in [a, b] with </span><span class="fs-nw">\(f(c)=f_{\text{avg}}\)</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>“f 的平均值”和“f 的平均变化率”是两回事</b>：</span><span class="en"><b>“Average value of f” and “average rate of change of f” are different</b>: </span><span class="fs-nw">\(\dfrac{1}{b-a}\displaystyle\int_a^b f\,\dd x\)</span> <span class="zh">对比</span><span class="en">versus</span> <span class="fs-nw">\(\dfrac{f(b)-f(a)}{b-a}\)</span></div>
+  <div class="fs-ex"><span class="fs-lab"><span class="zh">例</span><span class="en">EX</span></span> <span class="fs-nw">\(f(x)=x^2\)</span> <span class="zh">在 [1, 4]：平均值 </span><span class="en">on [1, 4]: average value </span><span class="fs-nw">\(\dfrac13\displaystyle\int_1^4x^2\,\dd x=7\)</span><span class="zh">；平均变化率 </span><span class="en">; average rate of change </span><span class="fs-nw">\(\dfrac{16-1}{3}=5\)</span></div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh">平均速度 = \(\dfrac{1}{b-a}\displaystyle\int_a^b v\,\dd t\) = 位移 ÷ 时间。平均值的单位和 f 的单位相同。<b>别忘了除以 \(b-a\)</b>。</span><span class="en">Average velocity = \(\dfrac{1}{b-a}\displaystyle\int_a^b v\,\dd t\) = displacement ÷ time. An average value has the same units as f. <b>Do not forget to divide by \(b-a\)</b>.</span></div>
+</article>
+
+<article class="fs-box" id="fs-app-b6"><h3 class="fs-h"><span class="fs-n">6</span><span class="zh">弧长</span><span class="en">Arc length</span></h3>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="fs-nw"><span class="fs-nw">\(y=f(x)\):</span></span> <span class="fs-nw">\(\displaystyle L=\int_a^b\sqrt{1+\left(\frac{\dd y}{\dd x}\right)^2}\,\dd x\)</span><br><span class="fs-nw"><span class="fs-nw">\(x=g(y)\):</span></span> <span class="fs-nw">\(\displaystyle L=\int_c^d\sqrt{1+\left(\frac{\dd x}{\dd y}\right)^2}\,\dd y\)</span></div>
+  <div class="fs-der"><span class="fs-lab"><span class="zh">步骤</span><span class="en">STEPS</span></span> <span class="zh"><span class="fs-step">1</span>求导；<span class="fs-step">2</span><b>平方</b>；<span class="fs-step">3</span><b>加 1</b>；<span class="fs-step">4</span>化简，看能不能写成完全平方；<span class="fs-step">5</span>开方后积分。</span><span class="en"><span class="fs-step">1</span>Differentiate. <span class="fs-step">2</span><b>Square</b>. <span class="fs-step">3</span><b>Add 1</b>. <span class="fs-step">4</span>Simplify and look for a perfect square. <span class="fs-step">5</span>Take the root and integrate.</span></div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>完全平方技巧</b>：若 \(y'=p-q\) 且 <span class="fs-nw">\(pq=\tfrac14\)，</span>则 </span><span class="en"><b>Perfect-square trick</b>: if \(y'=p-q\) with <span class="fs-nw">\(pq=\tfrac14\),</span> then </span><span class="fs-nw">\(1+(y')^2=(p+q)^2\)</span><span class="zh">，中间的减号变加号。</span><span class="en">: the minus in the middle becomes a plus.</span></div>
+  <div class="fs-ex"><span class="fs-lab"><span class="zh">例</span><span class="en">EX</span></span> <span class="fs-nw"><span class="fs-nw">\(y=\dfrac{x^3}{6}+\dfrac{1}{2x}\),</span></span> <span class="fs-nw"><span class="fs-nw">\(1\le x\le 2\):</span></span> <span class="fs-nw"><span class="fs-nw">\(y'=\dfrac{x^2}{2}-\dfrac{1}{2x^2}\),</span></span> <span class="fs-nw"><span class="fs-nw">\(1+(y')^2=\left(\dfrac{x^2}{2}+\dfrac{1}{2x^2}\right)^2\),</span></span> <span class="fs-nw">\(\displaystyle L=\int_1^2\left(\frac{x^2}{2}+\frac{1}{2x^2}\right)\dd x=\frac{17}{12}\)</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>根号不能拆</b>：<span class="fs-nw">\(\sqrt{1+u^2}\ne 1+u\)。</span>常见漏项：忘了平方、忘了加 1、展开 \((p-q)^2\) 时漏掉中间项 <span class="fs-nw">\(-2pq\)。</span></span><span class="en"><b>A square root does not split</b>: <span class="fs-nw">\(\sqrt{1+u^2}\ne 1+u\).</span> Usual slips: forgetting to square, forgetting the 1, dropping the middle term \(-2pq\) when expanding <span class="fs-nw">\((p-q)^2\).</span></span></div>
+</article>
+
+<article class="fs-box" id="fs-app-b7"><h3 class="fs-h"><span class="fs-n">7</span><span class="zh">黎曼和与梯形和</span><span class="en">Riemann and trapezoidal sums</span><span class="fs-hint"><span class="zh">表格题：宽度可以不相等</span><span class="en">table problems: widths may be unequal</span></span></h3>
+  <div class="fs-flex">
+    <svg width="190" height="100" viewBox="0 0 120 63" aria-label="one trapezoid under a concave up curve: the straight top edge lies above the curve">
+      <polygon points="18,10 104,44 104,56 18,56" fill="#eef1f0" stroke="#1b2320" stroke-width="1"/>
+      <path d="M18 10 Q46 44 104 44 L18 10 Z" fill="#f3c7ab" stroke="none"/>
+      <path d="M10 4 Q14 6 18 10 Q46 44 104 44 Q110 44 114 43" fill="none" stroke="#2a58a6" stroke-width="1.4"/>
+      <text x="8" y="36" class="fs-it">b₁</text><text x="107" y="53" class="fs-it">b₂</text><text x="58" y="62" class="fs-it">h</text>
+      <text x="62" y="20" fill="#b4501b" class="fs-it">½ (b₁ + b₂) h</text>
+    </svg>
+    <div>
+      <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh">一个梯形：</span><span class="en">One trapezoid: </span><span class="fs-nw">\(\tfrac12\,(b_1+b_2)\,h\)</span><span class="zh">，h 是小区间的<b>宽度</b>，<span class="fs-nw">\(b_1\)、</span>\(b_2\) 是两端的函数值。</span><span class="en">; h is the <b>width</b> of the subinterval, <span class="fs-nw">\(b_1\),</span> \(b_2\) are the function values at its ends.</span></div>
+    </div>
+  </div>
+  <table class="fs-mini">
+    <tr><th><span class="zh">每个小区间 <span class="fs-nw">\([x_{i-1},x_i]\)，</span>宽 \(\Delta x_i=x_i-x_{i-1}\)</span><span class="en">Each subinterval <span class="fs-nw">\([x_{i-1},x_i]\),</span> width \(\Delta x_i=x_i-x_{i-1}\)</span></th><th><span class="zh">这一块</span><span class="en">This piece</span></th></tr>
+    <tr><td><span class="zh">左和</span><span class="en">Left sum</span></td><td>\(f(x_{i-1})\,\Delta x_i\)</td></tr>
+    <tr><td><span class="zh">右和</span><span class="en">Right sum</span></td><td>\(f(x_i)\,\Delta x_i\)</td></tr>
+    <tr><td><span class="zh">中点和</span><span class="en">Midpoint sum</span></td><td>\(f\!\left(\tfrac{x_{i-1}+x_i}{2}\right)\Delta x_i\)</td></tr>
+    <tr><td><span class="zh">梯形和</span><span class="en">Trapezoidal sum</span></td><td>\(\tfrac12\big(f(x_{i-1})+f(x_i)\big)\Delta x_i\)</td></tr>
+  </table>
+  <div class="fs-ex"><span class="fs-lab"><span class="zh">例</span><span class="en">EX</span></span> <span class="zh">表：</span><span class="en">Table: </span><span class="fs-nw"><span class="fs-nw">\(x=0,\,2,\,5,\,6\);</span></span> <span class="fs-nw"><span class="fs-nw">\(f=3,\,7,\,4,\,6\).</span></span> <span class="zh">宽度是 2、3、1。</span><span class="en">Widths 2, 3, 1.</span><br><span class="zh">梯形和 </span><span class="en">Trapezoidal </span><span class="fs-nw">\(\tfrac12(3+7)(2)+\tfrac12(7+4)(3)\)</span> <span class="fs-nw">\(+\,\tfrac12(4+6)(1)=31.5\)</span><br><span class="zh">左和 </span><span class="en">Left </span><span class="fs-nw"><span class="fs-nw">\(3(2)+7(3)+4(1)=31\);</span></span> <span class="zh">右和 </span><span class="en">right </span><span class="fs-nw">\(7(2)+4(3)+6(1)=32\)</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>宽度不相等时不能用“\(\frac{\Delta x}{2}\big[f_0+2f_1+\cdots+f_n\big]\)”</b>，每块单独算。先把每个宽度写在表格上方。梯形和总等于左和与右和的平均，可以用来检查。</span><span class="en"><b>With unequal widths you cannot use “\(\frac{\Delta x}{2}\big[f_0+2f_1+\cdots+f_n\big]\)”</b>; compute each piece separately. Write every width above the table first. The trapezoidal sum always equals the average of the left and right sums: use that as a check.</span></div>
+  <table class="fs-mini">
+    <tr><th><span class="zh">f 在区间上</span><span class="en">f on the interval</span></th><th><span class="zh">偏大</span><span class="en">Overestimate</span></th><th><span class="zh">偏小</span><span class="en">Underestimate</span></th></tr>
+    <tr><td><span class="zh">递增</span><span class="en">increasing</span></td><td><span class="zh">右和</span><span class="en">right sum</span></td><td><span class="zh">左和</span><span class="en">left sum</span></td></tr>
+    <tr><td><span class="zh">递减</span><span class="en">decreasing</span></td><td><span class="zh">左和</span><span class="en">left sum</span></td><td><span class="zh">右和</span><span class="en">right sum</span></td></tr>
+    <tr><td><span class="zh">上凹</span><span class="en">concave up</span></td><td><span class="zh">梯形和</span><span class="en">trapezoidal</span></td><td><span class="zh">中点和</span><span class="en">midpoint</span></td></tr>
+    <tr><td><span class="zh">下凹</span><span class="en">concave down</span></td><td><span class="zh">中点和</span><span class="en">midpoint</span></td><td><span class="zh">梯形和</span><span class="en">trapezoidal</span></td></tr>
+  </table>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>左和、右和看增减；梯形和、中点和看凹凸</b>。上凹时弦在曲线上方，所以梯形和偏大（上图橙色部分是多算的）。</span><span class="en"><b>Left and right sums depend on increasing/decreasing; trapezoidal and midpoint depend on concavity</b>. For a concave up curve the chord is above the curve, so the trapezoid overestimates (the orange sliver in the figure).</span></div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>黎曼和的极限就是定积分</b>：</span><span class="en"><b>The limit of a Riemann sum is a definite integral</b>: </span><span class="fs-nw"><span class="fs-nw">\(\displaystyle\lim_{n\to\infty}\sum_{i=1}^{n}f(a+i\,\Delta x)\,\Delta x=\int_a^b f(x)\,\dd x\),</span></span> <span class="fs-nw">\(\Delta x=\dfrac{b-a}{n}\)</span></div>
+  <div class="fs-ex"><span class="fs-lab"><span class="zh">例</span><span class="en">EX</span></span> <span class="fs-nw">\(\displaystyle\lim_{n\to\infty}\sum_{i=1}^{n}\left(2+\frac{3i}{n}\right)^{2}\frac{3}{n}=\int_2^5x^2\,\dd x\)</span><span class="zh">：<span class="fs-nw">\(\Delta x=\frac3n\)，</span><span class="fs-nw">\(a=2\)，</span><span class="fs-nw">\(b=a+3=5\)。</span></span><span class="en">: <span class="fs-nw">\(\Delta x=\frac3n\),</span> <span class="fs-nw">\(a=2\),</span> <span class="fs-nw">\(b=a+3=5\).</span></span></div>
+</article>
+
+<article class="fs-box" id="fs-app-b8"><h3 class="fs-h"><span class="fs-n">8</span><span class="zh">反常积分：两种类型</span><span class="en">Improper integrals: the two types</span><span class="fs-hint"><span class="zh">都要写成极限</span><span class="en">always write a limit</span></span></h3>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>类型 1：区间无穷</b></span><span class="en"><b>Type 1: infinite interval</b></span><br><span class="fs-nw">\(\displaystyle\int_a^{\infty}f(x)\,\dd x=\lim_{t\to\infty}\int_a^t f(x)\,\dd x\)</span><br><span class="fs-nw">\(\displaystyle\int_{-\infty}^{b}f(x)\,\dd x=\lim_{t\to-\infty}\int_t^b f(x)\,\dd x\)</span></div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>类型 2：被积函数在某点趋于无穷</b>（竖直渐近线）</span><span class="en"><b>Type 2: the integrand blows up at a point</b> (vertical asymptote)</span><br><span class="zh">在 a 处：</span><span class="en">at a: </span><span class="fs-nw">\(\displaystyle\int_a^b f\,\dd x=\lim_{t\to a^+}\int_t^b f\,\dd x\)</span><br><span class="zh">在 b 处：</span><span class="en">at b: </span><span class="fs-nw">\(\displaystyle\int_a^b f\,\dd x=\lim_{t\to b^-}\int_a^t f\,\dd x\)</span></div>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh"><b>要分开的两种情况</b>：\(\displaystyle\int_{-\infty}^{\infty}\) 在任意一点 c 分开；间断点 c 在区间<b>内部</b>时在 c 分开。<b>两部分都收敛才收敛，有一部分发散就发散</b>。</span><span class="en"><b>Two cases that must be split</b>: \(\displaystyle\int_{-\infty}^{\infty}\) at any point c; a discontinuity c <b>inside</b> the interval, at c. <b>Convergent only if both parts converge; if either diverges, the whole integral diverges</b>.</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>先检查区间内有没有让分母为 0 的点</b>。</span><span class="en"><b>First check the interval for points where the denominator is 0</b>. </span><span class="fs-nw">\(\displaystyle\int_{-1}^{1}\frac{1}{x^2}\,\dd x\)</span> <span class="zh">直接代得 −2 是错的：0 是间断点，积分<b>发散</b>。</span><span class="en">is not −2: 0 is a discontinuity and the integral <b>diverges</b>.</span></div>
+  <div class="fs-ex"><span class="fs-lab"><span class="zh">写法</span><span class="en">WRITE</span></span> <span class="fs-nw">\(\displaystyle\int_0^{\infty}e^{-2x}\,\dd x=\lim_{t\to\infty}\Big[-\tfrac12e^{-2x}\Big]_0^t\)</span> <span class="fs-nw">\(\displaystyle=\lim_{t\to\infty}\left(-\tfrac12e^{-2t}+\tfrac12\right)=\tfrac12\)</span><span class="zh">，收敛。</span><span class="en">, converges.</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>答案要有三样</b>：极限符号、算出的极限、结论“收敛于…”或“发散”。不能把 ∞ 直接代进去写 <span class="fs-nw">\(e^{-\infty}\)。</span></span><span class="en"><b>The answer needs three things</b>: the limit notation, the value of the limit, and the conclusion “converges to …” or “diverges”. Never plug in ∞ and write <span class="fs-nw">\(e^{-\infty}\).</span></span></div>
+</article>
+
+<article class="fs-box" id="fs-app-b9"><h3 class="fs-h"><span class="fs-n">9</span><span class="zh">p 积分与常用极限</span><span class="en">p-integrals and common limits</span></h3>
+  <table>
+    <tr><th></th><th><span class="zh">收敛</span><span class="en">Converges</span></th><th><span class="zh">发散</span><span class="en">Diverges</span></th></tr>
+    <tr><td>\(\displaystyle\int_1^{\infty}\frac{1}{x^p}\,\dd x\)</td><td>\(p&gt;1\)</td><td>\(p\le 1\)</td></tr>
+    <tr><td>\(\displaystyle\int_0^{1}\frac{1}{x^p}\,\dd x\)</td><td>\(p&lt;1\)</td><td>\(p\ge 1\)</td></tr>
+  </table>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh">收敛时的值：</span><span class="en">Values when convergent: </span><span class="fs-nw"><span class="fs-nw">\(\displaystyle\int_1^{\infty}\frac{\dd x}{x^p}=\frac{1}{p-1}\),</span></span> <span class="fs-nw">\(\displaystyle\int_0^{1}\frac{\dd x}{x^p}=\frac{1}{1-p}\)</span></div>
+  <div class="fs-m-row"><span class="fs-tag fs-m"><span class="zh">易错</span><span class="en">TRAP</span></span> <span class="zh"><b>两条规则方向相反</b>，\(p=1\)（即 <span class="fs-nw">\(\frac1x\)）</span><b>两边都发散</b>。</span><span class="en"><b>The two rules point in opposite directions</b>, and \(p=1\) (that is <span class="fs-nw">\(\frac1x\))</span> <b>diverges in both</b>. </span><span class="fs-nw">\(\displaystyle\int_1^{\infty}\frac{\dd x}{\sqrt{x}}\)</span> <span class="zh">发散，</span><span class="en">diverges, </span><span class="fs-nw">\(\displaystyle\int_0^{1}\frac{\dd x}{\sqrt{x}}=2\)</span> <span class="zh">收敛。</span><span class="en">converges.</span></div>
+  <table class="fs-mini">
+    <tr><th>\(t\to\infty\)</th><th>\(t\to0^+\)</th></tr>
+    <tr><td>\(e^{-t}\to0\)</td><td>\(\ln t\to-\infty\)</td></tr>
+    <tr><td>\(\dfrac1t\to0\)</td><td>\(\dfrac1t\to\infty\)</td></tr>
+    <tr><td>\(\ln t\to\infty\)</td><td>\(t\ln t\to0\)</td></tr>
+    <tr><td>\(\arctan t\to\dfrac{\pi}{2}\)</td><td>\(\sqrt{t}\to0\)</td></tr>
+    <tr><td>\(t\,e^{-t}\to0\)</td><td></td></tr>
+  </table>
+  <div class="fs-g-row"><span class="fs-tag fs-g"><span class="zh">必背</span><span class="en">MUST KNOW</span></span> <span class="zh">\(t\to-\infty\) 时 <span class="fs-nw">\(\arctan t\to-\dfrac{\pi}{2}\)，</span><span class="fs-nw">\(e^{t}\to0\)。</span>\(t\,e^{-t}\) 和 \(t\ln t\) 的极限用洛必达法则得出。</span><span class="en">As <span class="fs-nw">\(t\to-\infty\):</span> <span class="fs-nw">\(\arctan t\to-\dfrac{\pi}{2}\),</span> <span class="fs-nw">\(e^{t}\to0\).</span> The limits of \(t\,e^{-t}\) and \(t\ln t\) come from L'Hospital's rule.</span></div>
+  <div class="fs-ex"><span class="fs-lab"><span class="zh">例</span><span class="en">EX</span></span> <span class="fs-nw">\(\displaystyle\int_1^{\infty}\frac{\dd x}{1+x^2}=\lim_{t\to\infty}\big(\arctan t-\arctan 1\big)\)</span> <span class="fs-nw">\(=\tfrac{\pi}{2}-\tfrac{\pi}{4}=\tfrac{\pi}{4}\)</span><span class="zh">，收敛。</span><span class="en">, converges.</span></div>
+</article>
+</div>
+<p class="fs-foot"><span class="zh">面积、体积、弧长、总路程都不可能是负数；算出负数先查减法顺序和上下限。</span><span class="en">Area, volume, arc length and total distance can never be negative; if you get a negative number, check the order of subtraction and the limits.</span></p>
+</section>
+</div>

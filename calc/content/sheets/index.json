@@ -1,0 +1,463 @@
+[
+ {
+  "id": "der",
+  "zh": "求导公式",
+  "en": "Derivative formulas",
+  "bilingual": true,
+  "desc": {
+   "zh": "求导法则、三角、反三角、指数和对数的导数公式；隐函数求导、反函数的导数、对数求导法、线性化、相关变化率的固定步骤。",
+   "en": "The rules and the derivative table (trig, inverse trig, exponential, logarithm); fixed steps for implicit differentiation, the derivative of an inverse, logarithmic differentiation, linearization and related rates."
+  },
+  "print": {},
+  "parts": [
+   {
+    "id": "fs-der-p1",
+    "zh": "求导公式 ① 法则与公式表",
+    "en": "Derivatives ① Rules and the formula table"
+   },
+   {
+    "id": "fs-der-p2",
+    "zh": "求导公式 ② 五种固定做法",
+    "en": "Derivatives ② Five standard procedures"
+   }
+  ],
+  "boxes": [
+   {
+    "id": "fs-der-b1",
+    "n": "1",
+    "part": 1,
+    "zh": "基本法则",
+    "en": "The basic rules"
+   },
+   {
+    "id": "fs-der-b2",
+    "n": "2",
+    "part": 1,
+    "zh": "三角函数（六个）",
+    "en": "Trig functions (all six)"
+   },
+   {
+    "id": "fs-der-b3",
+    "n": "3",
+    "part": 1,
+    "zh": "反三角函数",
+    "en": "Inverse trig functions"
+   },
+   {
+    "id": "fs-der-b4",
+    "n": "4",
+    "part": 1,
+    "zh": "指数与对数",
+    "en": "Exponentials and logarithms"
+   },
+   {
+    "id": "fs-der-b5",
+    "n": "5",
+    "part": 2,
+    "zh": "隐函数求导",
+    "en": "Implicit differentiation"
+   },
+   {
+    "id": "fs-der-b6",
+    "n": "6",
+    "part": 2,
+    "zh": "反函数的导数",
+    "en": "Derivative of an inverse function"
+   },
+   {
+    "id": "fs-der-b7",
+    "n": "7",
+    "part": 2,
+    "zh": "对数求导法",
+    "en": "Logarithmic differentiation"
+   },
+   {
+    "id": "fs-der-b8",
+    "n": "8",
+    "part": 2,
+    "zh": "切线与线性化",
+    "en": "Tangent line and linearization"
+   },
+   {
+    "id": "fs-der-b9",
+    "n": "9",
+    "part": 2,
+    "zh": "相关变化率",
+    "en": "Related rates"
+   }
+  ]
+ },
+ {
+  "id": "int",
+  "zh": "积分公式与方法",
+  "en": "Integration formulas & techniques",
+  "bilingual": true,
+  "desc": {
+   "zh": "基本积分表、定积分的性质、微积分基本定理、净变化与总路程；换元、分部积分、三角积分、部分分式，以及怎么选方法。",
+   "en": "The antiderivative table, properties of definite integrals, the Fundamental Theorem, net change and total distance; u-substitution, integration by parts, trig integrals, partial fractions, and how to choose a method."
+  },
+  "print": {},
+  "parts": [
+   {
+    "id": "fs-int-p1",
+    "zh": "积分 ① 公式、性质与基本定理",
+    "en": "Integrals ① Formulas, properties and the FTC"
+   },
+   {
+    "id": "fs-int-p2",
+    "zh": "积分 ② 四种方法和怎么选",
+    "en": "Integrals ② Four techniques and how to choose"
+   }
+  ],
+  "boxes": [
+   {
+    "id": "fs-int-b1",
+    "n": "1",
+    "part": 1,
+    "zh": "基本积分表",
+    "en": "Basic antiderivatives"
+   },
+   {
+    "id": "fs-int-b2",
+    "n": "2",
+    "part": 1,
+    "zh": "tan、cot、sec、csc 的积分",
+    "en": "Integrals of tan, cot, sec, csc"
+   },
+   {
+    "id": "fs-int-b3",
+    "n": "3",
+    "part": 1,
+    "zh": "反三角型，以及里面是 ax + b",
+    "en": "Inverse trig forms; inside ax + b"
+   },
+   {
+    "id": "fs-int-b4",
+    "n": "4",
+    "part": 1,
+    "zh": "定积分的性质",
+    "en": "Properties of definite integrals"
+   },
+   {
+    "id": "fs-int-b5",
+    "n": "5",
+    "part": 1,
+    "zh": "微积分基本定理（FTC）",
+    "en": "Fundamental Theorem of Calculus"
+   },
+   {
+    "id": "fs-int-b6",
+    "n": "6",
+    "part": 1,
+    "zh": "净变化与直线运动",
+    "en": "Net change and motion on a line"
+   },
+   {
+    "id": "fs-int-b7",
+    "n": "7",
+    "part": 2,
+    "zh": "换元法",
+    "en": "u-substitution"
+   },
+   {
+    "id": "fs-int-b8",
+    "n": "8",
+    "part": 2,
+    "zh": "分部积分",
+    "en": "Integration by parts"
+   },
+   {
+    "id": "fs-int-b9",
+    "n": "9",
+    "part": 2,
+    "zh": "三角积分",
+    "en": "Trig integrals"
+   },
+   {
+    "id": "fs-int-b10",
+    "n": "10",
+    "part": 2,
+    "zh": "部分分式",
+    "en": "Partial fractions"
+   },
+   {
+    "id": "fs-int-b11",
+    "n": "11",
+    "part": 2,
+    "zh": "选哪种方法",
+    "en": "Which method?"
+   }
+  ]
+ },
+ {
+  "id": "app",
+  "zh": "积分的应用",
+  "en": "Applications of integrals",
+  "bilingual": true,
+  "desc": {
+   "zh": "面积、圆盘与垫圈、已知截面的体积、平均值、弧长、黎曼和与梯形和、反常积分。",
+   "en": "Area, disk and washer, volumes with known cross-sections, average value, arc length, Riemann and trapezoidal sums, improper integrals."
+  },
+  "print": {},
+  "parts": [
+   {
+    "id": "fs-app-p1",
+    "zh": "积分的应用 ① 面积与体积",
+    "en": "Applications ① Area and volume"
+   },
+   {
+    "id": "fs-app-p2",
+    "zh": "积分的应用 ② 平均值、弧长、近似和、反常积分",
+    "en": "Applications ② Average value, arc length, sums, improper integrals"
+   }
+  ],
+  "boxes": [
+   {
+    "id": "fs-app-b1",
+    "n": "1",
+    "part": 1,
+    "zh": "两条曲线之间的面积",
+    "en": "Area between curves"
+   },
+   {
+    "id": "fs-app-b2",
+    "n": "2",
+    "part": 1,
+    "zh": "旋转体：圆盘与垫圈",
+    "en": "Disk and washer"
+   },
+   {
+    "id": "fs-app-b3",
+    "n": "3",
+    "part": 1,
+    "zh": "R 和 r 怎么写",
+    "en": "How to write R and r"
+   },
+   {
+    "id": "fs-app-b4",
+    "n": "4",
+    "part": 1,
+    "zh": "已知截面的立体",
+    "en": "Solids with known cross-sections"
+   },
+   {
+    "id": "fs-app-b5",
+    "n": "5",
+    "part": 2,
+    "zh": "平均值",
+    "en": "Average value"
+   },
+   {
+    "id": "fs-app-b6",
+    "n": "6",
+    "part": 2,
+    "zh": "弧长",
+    "en": "Arc length"
+   },
+   {
+    "id": "fs-app-b7",
+    "n": "7",
+    "part": 2,
+    "zh": "黎曼和与梯形和",
+    "en": "Riemann and trapezoidal sums"
+   },
+   {
+    "id": "fs-app-b8",
+    "n": "8",
+    "part": 2,
+    "zh": "反常积分：两种类型",
+    "en": "Improper integrals: the two types"
+   },
+   {
+    "id": "fs-app-b9",
+    "n": "9",
+    "part": 2,
+    "zh": "p 积分与常用极限",
+    "en": "p-integrals and common limits"
+   }
+  ]
+ },
+ {
+  "id": "thm",
+  "zh": "极限与定理的条件",
+  "en": "Limits & theorems",
+  "bilingual": true,
+  "desc": {
+   "zh": "极限的算法、无穷远处的极限、连续与可导、导数的定义；介值、极值、中值、罗尔四个定理的条件和结论，极值与拐点的判别，看 f′ 的图，洛必达法则，最优化。",
+   "en": "Evaluating limits, limits at infinity, continuity and differentiability, the definition of the derivative; conditions and conclusions of the IVT, EVT, MVT and Rolle's Theorem, tests for extrema and inflection points, reading a graph of f′, L'Hospital's Rule, optimization."
+  },
+  "print": {},
+  "parts": [
+   {
+    "id": "fs-thm-p1",
+    "zh": "极限与定理 ① 极限、连续、可导",
+    "en": "Limits & theorems ① Limits, continuity, differentiability"
+   },
+   {
+    "id": "fs-thm-p2",
+    "zh": "极限与定理 ② 定理的条件、图像分析",
+    "en": "Limits & theorems ② Conditions of the theorems, graph analysis"
+   }
+  ],
+  "boxes": [
+   {
+    "id": "fs-thm-b1",
+    "n": "1",
+    "part": 1,
+    "zh": "求极限的顺序",
+    "en": "How to evaluate a limit"
+   },
+   {
+    "id": "fs-thm-b2",
+    "n": "2",
+    "part": 1,
+    "zh": "无穷远处的极限与渐近线",
+    "en": "Limits at infinity and asymptotes"
+   },
+   {
+    "id": "fs-thm-b3",
+    "n": "3",
+    "part": 1,
+    "zh": "连续",
+    "en": "Continuity"
+   },
+   {
+    "id": "fs-thm-b4",
+    "n": "4",
+    "part": 1,
+    "zh": "可导与连续的关系",
+    "en": "Differentiable versus continuous"
+   },
+   {
+    "id": "fs-thm-b5",
+    "n": "5",
+    "part": 1,
+    "zh": "导数的定义",
+    "en": "Definition of the derivative"
+   },
+   {
+    "id": "fs-thm-b6",
+    "n": "6",
+    "part": 2,
+    "zh": "四个存在性定理",
+    "en": "Four existence theorems"
+   },
+   {
+    "id": "fs-thm-b7",
+    "n": "7",
+    "part": 2,
+    "zh": "极值的两种判别法",
+    "en": "Extrema: derivative tests"
+   },
+   {
+    "id": "fs-thm-b8",
+    "n": "8",
+    "part": 2,
+    "zh": "凹凸与拐点",
+    "en": "Concavity and inflection points"
+   },
+   {
+    "id": "fs-thm-b9",
+    "n": "9",
+    "part": 2,
+    "zh": "看 f' 的图像，说 f 的性质",
+    "en": "Reading the graph of f' to describe f"
+   },
+   {
+    "id": "fs-thm-b10",
+    "n": "10",
+    "part": 2,
+    "zh": "洛必达法则",
+    "en": "L'Hospital's Rule"
+   },
+   {
+    "id": "fs-thm-b11",
+    "n": "11",
+    "part": 2,
+    "zh": "最优化问题",
+    "en": "Optimization"
+   }
+  ]
+ },
+ {
+  "id": "care",
+  "zh": "粗心检查清单",
+  "en": "Careless-error checklist",
+  "bilingual": true,
+  "desc": {
+   "zh": "每道题的三步：读题圈词、写出每一步、做完 10 秒检查；再加一张“容易犯的错和对应检查”的对照表。",
+   "en": "Three steps for every question: circle the key words, write each step, do the 10-second check; plus tables matching each common slip with its check."
+  },
+  "print": {},
+  "parts": [
+   {
+    "id": "fs-care-p1",
+    "zh": "粗心检查清单 ① 每道题的三步",
+    "en": "Careless-error checklist ① Three steps for every question"
+   },
+   {
+    "id": "fs-care-p2",
+    "zh": "粗心检查清单 ② 具体的错和 10 秒检查",
+    "en": "Careless-error checklist ② Specific slips and their 10-second checks"
+   }
+  ],
+  "boxes": [
+   {
+    "id": "fs-care-b1",
+    "n": "1",
+    "part": 1,
+    "zh": "动笔前：读题 5 秒",
+    "en": "Before: 5 seconds of reading"
+   },
+   {
+    "id": "fs-care-b2",
+    "n": "2",
+    "part": 1,
+    "zh": "做题时：写出来，不心算",
+    "en": "During: write every step"
+   },
+   {
+    "id": "fs-care-b3",
+    "n": "3",
+    "part": 1,
+    "zh": "做完后：10 秒检查",
+    "en": "After: the 10-second check"
+   },
+   {
+    "id": "fs-care-b4",
+    "n": "4",
+    "part": 1,
+    "zh": "时间不够检查怎么办",
+    "en": "Making time to check"
+   },
+   {
+    "id": "fs-care-b5",
+    "n": "5",
+    "part": 2,
+    "zh": "读题和抄题",
+    "en": "Reading and copying"
+   },
+   {
+    "id": "fs-care-b6",
+    "n": "6",
+    "part": 2,
+    "zh": "积分",
+    "en": "Integration"
+   },
+   {
+    "id": "fs-care-b7",
+    "n": "7",
+    "part": 2,
+    "zh": "求导、体积、反常积分",
+    "en": "Derivatives, volume, improper ∫"
+   },
+   {
+    "id": "fs-care-b8",
+    "n": "8",
+    "part": 2,
+    "zh": "简答题的写法",
+    "en": "Writing free-response answers"
+   }
+  ]
+ }
+]

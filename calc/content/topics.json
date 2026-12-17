@@ -1,0 +1,294 @@
+{
+ "groups": [
+  {
+   "id": "C2",
+   "zh": "极限与连续",
+   "en": "Limits & Continuity",
+   "ch": 2
+  },
+  {
+   "id": "C3",
+   "zh": "求导法则",
+   "en": "Differentiation Rules",
+   "ch": 3
+  },
+  {
+   "id": "C4",
+   "zh": "导数的应用",
+   "en": "Applications of Derivatives",
+   "ch": 4
+  },
+  {
+   "id": "C5",
+   "zh": "积分与微积分基本定理",
+   "en": "Integrals & the FTC",
+   "ch": 5
+  },
+  {
+   "id": "C6",
+   "zh": "面积、体积与平均值",
+   "en": "Area, Volume & Average Value",
+   "ch": 6
+  },
+  {
+   "id": "C7",
+   "zh": "积分技巧、反常积分与弧长",
+   "en": "Integration Techniques, Improper Integrals & Arc Length",
+   "ch": 7
+  }
+ ],
+ "topics": [
+  {
+   "id": "lim-eval",
+   "grp": "C2",
+   "ced": "2.2–2.3",
+   "w": 0.035,
+   "prior": 0.2,
+   "zh": "求极限：代数化简、单侧极限、看图",
+   "en": "Evaluating limits: algebra, one-sided limits, graphs"
+  },
+  {
+   "id": "lim-inf",
+   "grp": "C2",
+   "ced": "2.6",
+   "w": 0.03,
+   "prior": 0.2,
+   "zh": "无穷远处的极限与渐近线",
+   "en": "Limits at infinity & asymptotes"
+  },
+  {
+   "id": "lim-cont",
+   "grp": "C2",
+   "ced": "2.5",
+   "w": 0.03,
+   "prior": 0.2,
+   "zh": "连续性与介值定理",
+   "en": "Continuity & the Intermediate Value Theorem"
+  },
+  {
+   "id": "der-def",
+   "grp": "C2",
+   "ced": "2.7–2.8",
+   "w": 0.04,
+   "prior": 0.2,
+   "zh": "导数的定义、可导性与导数的含义",
+   "en": "Definition of the derivative, differentiability, meaning of f′"
+  },
+  {
+   "id": "der-rules",
+   "grp": "C3",
+   "ced": "3.1–3.4, 3.6",
+   "w": 0.05,
+   "prior": 0.3,
+   "zh": "求导法则：乘、商、链式，三角、指数、对数",
+   "en": "Derivative rules: product, quotient, chain; trig, exp, log"
+  },
+  {
+   "id": "der-implicit",
+   "grp": "C3",
+   "ced": "3.5–3.6",
+   "w": 0.035,
+   "prior": 0.2,
+   "zh": "隐函数求导、反三角函数与对数求导",
+   "en": "Implicit differentiation, inverse trig & logarithmic differentiation"
+  },
+  {
+   "id": "der-inverse",
+   "grp": "C3",
+   "ced": "3.6",
+   "w": 0.02,
+   "prior": 0.1,
+   "zh": "反函数的导数",
+   "en": "Derivative of an inverse function"
+  },
+  {
+   "id": "der-rates",
+   "grp": "C3",
+   "ced": "3.7, 3.9",
+   "w": 0.035,
+   "prior": 0.0,
+   "zh": "相关变化率与直线运动",
+   "en": "Related rates & motion along a line"
+  },
+  {
+   "id": "app-extrema",
+   "grp": "C4",
+   "ced": "4.1",
+   "w": 0.03,
+   "prior": 0.1,
+   "zh": "极值、临界点与闭区间上的最值",
+   "en": "Extrema, critical points & absolute extrema on a closed interval"
+  },
+  {
+   "id": "app-mvt",
+   "grp": "C4",
+   "ced": "4.2",
+   "w": 0.025,
+   "prior": 0.1,
+   "zh": "罗尔定理与中值定理",
+   "en": "Rolle’s Theorem & the Mean Value Theorem"
+  },
+  {
+   "id": "app-shape",
+   "grp": "C4",
+   "ced": "4.3, 4.5",
+   "w": 0.055,
+   "prior": 0.1,
+   "zh": "增减、凹凸、拐点，读 f′ 和 f″ 的图",
+   "en": "Increasing/decreasing, concavity, inflection; reading graphs of f′ and f″"
+  },
+  {
+   "id": "app-lhop",
+   "grp": "C4",
+   "ced": "4.4",
+   "w": 0.035,
+   "prior": 0.1,
+   "zh": "洛必达法则与不定式",
+   "en": "L’Hospital’s Rule & indeterminate forms"
+  },
+  {
+   "id": "app-opt",
+   "grp": "C4",
+   "ced": "4.7",
+   "w": 0.025,
+   "prior": 0.0,
+   "zh": "最优化问题",
+   "en": "Optimization"
+  },
+  {
+   "id": "int-anti",
+   "grp": "C5",
+   "ced": "4.9, 5.4",
+   "w": 0.035,
+   "prior": -0.2,
+   "zh": "原函数与基本积分公式",
+   "en": "Antiderivatives & basic integration formulas"
+  },
+  {
+   "id": "int-riemann",
+   "grp": "C5",
+   "ced": "5.1–5.2",
+   "w": 0.035,
+   "prior": -0.3,
+   "zh": "黎曼和、定积分的定义、表格估算",
+   "en": "Riemann sums, the definite integral as a limit, estimating from tables"
+  },
+  {
+   "id": "int-props",
+   "grp": "C5",
+   "ced": "5.2",
+   "w": 0.045,
+   "prior": -0.3,
+   "zh": "定积分的性质与看图求积分",
+   "en": "Properties of definite integrals & integrals from graphs"
+  },
+  {
+   "id": "int-ftc",
+   "grp": "C5",
+   "ced": "5.3–5.4",
+   "w": 0.065,
+   "prior": -0.4,
+   "zh": "微积分基本定理、变限积分求导、净变化量",
+   "en": "FTC, derivatives of integral functions, net change"
+  },
+  {
+   "id": "int-usub",
+   "grp": "C5",
+   "ced": "5.5",
+   "w": 0.06,
+   "prior": -0.4,
+   "zh": "u 换元（含定积分换限）",
+   "en": "u-substitution, including changing limits"
+  },
+  {
+   "id": "vol-area",
+   "grp": "C6",
+   "ced": "6.1",
+   "w": 0.035,
+   "prior": -0.3,
+   "zh": "曲线间的面积（竖切与横切）",
+   "en": "Area between curves (vertical & horizontal slices)"
+  },
+  {
+   "id": "vol-rev",
+   "grp": "C6",
+   "ced": "6.2",
+   "w": 0.045,
+   "prior": -0.4,
+   "zh": "旋转体体积：圆盘与垫圈",
+   "en": "Volumes of revolution: disks & washers"
+  },
+  {
+   "id": "vol-cross",
+   "grp": "C6",
+   "ced": "6.2",
+   "w": 0.02,
+   "prior": -0.4,
+   "zh": "已知截面的体积",
+   "en": "Volumes with known cross-sections"
+  },
+  {
+   "id": "vol-avg",
+   "grp": "C6",
+   "ced": "6.5",
+   "w": 0.02,
+   "prior": -0.3,
+   "zh": "函数的平均值",
+   "en": "Average value of a function"
+  },
+  {
+   "id": "tech-parts",
+   "grp": "C7",
+   "ced": "7.1",
+   "w": 0.04,
+   "prior": -0.4,
+   "zh": "分部积分",
+   "en": "Integration by parts"
+  },
+  {
+   "id": "tech-trig",
+   "grp": "C7",
+   "ced": "7.2",
+   "w": 0.02,
+   "prior": -0.5,
+   "zh": "三角积分",
+   "en": "Trigonometric integrals"
+  },
+  {
+   "id": "tech-pf",
+   "grp": "C7",
+   "ced": "7.4",
+   "w": 0.035,
+   "prior": -0.4,
+   "zh": "部分分式积分",
+   "en": "Integration by partial fractions"
+  },
+  {
+   "id": "tech-trap",
+   "grp": "C7",
+   "ced": "7.7",
+   "w": 0.025,
+   "prior": -0.3,
+   "zh": "梯形和",
+   "en": "Trapezoidal sums"
+  },
+  {
+   "id": "tech-improper",
+   "grp": "C7",
+   "ced": "7.8",
+   "w": 0.04,
+   "prior": -0.4,
+   "zh": "反常积分与敛散性",
+   "en": "Improper integrals: convergence & divergence"
+  },
+  {
+   "id": "tech-arc",
+   "grp": "C7",
+   "ced": "8.1",
+   "w": 0.025,
+   "prior": -0.4,
+   "zh": "弧长",
+   "en": "Arc length"
+  }
+ ]
+}
