@@ -1031,6 +1031,273 @@ window.DATA = {
 "Growth in wealth vs. growth in character (“the permanent element in us”)."
 ]
 ],
+"context": "Mohandas K. Gandhi (1869–1948), a lawyer trained in London, spent about twenty years in South Africa leading the Indian community’s nonviolent resistance (satyagraha) to racial discrimination before returning to India. He gave this speech on December 22, 1916, to the Economics Society of Muir Central College in Allahabad, an audience of Hindu and Christian scholars and students who had asked him to speak on “economic progress.” India was a British colony, and World War I was being fought in Europe, so the closing lines about armaments and “hostile forces” were not abstract. Many educated Indians hoped India could grow strong by industrializing on the Western model; Gandhi had already attacked modern industrial civilization in his 1909 book Hind Swaraj, and here he presses that critique on future economists.",
+"walk": [
+{
+"pg": 2,
+"title": "A humble outsider’s opening",
+"anchor": "Frankly and truly, I know very little of economics, as you naturally understand them",
+"says": "Gandhi tells the economics society he is “ill-fitted” for the task: a friend’s cross-examination exposed that he has never read Mill, Marshall or Adam Smith. Instead he trusts “a little voice within us” that keeps him on “the straight and narrow way,” and he asks them to take his talk as a diversion, like “an occasional fast after a series of sumptuous feasts.”",
+"does": "Self-deprecating ethos disarms an expert audience while quietly moving the source of authority from textbooks to conscience and experience. The fast-after-feasts image previews his theme: restraint is healthy.",
+"page": 2,
+"boxes": [
+[
+0.3067,
+0.4316,
+0.468,
+0.0283
+],
+[
+0.069,
+0.4521,
+0.2867,
+0.0306
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Defining and enlarging the question",
+"anchor": "we mean material advancement without limit and by real progress we mean moral progress",
+"says": "He defines economic progress as “material advancement without limit” and real progress as moral progress, the “progress of the permanent element in us.” He widens the topic to whether moral progress always rises with material progress, and argues that since nothing in the universe is at “perfect rest,” material progress must either advance moral progress or clash with it.",
+"does": "The words “without limit” let him attack excess rather than ordinary livelihood. The either/or framing is the hinge of the speech: once he shows wealth does not reliably improve people, the only option his framework leaves is that it works against them.",
+"page": 3,
+"boxes": [
+[
+0.7917,
+0.1279,
+0.0567,
+0.0543
+],
+[
+0.2055,
+0.1493,
+0.6446,
+0.0481
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Conceding the starving millions",
+"anchor": "No one has ever suggested that grinding pauperism can lead to anything else than moral degradation",
+"says": "Opponents point to Sir William Wilson Hunter’s report that thirty million Indians live on one meal a day and say material needs must come first; Gandhi agrees that extreme poverty degrades and that everyone has a right to food, clothing and shelter. But he calls it absurd to turn that case into a universal law (“hard cases make bad law”), and he proposes a new yardstick: a country is well ordered when there is “absence of starvation among its masses,” not when it has many millionaires.",
+"does": "Concession and rebuttal: it shields him from the charge of romanticizing poverty and narrows the dispute to wealth beyond sufficiency. The “test of orderliness” becomes the moral center of the speech and a standard any essay can use.",
+"page": 3,
+"boxes": [
+[
+0.612,
+0.4487,
+0.2434,
+0.0253
+],
+[
+0.1934,
+0.4697,
+0.5646,
+0.0231
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "History and experience as witnesses",
+"anchor": "Rome suffered a moral fall when it attained high material affluence",
+"says": "Rome, Egypt, “perhaps most countries,” and the kinsmen of Krishna all fell morally once they grew rich, and we “judge indulgently” the Rockefellers and Carnegies without expecting the highest morality of them. In South Africa he saw “almost invariably” that the richer his countrymen were, the greater their “moral turpitude,” and the rich did less for the passive-resistance struggle than the poor.",
+"does": "Evidence from three directions (ancient history, modern capitalism, his own experience) tests the supposed universal law and finds it false. It ends with the claim that scripture is a “safer and sounder” guide to economics than modern textbooks, which sets up the scriptural section.",
+"page": 3,
+"boxes": [
+[
+0.4993,
+0.6911,
+0.3638,
+0.0306
+],
+[
+0.1817,
+0.7097,
+0.2075,
+0.0357
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "Jesus as the greatest economist",
+"anchor": "He is himself the greatest economist of his time. He succeeded in economising time and space",
+"says": "Gandhi says the same question was put to Jesus two thousand years ago and retells Mark 10: a man who has kept every commandment is told to sell everything and give to the poor, and he leaves “grieved,” for he “had great possessions.” Jesus then says it is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of God.",
+"does": "Calling Jesus “the greatest economist of his time” is a deliberate pun that redefines economics as the wise use of life itself. Quoting the colonizers’ own scripture gives Christian listeners an authority they cannot wave away.",
+"page": 4,
+"boxes": [
+[
+0.1577,
+0.424,
+0.6528,
+0.0259
+],
+[
+0.1575,
+0.4425,
+0.0845,
+0.0262
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "Doubts answered; teachers who chose poverty",
+"anchor": "If we sell all and have nothing, we shall have nothing to eat",
+"says": "Gandhi voices the practical objection through the disciples (“We must have money or we cannot even be reasonably moral”) and answers with Jesus’s reply that with God all things are possible and that those who give up everything receive “one hundred fold.” He then names the world’s most influential teachers (Jesus, Mahomed, Buddha, Nanak, Kabir, Chaitanya, Shankara, Dayanand, Ramakrishna) and notes that all “deliberately embraced poverty.”",
+"does": "Putting the realist objection in the disciples’ mouths lets him answer it with scripture instead of economics. The list of teachers from many faiths, which he calls the “strongest of all the testimonies,” turns a Christian point into a universal one.",
+"page": 5,
+"boxes": [
+[
+0.1814,
+0.0577,
+0.4965,
+0.0422
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "The thesis and the ancient ideal",
+"anchor": "I hold that economic progress in the sense I have put it is antagonistic to real progress",
+"says": "He states his thesis outright: the “modern materialistic craze” is a path downhill, and the ancient ideal has been “the limitation of activities promoting wealth.” People will still pursue wealth, but this has always been seen as “a fall from the ideal,” and “you cannot serve God and Mammon” is “an economic truth of the highest value.”",
+"does": "The claim arrives late, after the evidence, so it feels earned. The qualification that this “does not put an end to all material ambition” makes it a ranking of values rather than a ban, and “We have to make our choice” pivots to the decision facing India.",
+"page": 5,
+"boxes": [
+[
+0.4916,
+0.543,
+0.351,
+0.0311
+],
+[
+0.1686,
+0.5623,
+0.3767,
+0.0339
+]
+],
+"score": 1.0
+},
+{
+"pg": 6,
+"title": "Warning against copying the West",
+"anchor": "I have heard many of our countrymen say that we will gain American wealth but avoid its methods",
+"says": "Gandhi predicts that India cannot take American wealth without its methods, and pictures a land “made hideous by the smoke and the din of mill chimneys and factories,” with commuters “packed like sardines,” none of which adds “an atom to our happiness.” He then quotes the British scientist Alfred Russel Wallace, who argues that ancient morality was “in no degree inferior” to today’s and that England’s rapid growth in wealth brought insanitation, adulteration, bribery, gambling, more deaths from alcoholism and suicide, and institutional prostitution.",
+"does": "Here the argument turns from principle to policy: the target is Indian leaders who want Western-style industrialization. Vivid pathos is paired with an expert witness from Britain itself, which is harder to dismiss as anti-Western prejudice.",
+"page": 6,
+"boxes": [
+[
+0.4152,
+0.1182,
+0.371,
+0.0308
+],
+[
+0.1614,
+0.1378,
+0.374,
+0.0285
+]
+],
+"score": 1.0
+},
+{
+"pg": 7,
+"title": "Real economics for a spiritual nation",
+"anchor": "Ours will only then be a truly spiritual nation when we shall show more truth than gold",
+"says": "Wallace’s last passage cites the divorce courts, London society’s “orgies,” and an arms race beside “pious declarations” of peace as signs of the governing classes’ moral emptiness. Gandhi concludes that India has “little to gain from Britain in intrinsic morality” and will catch Britain’s vices through “the disease of materialism” unless Indians live out their ancient moral glory. He closes with “seek first the kingdom of God” and the line “These are real economics.”",
+"does": "The ending turns the speech into a moral and national program under colonial rule: India’s strength should come from moral leadership, not from imitating its rulers. The last line completes the redefinition begun with “the greatest economist,” answering the society’s topic on his own terms.",
+"page": 7,
+"boxes": [
+[
+0.5964,
+0.4318,
+0.2421,
+0.026
+],
+[
+0.1709,
+0.452,
+0.4482,
+0.0234
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "Sir William Wilson Hunter’s report that thirty million Indians live on one meal a day",
+"type": "statistic",
+"use": "Cited as the opponents’ case; Gandhi accepts it to concede that “grinding pauperism” degrades, then limits it as a “hard case” that cannot become a universal law.",
+"eval": "Credible (a well-known British official) and accepting it makes Gandhi look fair-minded. But he never confronts what it implies: feeding thirty million people may require exactly the economic growth he opposes, and “we need no assistance from economists” dodges that question."
+},
+{
+"ev": "The moral fall of Rome, Egypt, “perhaps most countries,” and the rich descendants of Krishna",
+"type": "historical example",
+"use": "Supports the claim that material affluence brings moral decline rather than moral progress.",
+"eval": "Relevant and familiar to an educated audience, but it is asserted in two sentences with no detail, it mixes legend (Krishna’s kinsmen) with history, and it shows only that wealth and decline occurred together, not that wealth caused the decline."
+},
+{
+"ev": "His observation of “thousands of our countrymen” in South Africa: the richer they were, the greater their “moral turpitude,” and the rich did less for passive resistance than the poor",
+"type": "personal experience",
+"use": "Supports the claim that wealth hinders “real growth” in his own time and among his own people.",
+"eval": "His strongest evidence: firsthand, drawn from a large group he knew “on most intimate terms,” from the leader of that very struggle. Its limit is that it measures morality partly by support for his own campaign, and the rich had more property to lose, so their caution may reflect risk rather than vice."
+},
+{
+"ev": "Mark 10: the rich man told to “sell whatever thou hast and give to the poor,” and “It is easier for a camel to go through the eye of a needle than for a rich man to enter into the kingdom of God”",
+"type": "scripture/authority",
+"use": "Supports the claim that wealth is an obstacle to moral and spiritual life, presented as “an eternal rule of life.”",
+"eval": "Directly on point and especially powerful for Christian listeners because it is the colonizers’ own sacred text. But it is authority, not proof, and it binds only believers; ironically, Gandhi turns a command to one man into a universal rule, the same jump from one case to a law that he faulted his opponents for."
+},
+{
+"ev": "The great teachers who “deliberately embraced poverty”: Jesus, Mahomed, Buddha, Nanak, Kabir, Chaitanya, Shankara, Dayanand, Ramakrishna",
+"type": "historical example",
+"use": "Supports the claim that real progress comes from people who renounce wealth; he calls it the “strongest of all the testimonies.”",
+"eval": "The range of traditions (Christian, Muslim, Buddhist, Sikh, Hindu) supports the idea that this ideal is universal, and the examples need no proof. But the list is selected for spiritual greatness, so it shows that voluntary poverty can go with moral influence, not that wealth damages ordinary people."
+},
+{
+"ev": "Alfred Russel Wallace’s Social Environment and Moral Progress (1913): England’s growth in wealth brought insanitation, adulteration, bribery, gambling, more deaths from alcoholism and suicide, prostitution, and an arms race",
+"type": "expert testimony",
+"use": "Supports the warning that Western industrial wealth brings moral decay and that India should not copy it.",
+"eval": "A famous British scientist criticizing his own country is hard to dismiss as anti-Western bias, which strengthens credibility. But Wallace was a naturalist, not a social scientist, the speech gives no figures, and the claim about London “orgies” rests on what a friend “assured” him: hearsay."
+}
+],
+"assume": [
+"Material progress cannot be morally neutral: it either advances or opposes moral progress (“no such thing as perfect rest”). This matters because it turns “wealth does not guarantee virtue” into the much stronger “wealth works against virtue.”",
+"Basic needs can be met without economic growth: “in well-ordered society” livelihood is “the easiest thing in the world.” If feeding India’s hungry actually requires growth, his concession about the thirty million undercuts his thesis.",
+"Wealth causes the moral decline that accompanies it, rather than both coming from other causes such as empire, cities, or war. Without this, Rome, South Africa and Wallace’s England show correlation, not proof."
+],
+"objections": [
+{
+"obj": "Economic growth is what ends starvation. Gandhi admits thirty million Indians live on one meal a day and that grinding poverty degrades, so rejecting “material advancement” keeps the poor in exactly the condition he calls degrading.",
+"reply": "Gandhi separates sufficiency from wealth “without limit”: he endorses everyone’s right to food, clothing and shelter and makes the absence of starvation the test of a good society. The answer only partly works, because he asserts that a well-ordered society feeds everyone easily without explaining how, and says this “very simple performance” needs no economists."
+},
+{
+"obj": "Wealth can do great moral good. Carnegie, whom Gandhi names, gave away much of his fortune to build libraries; wealth funds schools, hospitals and charity, so riches can serve morality instead of opposing it.",
+"reply": "Gandhi could answer that the moral value lies in giving wealth up: Jesus tells the rich man to sell everything “and give to the poor,” and Gandhi notes that “the wealthiest among us” have felt voluntary poverty would have been higher. This defends his view of character but sidesteps outcomes; for the hungry, what wealth accomplishes may matter more than the giver’s purity, which is Peter Singer’s line of attack."
+}
+],
+"model": {
+"q1": "Gandhi argues that economic progress, which he defines as “material advancement without limit,” does not make people or nations morally better and is in fact “antagonistic to real progress.” He grants that everyone deserves enough food, clothing and shelter, but says a nation should be judged by the absence of starvation rather than its number of millionaires, so India should seek moral greatness instead of copying Western materialism.",
+"q2": "Gandhi first admits he knows “very little of economics” and trusts an inner voice, which prepares his later claim that scripture outranks economics textbooks. He then defines economic progress as “material advancement without limit” and real progress as moral progress, widening the question to whether wealth always brings virtue. To answer the objection that India’s thirty million hungry must be fed before they can be moral, he concedes that “grinding pauperism” degrades but refuses to turn that hard case into a universal law; a good society is simply one without starvation. Building on this distinction between sufficiency and excess, he offers evidence that wealth beyond need corrupts: Rome and Egypt, the rich Indians of South Africa, Jesus’s rich young man, and great teachers who chose poverty. This leads to his explicit thesis that economic progress is “antagonistic to real progress.” Finally, he applies the thesis to India: copying Western industry, whose moral costs Wallace documents, would import Britain’s vices, so the “real economics” is moral discipline.",
+"q3": "Gandhi’s strongest evidence is personal experience in South Africa, where he knew “thousands of our countrymen on most intimate terms” and found that the richer they were, the less they supported passive resistance. It is relevant and credible because he led that struggle, but his measure of morality (support for his own campaign) is not neutral, and the rich had more to lose. His quotation of Alfred Russel Wallace adds a British scientist describing rising alcoholism, suicide and adulteration as England grew richer; a critic from inside the empire is hard to dismiss as anti-Western, yet Wallace was a naturalist, no figures are given, and the London “orgies” rest on a friend’s report. The historical examples of Rome and Egypt are relevant but asserted in a sentence, and they show wealth and decline together without proving cause. Mark 10’s camel and needle and the list of teachers who “embraced poverty” persuade a religious audience but are authority, not proof. Overall, the evidence is varied and well matched to his listeners but largely anecdotal: it shows more convincingly that wealth does not guarantee morality than that wealth destroys it."
+},
+"essay": [
+"Gandhi is wrong that economic progress is “antagonistic to real progress”; as Stiglitz shows, what corrupts a society is not wealth itself but rules that let the rich capture it through rent seeking, so the remedy is fairer institutions rather than voluntary poverty.",
+"Peter Singer’s demand that the affluent give their surplus to save lives is a more workable version of Gandhi’s ideal, because it judges wealth by Gandhi’s own “test of orderliness” (whether people starve) rather than by the personal virtue of renouncing it.",
+"Gandhi and Epictetus are right that freedom from the desire for wealth is a moral strength, but voluntary simplicity is meaningful only for people whose basic needs are already secure, a limit Gandhi himself concedes when he says “grinding pauperism” leads to moral degradation."
+],
 "imgs": [
 {
 "pg": 1,
