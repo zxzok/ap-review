@@ -180,6 +180,255 @@ window.DATA = {
 "Philosophy that happiness comes from controlling one’s judgments and accepting what is outside one’s control."
 ]
 ],
+"context": "Epictetus (c. 50–135 CE) was a Greek-speaking Stoic philosopher who was born a slave and lived in Rome as the slave of Epaphroditus, a powerful freedman in the service of the emperor Nero. After gaining his freedom he taught philosophy in Rome until the emperor Domitian expelled philosophers from the city around 93 CE; he then ran a school at Nicopolis in northwestern Greece. He wrote nothing himself: his student Arrian recorded his lectures as the Discourses, and this piece is the last chapter of the third book. Stoicism taught that virtue is the only true good and that peace of mind comes from separating what is up to us (our judgments and will) from what is not (body, property, reputation, death), the distinction behind every move in this lecture.",
+"walk": [
+{
+"pg": 1,
+"title": "Shamed by fugitive slaves",
+"anchor": "Are you not ashamed at being more cowardly and more mean than fugitive slaves",
+"says": "Epictetus opens by asking whether the listener is not ashamed to be more cowardly than runaway slaves. Those slaves have no estates or servants, yet they steal a little to get through the first days and then keep “contriving one method after another” to live: “what fugitive slave ever died of hunger?” Meanwhile the listener, who has far more, lies awake afraid that necessities will run out.",
+"does": "An argument from the lesser to the greater: if people with nothing survive, a free, educated man has no excuse. Opening with shame instead of comfort sets the scornful tone and frames fear of want as cowardice, a moral failing, before any argument is made.",
+"page": 1,
+"boxes": [
+[
+0.1371,
+0.8168,
+0.6921,
+0.0257
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Want leads only to death",
+"anchor": "To the same place to which a fever leads, or a stone that falls on you, to death",
+"says": "He asks where the lack of necessities finally leads: to death, the same place a fever or a falling stone leads. And the listener has often said, read, and written this himself, and has boasted that he is “easy as to death.”",
+"does": "This reduces the fear of poverty to the fear of death, which the listener already claims to have overcome. It turns the listener’s own professed beliefs against him, an argument from consistency that sets up the closing claim about death.",
+"page": 2,
+"boxes": [
+[
+0.6685,
+0.1531,
+0.1402,
+0.0391
+],
+[
+0.1777,
+0.1714,
+0.4494,
+0.0381
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "“But my wife and children”",
+"anchor": "but my wife and children also suffer hunger. Well then, does their hunger lead to any other place",
+"says": "Epictetus voices the listener’s strongest objection, that his family will go hungry, and answers that their hunger leads to the same place as everyone’s: the richest men, kings, and tyrants must descend there too, only they “burst by indigestion and drunkenness.” He adds that the beggars you see are nearly all old men, and that the listener could still earn a living by writing, teaching children, or keeping watch at someone’s door.",
+"does": "Hypophora: by raising the objection himself and answering it, he controls the debate. The answer is consistent with his view of death but is the coldest moment in the text; the list of jobs shows he expects the listener to work rather than despair.",
+"page": 2,
+"boxes": [
+[
+0.2251,
+0.2336,
+0.5872,
+0.0253
+],
+[
+0.1744,
+0.251,
+0.1865,
+0.0283
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Only your own acts are shameful",
+"anchor": "Is that shameful to you which is not your own act, that of which you are not the cause",
+"says": "When the listener objects that such work is shameful, Epictetus replies that only one’s own acts deserve blame. Poverty that comes by accident, “as a headache, as a fever,” or because poor parents left their property to others, is not your act; you did not make your father what he is and have no power to improve him. So it makes no sense to wish for, or be ashamed of lacking, what was never given to you.",
+"does": "This is the logical core, a syllogism built on the Stoic line between what is and is not in our power: only our acts are blameworthy, poverty is not our act, so poverty is not shameful. It moves shame away from the poor person’s situation and onto his reaction.",
+"page": 2,
+"boxes": [
+[
+0.1878,
+0.503,
+0.6338,
+0.0225
+],
+[
+0.1652,
+0.5229,
+0.054,
+0.0233
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "A philosopher in name only",
+"anchor": "So live, and continue to live, you who in name only have approached philosophy",
+"says": "With bitter sarcasm he tells the listener to “Lament then and groan” and to tremble lest his own slaves steal or run away. He charges that the listener studied syllogisms but never sought “constancy” or freedom from passions, never asked himself whether he was able to bear hardship, and is now “paying the penalty for what you neglected, philosophy.”",
+"does": "A shift from argument to rebuke (sarcasm and a direct attack on the listener): the real problem is not the threat of poverty but the listener’s failure to practice what he studied. This diagnosis sets up the next section, which reveals what he actually fears.",
+"page": 2,
+"boxes": [
+[
+0.1577,
+0.7649,
+0.677,
+0.0248
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "The real fear: losing luxury",
+"anchor": "it is not hunger that you fear, but you are afraid that you will not have a cook",
+"says": "Epictetus says the listener does not really fear hunger; he fears losing a cook, a servant to buy food, others to take off his shoes, dress him, and rub him down in the bath while he lies stretched out “like those who are crucified.” What he dreads is being unable “to lead the life of a sick man.”",
+"does": "A reframing driven by a satirical image: the long bath scene exposes the “fear of want” as attachment to luxury, and calling luxury a sickness redefines what counts as a need. This is his distinction between necessity and luxury.",
+"page": 3,
+"boxes": [
+[
+0.3257,
+0.2907,
+0.5615,
+0.0248
+],
+[
+0.1878,
+0.311,
+0.0951,
+0.0278
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Healthy models and the secure will",
+"anchor": "subject to hindrance, in that which cannot be taken away, that is, in your own will",
+"says": "Instead the listener should learn “the life of those who are in health”: how slaves, laborers, and genuine philosophers live, such as Socrates, who had a wife and children, Diogenes, and Cleanthes, who ran a school and drew water. Whoever chooses this life can have it anywhere and live “in full confidence,” because he trusts only what cannot be taken away: his own will.",
+"does": "Examples supply positive models after the satire, and Socrates’ family quietly answers the earlier “wife and children” objection. The section states the Stoic thesis outright: security lies in the will, not in property.",
+"page": 3,
+"boxes": [
+[
+0.1839,
+0.6128,
+0.6925,
+0.0304
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Usefulness and God’s providence",
+"anchor": "Does any good man fear that he shall fail to have food",
+"says": "If no one will take the listener in, it is because he has made himself useless: a useful “utensil” found lying abroad is picked up as a gain, yet he cannot even do the work “of a dog, or of a cook.” A good man need not fear, since the blind and the lame are fed and a good soldier, laborer, or shoemaker always finds someone to pay him; God will not neglect his “witnesses.” If food does stop, God is acting “like a good general” giving “the signal to retreat,” and the good man obeys and praises him.",
+"does": "Two analogies (the useful utensil and the soldier under a general) shift responsibility onto the listener’s usefulness and reframe even starvation as an order to obey rather than a disaster. From here the argument rests on faith in divine providence.",
+"page": 3,
+"boxes": [
+[
+0.208,
+0.7584,
+0.4859,
+0.0343
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "Sickness and the fear of death",
+"anchor": "the chief mark of mean spirit and of cowardice is not death, but rather the fear of death",
+"says": "In a rapid exchange he answers the last worries about illness: Who will care for me? God and your friends. A hard bed? Lie on it “like a man.” Who will feed me? “Those who provide for others also.” The end of sickness is only death. He concludes that the chief evil, and the chief mark of cowardice, is not death but the fear of death, so the listener should train against that fear, because “thus only are men made free.”",
+"does": "Rapid-fire hypophora closes every escape route, then the thesis ties poverty back to death: fear of want was fear of death in disguise. Ending on freedom turns a scolding into a promise.",
+"page": 4,
+"boxes": [
+[
+0.4611,
+0.3223,
+0.3196,
+0.0367
+],
+[
+0.1233,
+0.3427,
+0.377,
+0.0355
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "Fugitive slaves, with no estates or servants, steal a little and keep “contriving one method after another”: “what fugitive slave ever died of hunger?”",
+"type": "observation",
+"use": "The fear of want is cowardly, because people with far less manage to survive.",
+"eval": "Relevant and memorable: if people with nothing survive, a free man should too. But it is an unsupported generalization posed as a rhetorical question, and it counts only survivors, since slaves who starved would leave no story."
+},
+{
+"ev": "Beggars: you hardly ever see one “who was not an old man,” so people hardened by cold and a bare diet “approach near to the impossibility of dying.”",
+"type": "observation",
+"use": "Hardship does not kill, so want is less dangerous than the listener fears.",
+"eval": "Weak. The old beggars one sees are the ones who survived (survivorship bias), and the claim that they nearly cannot die is an obvious exaggeration that costs him credibility with a skeptical reader."
+},
+{
+"ev": "Poverty that “has come to you by accident, as a headache, as a fever,” including being born to poor parents who left their property to others.",
+"type": "analogy",
+"use": "Poverty is not your own act, so it is not shameful.",
+"eval": "Strong and relevant: comparing poverty to illness makes vivid that it happens to you rather than being done by you, which fits his premise that only our own acts deserve blame. It fits inherited poverty best and does not address poverty that partly results from one’s own choices."
+},
+{
+"ev": "Models of the simple life: Socrates, “who had a wife and children,” Diogenes, and Cleanthes, who “attended to the school and drew water.”",
+"type": "historical example",
+"use": "One can live well and confidently with little, even with a family.",
+"eval": "Credible to a Stoic audience, which revered these men, and Socrates’ family directly answers the “wife and children” objection. But they were exceptional individuals who chose simplicity, not ordinary families forced into poverty."
+},
+{
+"ev": "The bath scene: a cook, a buyer of provisions, servants to take off his shoes and dress him, and a rubber who turns him over while he lies “like those who are crucified.”",
+"type": "image/detail",
+"use": "What the listener really fears is losing luxury, “the life of a sick man,” not hunger.",
+"eval": "His most effective evidence for this audience: the specific, slightly ridiculous details make the listener’s fear look like vanity. Its relevance depends on the listener being wealthy; it says nothing to someone who truly lacks bread."
+},
+{
+"ev": "God as provider and commander: the blind, the lame, a good soldier, a laborer, and a shoemaker are all provided for; if food stops, God is “like a good general” giving “the signal to retreat.”",
+"type": "analogy",
+"use": "A good man need not fear lacking food, and if he does lack it, accepting death is obedience, not defeat.",
+"eval": "Persuasive only to readers who share his belief in a caring providence. It is also unfalsifiable: being fed proves God cares, and starving proves God has signaled retreat, so no outcome could count against it."
+}
+],
+"assume": [
+"Only one’s own will and acts are truly good or bad, while money, food, and status are neither; if external goods genuinely matter to a good life, poverty is a real harm and not just an occasion for fear.",
+"The worst thing poverty can do is lead to death, so whoever does not fear death has nothing to fear from want; this skips over the pain, sickness, and humiliation along the way and treats the hunger of dependents as merely their own road to death.",
+"The listener is comfortable, so his “fear of want” is really fear of losing cooks and baths; that makes the argument effective against a privileged student but far weaker for someone who already lacks necessities."
+],
+"objections": [
+{
+"obj": "Epictetus treats real suffering as a mere attitude problem. Hunger, illness, and above all the hunger of a man’s wife and children are genuine harms, and telling a father that their hunger leads to the same place as everyone’s is callous. By teaching the poor to accept their lot, the argument also ignores the social causes of poverty and lets the rich and the system off the hook.",
+"reply": "Epictetus would answer that we control only our own judgments, so worrying about outcomes we cannot control only adds misery, and that he is advising one person, not designing a social policy; he even says that “those who provide for others” will provide for the sick. This works as advice for personal resilience, but it does not answer the moral objection: a view on which a family’s starvation is not truly an evil asks readers to accept a cost most of them will not accept."
+},
+{
+"obj": "His reassurances cannot be tested. He claims no fugitive slave starves, beggars nearly cannot die, and no good man lacks food, yet if a good man does starve, that is God signaling retreat. Since every outcome confirms his view, his evidence proves nothing about whether poverty is actually survivable.",
+"reply": "Epictetus could reply that he is not predicting events but prescribing an attitude: whatever happens, accept it as the will of a well-ordered whole. That keeps his position consistent, but it concedes the critic’s point: his claims about slaves and beggars are rhetoric meant to steady the listener, not proof, so the argument persuades mainly those who already accept Stoic premises."
+}
+],
+"model": {
+"q1": "Epictetus argues that fearing poverty is irrational and shameful, especially for someone who claims to be a philosopher. Poverty is outside our control and therefore not shameful, the worst it can bring is death, and what people really fear is losing luxuries; since the only secure possession is one’s own will, true freedom comes from training oneself not to fear death.",
+"q2": "Epictetus opens by shaming the listener: fugitive slaves never die of hunger, so a would-be philosopher has no excuse for panic. This sets up his first argument: want can lead only to death, the same destination as a fever, and the listener already claims not to fear death. To answer the objection that his wife and children will go hungry, Epictetus replies that their hunger leads where everyone’s does, kings included, and that the listener could still write, teach, or keep watch. When the listener calls such work shameful, Epictetus states his core claim: only one’s own acts can be shameful, and poverty caused by accident or poor parents is not an act. Building on this, he exposes the real fear, losing cooks, servants, and baths, “the life of a sick man,” and points to Socrates and Diogenes to show that one should trust only one’s own will. He adds that God, like a general, either provides or signals retreat, and concludes that the true evil is not death but the fear of death.",
+"q3": "Epictetus relies on comparisons, examples, and images rather than data, so their effectiveness depends heavily on his audience. His comparison to fugitive slaves is relevant, since if people with nothing can survive, a free, educated man can too, and it is memorable. But it is an unsupported generalization that counts only the slaves who survived, a weakness repeated in his claim that beggars are almost always old men and “approach near to the impossibility of dying.” His examples of Socrates, Diogenes, and Cleanthes are more credible, because Stoics revered them, and Socrates, who “had a wife and children,” directly answers the family objection; still, these were exceptional men who chose simplicity, not ordinary families forced into it. His most effective evidence is the bath scene: by listing cooks, rubbers, and servants, he convincingly shows that his listener fears losing luxury, not food. Finally, the image of God as a general signaling retreat persuades only readers who already share his faith in providence. Overall, the evidence works well against a comfortable student who professes Stoicism, but it would not convince someone facing real hunger."
+},
+"essay": [
+"Epictetus’s advice to master one’s response to poverty can help individuals endure hardship, but Stiglitz’s analysis of rent seeking shows that when poverty is produced by rules written for the wealthy, treating it as a matter of personal attitude excuses those rules; inner resilience can supplement reform but cannot replace it.",
+"Although Epictetus and Peter Singer both separate necessities from luxuries, Singer’s use of the distinction is more defensible, because it is fairer to ask the comfortable to give up luxuries for others than to ask people facing hunger to accept it with indifference.",
+"Both Epictetus and the parable of the rich man and Lazarus in Luke 16 use death to shrink the importance of wealth, but Luke offers the stronger response to poverty because it holds the rich man responsible for the beggar at his gate, while Epictetus, who stresses that rich and poor “descend” to the same place, gives the comfortable no duty to the poor at all."
+],
 "imgs": [
 {
 "pg": 1,
