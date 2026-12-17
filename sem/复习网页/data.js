@@ -382,6 +382,255 @@ window.DATA = {
 "A short invented story that teaches a moral by analogy."
 ]
 ],
+"context": "The Gospel of Luke, one of the four New Testament accounts of Jesus’s life, was written in Greek in the late first century (the textbook dates it circa 90 CE), roughly two generations after Jesus taught in Roman-ruled Galilee and Judea around 30 CE. Luke’s Gospel is especially concerned with the poor; in chapter 6, for example, Jesus says “Blessed be ye poor” and “woe unto you that are rich.” Chapter 16 comes right after the parables of the lost sheep, the lost coin and the prodigal son, and this selection skips verses 13–18, where Jesus says “Ye cannot serve God and mammon” and the Pharisees, “who were covetous,” deride him. The translation is the King James Version (1611), so “steward” means estate manager, “mammon” means wealth, and “fourscore” means eighty.",
+"walk": [
+{
+"pg": 2,
+"title": "A steward accused of waste",
+"anchor": "a steward; and the same was accused unto him that he had wasted his goods",
+"says": "Jesus tells his disciples about a rich man whose steward (estate manager) is reported for wasting his master’s property. The master demands an account and tells him he will lose the job.",
+"does": "This sets up the crisis: a man who manages someone else’s wealth is about to be held accountable. Verses 10–12 will apply exactly this situation to every listener, whose wealth is also “that which is another man’s.”",
+"page": 2,
+"boxes": [
+[
+0.8476,
+0.2245,
+0.0099,
+0.039
+],
+[
+0.2642,
+0.2423,
+0.5632,
+0.0367
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Cornered: too weak to dig, ashamed to beg",
+"anchor": "for my lord taketh away from me the stewardship: I cannot dig; to beg I am ashamed",
+"says": "Talking to himself, the steward admits he is too weak for manual labor and too proud to beg. He settles on a plan so that, once he is out of a job, people “may receive me into their houses.”",
+"does": "The inner monologue lets the audience watch someone think ahead under pressure. The phrase “receive me into their houses” plants an image that verse 9 will turn into “everlasting habitations.”",
+"page": 2,
+"boxes": [
+[
+0.6718,
+0.3002,
+0.1856,
+0.0329
+],
+[
+0.2624,
+0.3165,
+0.4679,
+0.0357
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Cutting the debtors’ bills",
+"anchor": "An hundred measures of oil. And he said unto him, Take thy bill, and sit down quickly, and write fifty",
+"says": "He calls in his master’s debtors and has them rewrite their bills: 100 measures of oil become 50, and 100 measures of wheat become 80 (“fourscore”). He uses his last hours of control over the master’s wealth to put other people in his debt.",
+"does": "The concrete numbers make the scheme vivid and show its method: turning money into goodwill and future welcome. This is the example the rest of the parable interprets.",
+"page": 2,
+"boxes": [
+[
+0.3451,
+0.416,
+0.5122,
+0.023
+],
+[
+0.261,
+0.4369,
+0.2769,
+0.0216
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "The master praises shrewdness",
+"anchor": "And the lord commended the unjust steward, because he had done wisely: for the children of this world",
+"says": "Surprisingly, the cheated master praises the steward, not for honesty (he is still called “the unjust steward”) but because he “had done wisely.” Jesus adds that worldly people are “wiser” in their dealings than “the children of light,” the faithful.",
+"does": "This is the turn, and an argument from lesser to greater: if a cheat plans this carefully for a few years of shelter, believers should plan at least as carefully for eternity. The irony grabs attention but also creates the parable’s famous ambiguity.",
+"page": 2,
+"boxes": [
+[
+0.2487,
+0.4933,
+0.6066,
+0.0193
+],
+[
+0.2592,
+0.5095,
+0.2056,
+0.0242
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Use money to make lasting friends",
+"anchor": "when ye fail, they may receive you into everlasting habitations",
+"says": "Jesus draws the application: use “the mammon of unrighteousness” (worldly wealth) to make friends, so that when it runs out, you will be received “into everlasting habitations.”",
+"does": "The first explicit claim: the right use of money is to give it in ways that build relationships that last beyond death. It deliberately echoes verse 4 (“they may receive me” becomes “they may receive you”), converting the steward’s earthly scheme into a spiritual principle.",
+"page": 2,
+"boxes": [
+[
+0.3328,
+0.564,
+0.489,
+0.0277
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Faithful in little, faithful in much",
+"anchor": "He that is faithful in that which is least is faithful also in much",
+"says": "How people handle small things shows how they will handle great ones. If you are not faithful with “the unrighteous mammon” and with what belongs to someone else, no one will trust you with “the true riches” or give you “that which is your own.”",
+"does": "This generalizes the story into a principle and ranks money as “the least,” a test held on loan, below spiritual “true riches.” It also corrects a misreading of verse 8, since being “unjust in the least” is explicitly condemned.",
+"page": 2,
+"boxes": [
+[
+0.2476,
+0.5811,
+0.5051,
+0.0284
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Purple and linen; a beggar at the gate",
+"anchor": "There was a certain rich man, which was clothed in purple and fine linen, and fared sumptuously every day",
+"says": "After the skipped verses, a second parable begins: a rich man dresses in purple and fine linen and feasts every day, while a sick beggar named Lazarus lies “at his gate,” wishing for the crumbs from his table, with dogs licking his sores.",
+"does": "Contrast imagery does the arguing: luxury and desperation separated only by a gate. The rich man is never shown harming Lazarus; his fault is doing nothing for someone he passes daily, and pointedly the poor man has a name while the rich man has none.",
+"page": 2,
+"boxes": [
+[
+0.2464,
+0.6879,
+0.6076,
+0.0408
+],
+[
+0.2545,
+0.705,
+0.2127,
+0.027
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Death reverses their places",
+"anchor": "Son, remember that thou in thy lifetime receivedst thy good things, and likewise Lazarus evil things",
+"says": "Both men die: angels carry Lazarus to “Abraham’s bosom,” while the rich man is tormented in hell and begs Abraham to send Lazarus to “dip the tip of his finger in water, and cool my tongue.” Abraham answers that the rich man had his good things in life and Lazarus his evil things, that their positions are now reversed, and that “a great gulf fixed” between them cannot be crossed.",
+"does": "The reversal is the parable’s central claim: earthly prosperity is not a sign of God’s favor. The rich man still treats Lazarus as someone to be “sent” on errands, and the uncrossable gulf makes permanent the distance he kept at his own gate.",
+"page": 3,
+"boxes": [
+[
+0.3116,
+0.2789,
+0.4951,
+0.0295
+],
+[
+0.1784,
+0.3015,
+0.341,
+0.0229
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Moses and the prophets are enough",
+"anchor": "They have Moses and the prophets; let them hear them",
+"says": "The rich man asks Abraham to send Lazarus to warn his five living brothers. Abraham replies that they already have “Moses and the prophets”; when the rich man insists a visitor from the dead would make them repent, Abraham says that if they ignore scripture, they will not be persuaded “though one rose from the dead.”",
+"does": "The final rebuttal turns the story on the living audience: the problem is not lack of information but unwillingness to act on teaching people already have. Because the brothers are still alive, the ending is a warning that can still be heeded, and the listener stands in the brothers’ place.",
+"page": 3,
+"boxes": [
+[
+0.3721,
+0.473,
+0.4438,
+0.0235
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "The steward’s rewritten bills (100 measures of oil cut to 50, 100 measures of wheat cut to 80) and the master’s praise that he “had done wisely” (vv. 5–8)",
+"type": "analogy",
+"use": "Supports the claim that worldly people use money shrewdly to secure their future, so the faithful should use wealth with equal foresight for eternity (vv. 8–9).",
+"eval": "Relevant and recognizable: everyone has seen people do favors to build goodwill, so the logic lands. But because the story is invented, it illustrates rather than proves, and choosing a cheat as the model muddies the lesson; readers still debate whether dishonesty is being praised."
+},
+{
+"ev": "The maxim “He that is faithful in that which is least is faithful also in much” (v. 10)",
+"type": "observation",
+"use": "Supports the claim that the way a person handles money is a test that decides whether he can be trusted with “the true riches” (v. 11).",
+"eval": "Credible as common experience: employers and parents give larger responsibilities after small ones are handled well. Its limit is that it is stated, not demonstrated, and as a generalization it has obvious exceptions."
+},
+{
+"ev": "Contrasting details: the rich man “clothed in purple and fine linen” who “fared sumptuously every day,” against Lazarus “laid at his gate,” desiring crumbs, his sores licked by dogs (vv. 19–21)",
+"type": "image/detail",
+"use": "Supports the claim that the rich man is guilty of neglect, since the suffering was literally at his door.",
+"eval": "Highly persuasive through pathos and directly relevant, because placing Lazarus at the gate removes any excuse of ignorance. The limitation is that the text never shows the rich man refusing Lazarus, so his guilt must be inferred, and a skeptic can say he is condemned merely for being rich."
+},
+{
+"ev": "Abraham’s verdict: “thou in thy lifetime receivedst thy good things, and likewise Lazarus evil things: but now he is comforted, and thou art tormented” (v. 25)",
+"type": "scripture/authority",
+"use": "Supports the claim that earthly prosperity is not God’s approval and that fortunes will be reversed after death.",
+"eval": "Putting the verdict in the mouth of Abraham, the patriarch every Jewish listener revered, gives it maximum authority for believers. For anyone outside the faith it has no force, since it describes an afterlife no one can check."
+},
+{
+"ev": "The appeal to “Moses and the prophets” and the hypothetical messenger from the dead (vv. 29–31)",
+"type": "scripture/authority",
+"use": "Supports the claim that people already know their duty to the poor, so ignoring it is a failure of will, not of knowledge.",
+"eval": "Strong for the original audience, because it holds them to scriptures they already accepted as binding. The prediction that even a resurrection would not persuade cannot be tested within the story, so it works as a warning rather than as proof."
+}
+],
+"assume": [
+"There is a life after death in which earthly conduct is judged; without it, the reversal of fortunes and the promise of “everlasting habitations” lose their force as reasons to act.",
+"Wealth is held in trust rather than truly owned: verse 12 calls it “that which is another man’s,” which is what makes spending it only on oneself a betrayal, like the steward wasting his master’s goods.",
+"Seeing suffering you could relieve creates a duty to relieve it: the rich man is condemned though the text never says he harmed Lazarus, so the argument depends on the reader accepting that neglect itself is a wrong."
+],
+"objections": [
+{
+"obj": "The steward parable seems to reward fraud: the steward cheats his master a second time yet is “commended,” and the lesson drawn is to use “the mammon of unrighteousness” to win friends, which sounds like endorsing bribery and calculated self-interest.",
+"reply": "The text separates shrewdness from honesty: he remains “the unjust steward,” and verse 10 condemns anyone “unjust in the least.” The praise is for foresight, used in a lesser-to-greater argument. This answer holds logically, but the example still leaves generosity partly self-interested, giving now in order to be received later."
+},
+{
+"obj": "The Lazarus parable judges status, not conduct: Abraham’s only stated reason is that the rich man had “good things” and Lazarus “evil things,” and Lazarus is never called virtuous nor the rich man cruel. Worse, promising comfort after death may teach the poor to accept suffering now instead of demanding change.",
+"reply": "The details answer the first part: Lazarus lies “at his gate,” so the rich man passed him daily, and the appeal to “Moses and the prophets” implies he had been taught his duty and ignored it. The five living brothers show the aim is to change behavior now, not postpone justice. The second part largely stands, though: the parable calls on individual rich people to act and offers no structural remedy for poverty."
+}
+],
+"model": {
+"q1": "Luke 16 teaches that wealth is a temporary trust that tests a person’s character: believers should use money as shrewdly as worldly people do, but for generosity that lasts beyond this life. The rich who live in luxury while ignoring the poor at their own gate face a permanent reversal after death, and they cannot claim ignorance, because scripture has already told them their duty.",
+"q2": "The chapter opens with a constructed example: a steward about to be fired cuts his master’s debtors’ bills so they will “receive me into their houses.” This sets up the surprising claim of verse 8, that the master commends him for acting “wisely,” and the lesson that worldly people plan ahead better than “the children of light.” Building on this, Jesus applies the example: use wealth to make friends so you will be received into “everlasting habitations.” To head off the reading that dishonesty is being praised, he then states a principle: faithfulness “in that which is least” predicts faithfulness “in much,” so money is a test for “the true riches.” The second parable shows what failing that test looks like: a rich man feasts while Lazarus starves at his gate, and death reverses their places across “a great gulf.” Finally, to answer the objection that people need a dramatic warning, Abraham says they already have “Moses and the prophets,” which places the responsibility on the listener now.",
+"q3": "The chapter’s evidence is mainly constructed narrative backed by scriptural authority. Its strength is concrete, relevant detail. The steward’s rewritten bills, 100 measures of oil cut to 50 and 100 of wheat to 80, show exactly how money can be turned into future goodwill, which supports the claim that worldly people plan ahead more “wisely” than the faithful. The contrast between the rich man “clothed in purple and fine linen” and Lazarus “laid at his gate” with dogs licking his sores supports the charge of neglect by putting suffering literally at his door. Because the stories are invented, though, they illustrate rather than prove; they persuade only if listeners recognize the behavior as true to life. Their credibility rests on authority (Jesus as teacher, Abraham as judge, “Moses and the prophets” as the standard), which is strong for the original believing audience but weak for a skeptic, and the afterlife reversal cannot be verified. Praising a dishonest steward also invites misreading. Overall, the evidence is highly effective at making an abstract duty vivid and memorable, but it works through moral imagination and shared faith, not demonstration."
+},
+"essay": [
+"Luke 16 condemns the rich man for ignoring the beggar “laid at his gate,” and Peter Singer is right to extend that guilt across distance: today every affluent person has a Lazarus at the gate, and declining to give is the same neglect.",
+"Hardin’s lifeboat ethics, which treats sharing as a threat to the rich, is less convincing than the parable of the unjust steward, which argues that using wealth generously is the shrewdest way for the fortunate to secure their own future.",
+"Both Luke 16 and Po Chü-i’s “The Flower Market” expose the hidden cost of comfortable lives by placing the poor in plain sight of luxury, but Po’s farmer’s silent sigh is the stronger critique for a modern audience because it rests on observation rather than the threat of judgment after death."
+],
 "imgs": [
 {
 "pg": 1,
@@ -541,6 +790,221 @@ window.DATA = {
 }
 ],
 "terms": [],
+"context": "Po Chü-i (Bai Juyi, 772–846) was one of the most widely read poets of China’s Tang Dynasty and also a career government official. “The Flower Market” belongs to a set of ten poems, the “Songs of Qin” (Qin was the old name for the region around the capital), that he wrote in the early 800s while serving at court in Chang’an; with his friend Yuan Zhen he championed “new yuefu” ballads, plain-spoken poems that exposed social problems so that rulers would correct them. In Chang’an, tree peonies were a fashionable obsession, and every late spring wealthy households paid huge sums for showy blooms. Meanwhile the dynasty, weakened since the An Lushan Rebellion (755–763), depended heavily on taxes from farm households, and another poem in the same series attacks heavy taxation. The textbook prints Arthur Waley’s English translation, which explains British spellings such as “labourer.”",
+"walk": [
+{
+"pg": 4,
+"title": "The capital in late spring",
+"anchor": "In the Royal City spring is almost over; Tinkle, tinkle-the coaches and horsemen pass",
+"says": "The poem opens in the capital at the end of spring, as carriages and riders jingle through the streets. The people in motion ride in coaches or on horseback, which marks them as well off.",
+"does": "Sets up a pleasant, prosperous scene, the first half of the contrast the poem is built on. The light “Tinkle, tinkle” makes the city sound carefree, so the reader settles in among the comfortable before anyone else appears.",
+"page": 4,
+"boxes": [
+[
+0.1388,
+0.8517,
+0.3219,
+0.0237
+],
+[
+0.141,
+0.8721,
+0.3853,
+0.0203
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "We follow the crowd",
+"anchor": "We tell each other This is the peony season",
+"says": "The speaker says “we” remind one another that it is peony season and “follow with the crowd” to the Flower Market. Buying peonies is presented as a seasonal ritual everyone joins, not a personal decision.",
+"does": "The first-person plural places the poet and the reader inside the group the poem will criticize, so the judgment later lands on “us” rather than on distant villains. Following the crowd also plants the idea of thoughtless conformity that the poem names a few lines later.",
+"page": 4,
+"boxes": [
+[
+0.1409,
+0.8894,
+0.3782,
+0.0243
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "Beauty with a price tag",
+"anchor": "Cheap and dear-no uniform price; The cost of the plant depends on the number of blossoms",
+"says": "A quoted voice, most naturally the flower sellers making their pitch, explains that prices vary with the number of blossoms. “The flaming reds, a hundred on one stalk” are the expensive plants; “the humble white with only five flowers” are the cheap ones.",
+"does": "Reducing beauty to an exact price scale prepares the ending: once a flower has a precise price, it can be weighed against something else with a price, such as taxes. The adjectives “flaming” and “humble” also give the flowers social ranks, mirroring the class order of the city.",
+"page": 5,
+"boxes": [
+[
+0.2604,
+0.1128,
+0.2989,
+0.0365
+],
+[
+0.262,
+0.12,
+0.4852,
+0.0518
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "Flowers better sheltered than people",
+"anchor": "Above is spread an awning to protect them; Around is woven a wattle-fence to screen them",
+"says": "The sellers describe how carefully the plants are kept: an awning shades them, a woven fence screens them, and buyers learn to sprinkle water and cover the roots with mud so the plants “will not lose their beauty” when moved.",
+"does": "This loving detail becomes ironic only in hindsight: the flowers are protected and tended, while the poor households named at the end get no such shelter. The poem never states the contrast; it lets the reader discover it.",
+"page": 5,
+"boxes": [
+[
+0.2621,
+0.1935,
+0.3594,
+0.0371
+],
+[
+0.2623,
+0.213,
+0.3945,
+0.0352
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "The custom no one questions",
+"anchor": "Each household thoughtlessly follows the custom, Man by man, no one realizing",
+"says": "The speaker steps back to comment: every household follows the custom without thinking, and not one person realizes something. What they fail to realize is left unstated for now.",
+"does": "This is the poem’s only direct judgment, and it is mild: the fault is thoughtlessness and conformity, not cruelty. Leaving the object of “realizing” blank creates suspense that the final lines resolve.",
+"page": 5,
+"boxes": [
+[
+0.2607,
+0.278,
+0.407,
+0.0287
+],
+[
+0.2607,
+0.3039,
+0.2454,
+0.0234
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "The outsider’s sigh",
+"anchor": "There happened to be an old farm labourer Who came by chance that way",
+"says": "An old farm laborer wanders into the market “by chance.” He bows his head and sighs deeply, “But this sigh nobody understood.”",
+"does": "This is the turn: the poem shifts from the crowd to an outsider who sees the same scene differently. His unexplained sigh shows that the poor are present but unheard, and “by chance” suggests that rural poverty enters the city’s view only by accident.",
+"page": 5,
+"boxes": [
+[
+0.2607,
+0.3203,
+0.3509,
+0.0277
+],
+[
+0.3153,
+0.3417,
+0.2565,
+0.024
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "Flowers measured in taxes",
+"anchor": "A cluster of deep-red flowers Would pay the taxes of ten poor houses",
+"says": "The poem ends inside the laborer’s mind: one cluster of deep-red flowers costs as much as the taxes of ten poor households. No comment follows; the comparison is left to stand alone.",
+"does": "This delayed punch line is the poem’s implied argument: luxury spending has a real cost that can be measured in other people’s survival. The “deep-red” flowers recall the pricey “flaming reds,” and because the laborer, not the poet, does the math, the insight comes from the viewpoint of the poor rather than as a lecture.",
+"page": 5,
+"boxes": [
+[
+0.3954,
+0.4046,
+0.2514,
+0.0226
+],
+[
+0.2593,
+0.4273,
+0.3225,
+0.02
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "The pricing details: “The cost of the plant depends on the number of blossoms,” with “flaming reds, a hundred on one stalk” versus “the humble white with only five flowers.”",
+"type": "image/detail",
+"use": "The city treats beauty as a precisely priced luxury, which makes the final comparison possible.",
+"eval": "Strong: an ordinary market detail that readers in Chang’an would recognize from experience, so it is credible, and it is directly relevant because it sets up the price comparison at the end. Its limit is that it shows prices, not how much households actually spend."
+},
+{
+"ev": "The care given to the flowers: an awning “to protect them,” a wattle-fence “to screen them,” watering and mud so they “will not lose their beauty.”",
+"type": "image/detail",
+"use": "The comfortable lavish protection on luxuries while the poor go unprotected.",
+"eval": "Credible as ordinary practice and memorable, but its relevance is only implied: the poem never states the contrast with the unprotected poor, so its force depends on the reader making the connection."
+},
+{
+"ev": "The speaker’s statement that “Each household thoughtlessly follows the custom, / Man by man, no one realizing.”",
+"type": "observation",
+"use": "Luxury spending is a social habit that blinds people, not individual malice.",
+"eval": "Credible because the speaker includes himself in the crowd (“we”) rather than accusing others from outside. It is still a generalization from one market scene, asserted rather than shown."
+},
+{
+"ev": "The old farm laborer who “came by chance,” bowed his head, and sighed, “But this sigh nobody understood.”",
+"type": "anecdote",
+"use": "The poor experience the same scene very differently and go unheard by the comfortable.",
+"eval": "Emotionally powerful and well placed, since he is the only character who reacts to the market as a moral problem. But he is a single, anonymous, probably invented figure, so his credibility rests on whether readers accept him as typical of rural workers."
+},
+{
+"ev": "The closing comparison: “A cluster of deep-red flowers / Would pay the taxes of ten poor houses.”",
+"type": "observation",
+"use": "One family’s luxury equals the survival needs of many poor families, so the custom has a hidden human cost.",
+"eval": "The most effective evidence in the poem: it turns luxury into a concrete ratio (one cluster, ten households) that any reader can grasp. It works like a statistic but is a character’s estimate with no source, and it shows only the size of the gap, not that the buyers’ spending causes the farmers’ poverty."
+}
+],
+"assume": [
+"Money spent on luxuries and the hardship of the poor belong to one moral ledger; this matters because if the two are unconnected, the comparison is shocking but does not obligate the buyers to change anything.",
+"Showing comfortable readers the cost of their custom is enough to move them; this matters because the poem proposes no policy and depends entirely on the reader’s conscience doing the work, the Confucian hope that poetry can influence those in power.",
+"The outsider sees the truth that insiders miss; this matters because the poem gives the old laborer the final, unchallenged word, and its authority rests on accepting his view as the true measure of the scene."
+],
+"objections": [
+{
+"obj": "Buying flowers harms no one; it pays growers, sellers, and workers, and beauty and seasonal celebration have real value of their own (much as Paz defends the costly fiesta), so the buyers are not responsible for the laborer’s taxes.",
+"reply": "The poem does not claim the buyers caused the poverty; its charge is that they spend “thoughtlessly” and fail to see who is outside the market. That answer works against the charge of unfairness, but it also shows the poem’s limit: a reader can feel the sigh and still reject any duty to give up the flowers."
+},
+{
+"obj": "One anecdote and an emotional comparison say nothing about the causes of rural poverty or how to end it; giving up peonies would not lower anyone’s taxes.",
+"reply": "The poem could answer that its real audience is the powerful: Po wrote as an official hoping poetry would influence policy, and naming “taxes” points at the state, not just at shoppers. That answer works for readers who know the context, but within the poem itself the remedy is left unstated, which is both its subtlety and its weakness."
+}
+],
+"model": {
+"q1": "By contrasting a city crowd cheerfully buying expensive peonies with an old farm laborer who sighs at the sight, the poem argues that the everyday luxuries of the wealthy carry a hidden human cost: one cluster of flowers equals the taxes of ten poor households. The buyers are not cruel; their fault is thoughtless conformity that leaves the poor unseen and unheard.",
+"q2": "The poem builds its argument through a sequence of scenes that withholds the point until the end. It first establishes a prosperous setting: late spring in the Royal City, with coaches and horsemen passing. This sets up the speaker’s “we,” which places readers inside the crowd that follows custom to the Flower Market. Building on this, the quoted sales talk turns beauty into a price scale, since the cost “depends on the number of blossoms,” and describes the flowers’ careful protection under awnings and fences. The speaker then makes the poem’s only direct claim: “Each household thoughtlessly follows the custom,” and no one realizes what it costs. To show what they miss, the poem introduces an outsider, an old farm laborer whose sigh “nobody understood.” Finally, his thought supplies the missing claim: one cluster of deep-red flowers “would pay the taxes of ten poor houses.” Each step prepares the last: the precise prices make the comparison possible, and the crowd’s blindness explains why only the laborer can see it.",
+"q3": "As a poem, “The Flower Market” relies on carefully chosen details rather than data, and this evidence is effective for its purpose. The pricing detail (“The cost of the plant depends on the number of blossoms,” with “flaming reds, a hundred on one stalk”) is highly relevant because it establishes that beauty is bought at a precise price, which makes the final comparison possible. These market details are credible because readers in Chang’an would recognize them from their own experience. The strongest evidence is the closing comparison: “A cluster of deep-red flowers / Would pay the taxes of ten poor houses.” It converts luxury into a concrete measure of survival that any reader can grasp. However, the figure is one character’s estimate, not a documented statistic, and the old laborer is a single anonymous figure whose thoughts the poet imagines. The poem also offers no evidence that the buyers’ spending causes the farmers’ poverty. Overall, the evidence is effective at making a comfortable audience see an injustice it ignores, but it supports a moral insight more than a proven causal claim."
+},
+"essay": [
+"Po Chü-i’s quiet poem is more persuasive than Peter Singer’s direct demand, because one concrete image of what a luxury costs invites comfortable readers to recognize themselves, while Singer’s insistence that they give away nearly all spare income provokes resistance.",
+"Lavish spending is not always the thoughtless waste Po exposes: Octavio Paz’s account of the Mexican fiesta shows that when a poor community spends extravagantly together, the expense can renew it, so the moral problem in “The Flower Market” is not luxury itself but luxury that ignores the people who pay for it.",
+"Both Luke 16 and “The Flower Market” blame the rich less for cruelty than for failing to see the poor, but Po’s version speaks more directly to modern inequality because it locates the failure in social custom and taxation rather than in one man’s sin, implying that the remedy is policy, not only personal charity."
+],
 "imgs": [
 {
 "pg": 4,
@@ -769,6 +1233,249 @@ window.DATA = {
 "Real vs. nominal wage",
 "Buying power vs. the number on the paycheck."
 ]
+],
+"context": "Thomas Robert Malthus (1766–1834) was an English clergyman who became one of Britain’s first professional economists. He published An Essay on the Principle of Population anonymously in 1798 as a reply to optimists such as William Godwin and the Marquis de Condorcet, who argued, in the spirit of the French Revolution, that reason and equality could perfect society and end poverty. England at the time was in the early Industrial Revolution, at war with Revolutionary France, and arguing over how to support the poor through the parish-based Poor Laws, which this chapter mentions. Malthus revised the essay in later editions, adding “moral restraint” as a check on population, and his ideas shaped the 1834 reform of the Poor Laws and Charles Darwin’s theory of natural selection.",
+"walk": [
+{
+"pg": 2,
+"title": "Unchecked growth: the U.S. test case",
+"anchor": "the population has been found to double itself in twenty-five years",
+"says": "Malthus restates his principle and admits that no known society has let population grow with “perfect freedom”: the poor delay marriage for fear of not providing for a family, the rich for fear of lowering their status. He imagines a society of equality, virtue, and abundant food, then points to the closest real case, the United States, where food is ample, “manners” are pure, checks to early marriage are few, and population doubles every 25 years. He adopts that rate, which he says falls “short of the utmost power of population,” as his rule for geometric growth.",
+"does": "This is the empirical foundation of the first premise. By choosing a rate he calls cautious, he makes the doubling claim look conservative rather than alarmist, and everything that follows is built on it.",
+"page": 2,
+"boxes": [
+[
+0.616,
+0.6973,
+0.1966,
+0.0376
+],
+[
+0.1441,
+0.7259,
+0.3488,
+0.0268
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Food can only grow arithmetically",
+"anchor": "Let us now take any spot of earth, this Island for instance, and see in what ratio",
+"says": "Using England as his test, he grants that the best possible policy (breaking up new land, encouraging agriculture) might double its food output in 25 years. Quadrupling it in the next 25 years, though, would be “contrary to all our knowledge of the qualities of land,” so the most he allows is adding an amount equal to current output every 25 years, a rule he calls “certainly far beyond the truth.” Even this generous rule is “evidently arithmetical.”",
+"does": "This is the second premise, and the key move is a deliberate concession: by granting food more growth than he believes possible, he makes it hard for an optimist to accuse him of rigging the numbers.",
+"page": 3,
+"boxes": [
+[
+0.2177,
+0.1015,
+0.6064,
+0.0597
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "England after one century",
+"anchor": "The population of the Island is computed to be about seven millions",
+"says": "Combining the two ratios, he starts with 7 million people and just enough food for them. After 25 years both double to 14 million; after 50 years there are 28 million people but food for 21 million; after 75 years, 56 million people and food for half that; after a century, 112 million people and food for 35 million, leaving 77 million “totally unprovided for.” He adds that a great emigration is no comfort, because people leave home only under strong distress or strong hope.",
+"does": "The hypothetical calculation turns abstract ratios into a concrete, shocking gap. The emigration remark heads off the obvious reply that surplus people could simply leave: emigration is itself a sign of the unhappiness he predicts.",
+"page": 3,
+"boxes": [
+[
+0.2045,
+0.4807,
+0.5838,
+0.0286
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "The whole earth: 512 to 10",
+"anchor": "the population would be to the means of subsistence as 512 to 10",
+"says": "To set emigration aside, he takes the whole world, assumes a population of “a thousand millions” (1 billion), and lets food grow every 25 years by an amount equal to everything the world now produces. Even so, population runs 1, 2, 4, 8… while food runs 1, 2, 3, 4…, so after 225 years the ratio is 512 to 10 and after 300 years 4096 to 13. Because population is “a power of a superior order,” only “the strong law of necessity” can keep it level with food.",
+"does": "This generalizes the England case into a universal law: even if “no limits whatever” are placed on production, geometric growth wins. The paragraph ends by announcing “the effects of this check,” turning the essay from proving the gap to explaining how it gets closed.",
+"page": 4,
+"boxes": [
+[
+0.0977,
+0.2299,
+0.496,
+0.0231
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "How the check works: animals vs. humans",
+"anchor": "Among plants and animals the view of the subject is simple",
+"says": "Plants and animals reproduce by instinct without worrying about their offspring, and their surplus is cut back by lack of room and food and, for animals, by predators. Humans feel an “equally powerful instinct,” but reason interrupts with questions: Will I lower my rank? Will I have to work harder? May I see my children “in rags and misery”? Will I have to depend on charity? These fears keep many people in every civilized nation from marrying early, and that restraint “almost necessarily” produces vice.",
+"does": "A contrast between animals and humans identifies the distinctly human check: foresight. The string of rhetorical questions puts the reader inside a poor man’s mind, and the claim that restraint breeds vice closes off the hope that prudence alone could solve the problem without moral cost.",
+"page": 4,
+"boxes": [
+[
+0.1182,
+0.4062,
+0.461,
+0.0231
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "The oscillation that keeps the poor poor",
+"anchor": "This constant effort as constantly tends to subject the lower classes of the society to distress",
+"says": "Because the drive toward marriage never stops, population always grows before food does: food that fed 7 million must now be divided among 7.5 or 8 million. With more workers than work, wages fall while food prices rise, marriage is discouraged, and population stalls. Cheap labor then lets farmers clear and improve more land until food catches up, life becomes “tolerably comfortable,” restraint loosens, and the cycle repeats.",
+"does": "This is the causal mechanism that links the abstract ratios to the lived experience of poverty. It explains his headline claim that the lower classes can never see “any great permanent amelioration of their condition.”",
+"page": 5,
+"boxes": [
+[
+0.3916,
+0.0907,
+0.4863,
+0.0277
+],
+[
+0.186,
+0.1142,
+0.2866,
+0.0229
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "Why history hides the cycle",
+"anchor": "the histories of mankind that we possess are histories only of the higher classes",
+"says": "Malthus admits the oscillation has been “less decidedly confirmed by experience” than one might expect. His main explanation is that recorded history covers only the higher classes; a real test would take a lifetime of observing the poor: marriage rates, vice, child deaths among the distressed versus the comfortable, and the real price of labor. Even then, wars, plagues, good and bad harvests, poor laws, and labor-saving inventions would make the cycle irregular.",
+"does": "This anticipates the objection “Where is your evidence?” by explaining why the evidence is missing. It is honest about a limitation, but it also makes the oscillation claim very hard to test or disprove.",
+"page": 5,
+"boxes": [
+[
+0.4293,
+0.6999,
+0.4565,
+0.0332
+],
+[
+0.1649,
+0.7208,
+0.244,
+0.0349
+]
+],
+"score": 1.0
+},
+{
+"pg": 6,
+"title": "Real wages and the rich’s conspiracy",
+"anchor": "It very rarely happens that the nominal price of labour universally falls",
+"says": "The biggest disguise is the gap between nominal and real wages: money wages rarely fall but often stay flat while food prices rise, which amounts to a real pay cut. Farmers and capitalists grow rich on cheap labor, yet wages stay down because parish laws and the “facility of combination among the rich, and its difficulty among the poor” keep them from rising until a year of scarcity forces a raise. The rich then present the raise as an act of compassion and complain when it does not fall again, though it was held down by “an unjust conspiracy of their own.”",
+"does": "A surprising turn: the detached theorist openly accuses the rich of collusion. It adds a human, institutional cause of distress on top of the natural one, which he must then subordinate in his conclusion.",
+"page": 6,
+"boxes": [
+[
+0.1668,
+0.4204,
+0.5888,
+0.0318
+]
+],
+"score": 1.0
+},
+{
+"pg": 7,
+"title": "Conclusion: misery is unavoidable",
+"anchor": "But though the rich by unfair combinations contribute frequently to prolong a season of distress among the poor",
+"says": "He concedes that the rich often prolong the distress of the poor but insists that no form of society could prevent misery from falling on a large part of mankind under inequality, or on everyone under equality. He sums up in three propositions: population cannot grow without food; it always grows where food is available; and its superior power cannot be checked without “misery or vice.”",
+"does": "Concession and rebuttal: he grants the injustice he has just described but subordinates it to natural law. Restating the argument as three tidy propositions makes the conclusion feel deductively certain, matching his claim that he cannot guess “what part of it can be denied.”",
+"page": 7,
+"boxes": [
+[
+0.2271,
+0.0419,
+0.6009,
+0.0599
+],
+[
+0.2044,
+0.0596,
+0.2707,
+0.061
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "In the United States, where food is ample and checks to early marriage are few, population has been “found to double itself in twenty-five years.”",
+"type": "statistic",
+"use": "Unchecked population grows geometrically, doubling every 25 years.",
+"eval": "Highly relevant, since the U.S. is his closest real case of a society with few checks, and he wisely calls the rate below the “utmost power” of population. Its credibility is limited, though: he cites no source, does not separate natural increase from immigration, and generalizes from one young, land-rich country to all humanity."
+},
+{
+"ev": "England’s food supply: doubled in the first 25 years, then increased every 25 years by an amount equal to present produce, an allowance he calls “certainly far beyond the truth.”",
+"type": "hypothetical",
+"use": "Food can grow only arithmetically.",
+"eval": "This is an assumption, not data; its only support is “all our knowledge of the qualities of land.” The generous concession makes it rhetorically strong, but it assumes farming methods cannot keep improving, which later agricultural advances disproved."
+},
+{
+"ev": "England over one century: 7, 14, 28, 56, 112 million people versus food for 7, 14, 21, 28, 35 million, leaving 77 million “totally unprovided for.”",
+"type": "hypothetical",
+"use": "The gap between the two ratios becomes catastrophic within a single century.",
+"eval": "The arithmetic is correct and the numbers are vivid, but the projection only dramatizes his two premises rather than proving them. It can be no stronger than the U.S. rate and the food assumption it is built on."
+},
+{
+"ev": "The world model: starting from “a thousand millions,” population runs 1, 2, 4… 512 while food runs 1, 2, 3… 10, giving 512 to 10 after 225 years and 4096 to 13 after 300 years.",
+"type": "hypothetical",
+"use": "Even unlimited growth in production cannot keep pace with population, “a power of a superior order.”",
+"eval": "Mathematically this is his strongest point: any doubling series eventually overwhelms any fixed addition, whatever the starting numbers. Its weakness is that it holds only if food grows by fixed amounts; if technology lets food grow by a percentage too, the conclusion fails."
+},
+{
+"ev": "Plants and animals: their surplus is “repressed afterwards by want of room and nourishment” and, among animals, by “becoming the prey of others.”",
+"type": "observation",
+"use": "Some check must always hold population down to the food supply; humans differ only in that reason adds a check before birth.",
+"eval": "A familiar, credible observation of nature (the same idea later influenced Darwin), and relevant as a baseline. But applying it to people assumes the human urge to reproduce is fixed and that humans, like animals, cannot greatly expand their own food supply."
+},
+{
+"ev": "Nominal vs. real wages: the money wage “frequently remains the same, while the nominal price of provisions has been gradually increasing,” and parish laws plus the ease of “combination among the rich” keep wages down.",
+"type": "observation",
+"use": "The oscillation is hidden from view, and the rich prolong the distress of the poor.",
+"eval": "Plausible and insightful (real wages remain economists’ standard measure of living standards), and he grounds it in what “we well know.” But he gives no figures, and this evidence points to human institutions as a cause of poverty, which undercuts his claim that misery is purely natural."
+}
+],
+"assume": [
+"The drive to marry and have children is constant and will not weaken as people become richer; if prosperity lowers birth rates, as it has in many modern countries, the geometric premise collapses.",
+"Food output is limited by fixed “qualities of land,” so better methods cannot make it grow by a percentage; this is what makes the arithmetic ratio look like a law of nature rather than a guess.",
+"The only possible checks are “misery or vice”: by treating restraint that leads to sex outside marriage (and, for him, contraception) as vice, he guarantees that every path ends in suffering or sin, which is what makes poverty look inevitable."
+],
+"objections": [
+{
+"obj": "Both premises have failed in practice. World population has grown roughly eightfold since 1800, yet food per person has risen, because farming improved through compounding innovations, and birth rates have fallen sharply as countries have grown richer. A theory that predicted permanent mass want has been contradicted by two centuries of evidence.",
+"reply": "Malthus could say his ratios describe population only “when unchecked,” and that falling birth rates are exactly the check of reason he describes (people asking whether they can provide for children). That saves his first ratio but not his conclusion: modern families limit births without misery, so he could keep “misery or vice” only by calling contraception a vice, which is a moral judgment, not an economic one. On food, even his concession that production has “no limits” still assumes fixed additions, so his answer fails if food grows geometrically."
+},
+{
+"obj": "Poverty is caused by unjust institutions, not nature, and Malthus’s own text shows it: wages are held down by parish laws and by the rich’s “unjust conspiracy.” If human rules can deepen poverty, better rules can reduce it, so poverty is not inevitable.",
+"reply": "Malthus concedes that the rich “contribute frequently to prolong a season of distress” but answers that no form of society could prevent misery, since in a society of equals it would simply fall on everyone. This is consistent with his ratios, but it depends entirely on them, and it sidesteps the fact that institutions decide how much misery falls on the poor, which is exactly what policy can change."
+}
+],
+"model": {
+"q1": "Malthus argues that because population, when unchecked, grows geometrically (doubling about every 25 years) while food can grow only arithmetically, population must constantly be held down to the food supply by checks that produce “misery or vice.” As a result, the lower classes can never permanently escape distress: poverty is a natural, built-in feature of human society that no reform, not even perfect equality, can eliminate.",
+"q2": "Malthus first establishes the power of population: since no society has let it grow freely, he uses the United States, where checks are few, to show that population doubles every 25 years, a geometric ratio. This sets up his second claim: even granting England a generous doubling followed by fixed additions every 25 years, food can grow only arithmetically. Building on these premises, he combines the ratios: within a century England would have 112 million people and food for 35 million, and worldwide the ratio would reach 512 to 10. Because the gap must close somehow, he next explains the checks: animals are cut back by hunger and predators, while humans are restrained by reason, which delays marriage and produces vice. He then describes the resulting cycle: wages fall, growth stalls, and cultivation catches up. To answer the objection that history shows no such cycle, he argues that records cover only the upper classes and that flat money wages hide falling real wages. Finally, he concludes that although the rich worsen distress, no form of society could prevent misery.",
+"q3": "Malthus’s evidence is most effective where it is logical rather than empirical. His central fact, that U.S. population doubles every 25 years, is relevant because the U.S. is the closest case to “unchecked” growth, but its credibility is limited: he cites no source, does not separate births from immigration, and generalizes from one frontier nation to all of humanity. His support for arithmetic food growth is weaker still, a hypothetical about England based only on “all our knowledge of the qualities of land.” However, he strengthens it by conceding more than he needs, granting increases he calls “certainly far beyond the truth,” so a skeptic cannot easily claim he stacked the deck. His projections (112 million people with food for 35 million; 512 to 10 worldwide) are vivid and mathematically correct, but they restate his premises in numbers rather than proving them. Finally, he admits the oscillation lacks historical confirmation and explains this by noting that histories record only the higher classes, an honest point that explains away missing evidence instead of supplying it. Overall, the evidence makes the argument compelling as deduction, but its factual foundation is thinner than its confident tone suggests."
+},
+"essay": [
+"Although Malthus presents poverty as a law of nature, Stiglitz’s account of rent seeking, together with Malthus’s own admission that the rich hold wages down through “an unjust conspiracy,” shows that poverty is driven more by rules and power than by scarcity and can therefore be reduced through policy.",
+"Hardin’s case against aid to poor nations rests on Malthus’s premise that population will always outrun food; because two centuries of rising food production and falling birth rates have contradicted that premise, scarcity is not a valid reason for wealthy nations to withhold help.",
+"Even if Malthus is right that some poverty is permanent, Peter Singer’s argument shows that this does not reduce the duty of the affluent to give: a problem that cannot be solved for everyone does not make any particular death we could prevent acceptable."
 ],
 "imgs": [
 {
@@ -1556,6 +2263,249 @@ window.DATA = {
 "Burdens and risks matched to power and well-being."
 ]
 ],
+"context": "Simone Weil (1909–1943) was a French philosopher and political activist who taught philosophy, took factory jobs to share workers’ conditions, and in the late 1930s turned to a deeply personal, mystical Christianity. In 1943, working in London for Charles de Gaulle’s Free French, she was asked to write about how France could be rebuilt after liberation from Nazi occupation; the result was The Need for Roots, written in the months before her death that August. “Equality” is one short entry in the book’s opening list of the “needs of the soul,” alongside needs such as order, liberty, responsibility, hierarchy, honor, and risk, which she framed as obligations owed to every human being rather than as rights. The book was published only after her death (in French in 1949, in English in 1952); the textbook dates this selection to about 1940. Note that “minister” in the essay means a government minister, a top official.",
+"walk": [
+{
+"pg": 1,
+"title": "Equality defined as equal respect",
+"anchor": "Equality is a vital need of the human soul. It consists in a recognition",
+"says": "Weil defines equality not as equal money or position but as equal respect: the same respect and consideration is owed to every person “as such,” simply for being human, and it “is not a matter of degree.” This recognition must be “public, general, effective,” and built into “institutions and customs,” not just felt privately.",
+"does": "A definition that sets the terms for everything that follows. By calling equality a need of the “soul,” she moves the debate from economics to dignity, which lets her accept some material differences while condemning any difference in respect.",
+"page": 1,
+"boxes": [
+[
+0.0993,
+0.8763,
+0.5814,
+0.03
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Differences must not mean unequal worth",
+"anchor": "the inevitable differences among men ought never to imply any difference in the degree of respect",
+"says": "Since equal respect is owed to everyone, the differences between people, which she calls “inevitable,” must never be taken to mean that some deserve more respect. To keep those differences from feeling like a ranking of human worth, society needs “a certain balance” between equality and inequality.",
+"does": "The logical consequence (“It follows that…”) turns the definition into a problem to solve: how to live with inequality without letting it become inequality of respect. The rest of the essay tests possible balances.",
+"page": 2,
+"boxes": [
+[
+0.3602,
+0.0577,
+0.5201,
+0.0457
+],
+[
+0.2059,
+0.0755,
+0.3029,
+0.0511
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "First candidate: equality of opportunity",
+"anchor": "A certain combination of equality and inequality is formed by equality of opportunity",
+"says": "Equality of opportunity mixes the two: everyone starts with the same prospects, but people end up in different ranks according to the functions they can fill. If education is widespread enough that no one is held back by birth, every child has the same chances. But when it “acts alone,” as the only principle, it “contains great dangers.”",
+"does": "A concession followed by a turn. She grants the appeal of the most popular modern answer, then argues it fails as the sole principle, which is the counterintuitive heart of the essay.",
+"page": 2,
+"boxes": [
+[
+0.2266,
+0.1353,
+0.6574,
+0.0464
+],
+[
+0.2021,
+0.1554,
+0.0609,
+0.0435
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Danger 1: failure becomes personal",
+"anchor": "for a man who occupies an inferior position and suffers from it",
+"says": "In a system that sorts people by ability, a man at the bottom knows, and knows that everyone knows, that his position results from his own “incapacity.” That is no consolation but “an additional motive of bitterness,” driving some into depression and encouraging others to commit crime.",
+"does": "A psychological argument against meritocracy: when rank is supposed to measure merit, low rank becomes a verdict on the whole person, which violates the equal respect she defined at the start.",
+"page": 2,
+"boxes": [
+[
+0.3357,
+0.3219,
+0.5482,
+0.0275
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Danger 2: a one-way pull to the top",
+"anchor": "Then, in social life, a sort of aspirator toward the top is inevitably created.",
+"says": "Equal opportunity creates a suction (an “aspirator”) pulling everyone upward, and without a balancing downward movement “the social body becomes sick.” True fairness would require movement both ways: if a farm laborer’s son can become a minister, a minister’s son must be able to become a farm laborer, but that could only happen on a noticeable scale through “a very dangerous degree of social constraint.” Left to itself, this equality makes society so fluid that it starts “decomposing.”",
+"does": "A reductio by symmetry: she follows the logic of equal opportunity to a conclusion its supporters would reject. It shows why opportunity can be only one factor among others, not the whole answer.",
+"page": 2,
+"boxes": [
+[
+0.2123,
+0.4298,
+0.6542,
+0.0204
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Solution 1: proportion",
+"anchor": "The first is by using proportion. Proportion can be defined as the combination of equality with inequality",
+"says": "A “less clumsy” method is proportion: each person carries burdens and risks matching the power and well-being he enjoys. An employer who is incompetent or wrongs his workers should suffer “far more” than a worker who wrongs his employer, and workers should know it; criminal law should treat high social rank as an aggravating circumstance; and important public offices should carry serious personal risks.",
+"does": "Her first positive proposal, and a radical one, because it reverses the usual pattern in which the powerful are protected. By making privilege costly, it keeps higher position from meaning greater worth.",
+"page": 2,
+"boxes": [
+[
+0.8583,
+0.6158,
+0.0312,
+0.0325
+],
+[
+0.1761,
+0.6353,
+0.7137,
+0.0349
+],
+[
+0.1761,
+0.6572,
+0.1411,
+0.0356
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Solution 2: difference in kind, not degree",
+"anchor": "Another way of rendering equality compatible with differentiation would be to",
+"says": "The second method is to take away, as far as possible, the quantitative character of differences, so that roles differ in kind rather than ranking higher or lower. Where there is only a difference in kind, “there is no inequality at all.”",
+"does": "States the essay’s key distinction between quantitative and qualitative difference. It sets up her diagnosis of money, which does the opposite by turning every difference into a number.",
+"page": 3,
+"boxes": [
+[
+0.2044,
+0.0624,
+0.6213,
+0.063
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Money spreads the poison",
+"anchor": "But making money the sole, or almost the sole, motive of all actions",
+"says": "When money becomes the main motive and measure of everything, “the poison of inequality” spreads everywhere; it is “mobile” because money is made and lost, but “none the less real.” Stable inequality, as in France before the Revolution, breeds idolizing of superiors mixed with “repressed hatred”; mobile inequality breeds the desire to better oneself and is “every bit as unwholesome.” The Revolution of 1789 only swapped one form for the other, and a more equal society will need other motives.",
+"does": "The diagnosis explains why modern societies with legal equality still feel unequal: money makes every difference a difference of degree. The 1789 example blocks the assumption that abolishing aristocracy solved the problem, and “other stimulants are necessary” sets up her final ideal of honor.",
+"page": 3,
+"boxes": [
+[
+0.2018,
+0.1304,
+0.5347,
+0.0501
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "The ideal: honor each condition",
+"anchor": "Equality is all the greater in proportion as different human conditions are regarded",
+"says": "Equality grows as conditions are seen as “not more nor less than one another, but simply as other”: miner and minister as two vocations, like poet and mathematician, with the miner’s hardships counted in his honor. Her model is an army “filled with the right spirit,” where the soldier is proud to be under fire, the general proud of his forethought, and each admires the other. Equality would mean honoring each condition with its own real marks of respect, “not just a hollow pretense.”",
+"does": "The conclusion offers an image rather than a policy, replacing money and ambition with honor as the motive. The closing warning against “hollow pretense” echoes the opening demand that respect be “effective,” tying the essay together.",
+"page": 3,
+"boxes": [
+[
+0.1839,
+0.4315,
+0.6377,
+0.0251
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "The man in an “inferior position” who knows it results from his own “incapacity” and that “everybody is aware of the fact”: some are “thrown into a state of depression,” others “encouraged to commit crime.”",
+"type": "observation",
+"use": "Equality of opportunity, acting alone, adds bitterness instead of consolation.",
+"eval": "Relevant and psychologically plausible; many readers know the sting of being judged by “merit.” But it is a generalization with no examples or data, and the link to crime is asserted, not shown."
+},
+{
+"ev": "The farm laborer’s son who becomes a minister, paired with the minister’s son who would have to be able to become a farm laborer.",
+"type": "hypothetical",
+"use": "Real equality of opportunity requires downward as well as upward mobility, which could only be achieved through dangerous social constraint.",
+"eval": "Logically strong: the symmetry exposes a hidden one-way assumption in “equal opportunity.” Its weakness is the unsupported leap to “a very dangerous degree of social constraint”; she never explains why downward mobility would require coercion rather than ordinary competition."
+},
+{
+"ev": "An employer who is “incapable or guilty of an offense against his workmen” should suffer “far more, both in the spirit and in the flesh,” than a workman guilty of an offense against his employer, with social rank an aggravating circumstance in criminal law.",
+"type": "hypothetical",
+"use": "Proportion: burdens, risks, and penalties should rise with power and well-being.",
+"eval": "Clear and concrete; it shows exactly what proportion would mean in practice. But it is a proposal, not proof that it would work, and it clashes with the principle of equality before the law, a problem she does not address."
+},
+{
+"ev": "Miner and minister seen “simply as two different vocations, like those of poet and mathematician.”",
+"type": "analogy",
+"use": "Social roles can be seen as different in kind rather than higher or lower.",
+"eval": "Memorable, and it makes “difference in kind” easy to grasp. But it is a weak analogy: poets and mathematicians have similar standing, while miners and ministers differ hugely in pay, danger, and power, which are exactly the differences in degree the analogy needs to explain away."
+},
+{
+"ev": "The stable inequality of old France produced “an idolizing of superiors” with “repressed hatred,” and “the Revolution of 1789, in putting forward equality, only succeeded in reality in sanctioning the substitution of one form of inequality for another.”",
+"type": "historical example",
+"use": "Both stable and mobile (money-based) inequality are unhealthy; legal equality alone does not create real equality.",
+"eval": "Highly relevant for her French readers, who knew this history, and it supports her point that formal equality is not enough. But it is compressed into two sentences with no specifics, so it reads as a sweeping judgment rather than demonstrated history."
+},
+{
+"ev": "The army “filled with the right spirit”: the soldier “proud and happy to be under fire,” the general proud that the battle depends on his forethought, and each admiring the other.",
+"type": "analogy",
+"use": "Mutual honor between different roles is what equality looks like in practice.",
+"eval": "Vivid and timely, since her readers were living through a war. But it is conditional (“if an army is filled with the right spirit”) and idealized; armies are strict chains of command, so the image shows respect can coexist with rank, not that such balance would hold in peacetime economic life."
+}
+],
+"assume": [
+"Respect can be separated from money and power, so a society can honor a miner equally while he earns far less and commands no one; her second solution depends on this, and if status in practice follows wealth, honoring “each condition” becomes the “hollow pretense” she warns against.",
+"Differences in position are “inevitable” and society needs different ranks of function; this is why she tries to balance inequality rather than shrink it, and a reader who thinks material gaps can be greatly reduced would reject her starting point.",
+"Social stability is a basic good, so a society fluid to the point of “decomposing” is sick; this drives her rejection of equal opportunity as the sole principle, while someone who values mobility over stability might accept some instability as the price of fairness."
+],
+"objections": [
+{
+"obj": "Honoring hardship can excuse it. Telling a miner that his dangerous, poorly paid work is “counted in honor” while the minister keeps the power and the pay is exactly the kind of idea that makes inequality acceptable, the same move Stiglitz says the powerful have always made to “shape thinking.” Respect without material change costs the powerful nothing.",
+"reply": "Weil anticipates part of this: respect must be “effective,” “genuinely expressed in institutions and customs,” and “not just a hollow pretense,” and her principle of proportion makes the powerful bear heavier risks and penalties. But she never proposes reducing the miner’s hardships or the pay gap itself, so the answer is only partial: it makes privilege more costly without making poverty less hard."
+},
+{
+"obj": "Criticizing equal opportunity seems to defend a fixed society. If people cannot rise by ability, birth decides their place; fair chances are the best a society can offer, and the disappointment of those who fall short is a price worth paying.",
+"reply": "She does not reject equal opportunity. She says it is dangerous “when such a combination acts alone, and not as one factor among other factors,” and she endorses education open enough that no one is held back by birth. Her target is meritocracy as the only principle, which she would pair with proportion and respect for every role. This answer works, but she leaves vague how much mobility is right and how to avoid the “social constraint” she fears."
+}
+],
+"model": {
+"q1": "Weil argues that equality is a spiritual need: every person deserves the same respect simply for being human, whatever their talents, job, or wealth. Because differences among people are inevitable, society cannot rely on equality of opportunity alone, which breeds bitterness and instability; it must balance equality with inequality by making burdens and risks proportional to power and by honoring different roles as different in kind rather than higher or lower.",
+"q2": "Weil begins by defining equality as public, institutional recognition that every human being deserves the same respect. This sets up her problem: because differences among people are inevitable, society needs a balance that keeps those differences from implying unequal worth. She then tests the most familiar balance, equality of opportunity, and argues that acting alone it is dangerous. Those who end up at the bottom know it reflects their own “incapacity,” which adds bitterness, and it creates a one-way pull upward that only dangerous coercion could balance. Since opportunity cannot be the whole answer, she proposes two better methods: proportion, in which burdens, risks, and punishments grow with power, and removing the quantitative character of differences. Building on the second, she diagnoses why modern society fails: making money the measure of all things spreads “the poison of inequality,” and the Revolution of 1789 merely replaced stable inequality with mobile inequality. She concludes with her ideal: miner and minister seen as simply different and equally honored, like a soldier and general who admire each other.",
+"q3": "Weil relies almost entirely on reasoning, hypotheticals, and analogies rather than data, which suits a philosophical essay but limits how far her claims are proven. Her most effective evidence is the hypothetical of the farm laborer’s son and the minister’s son: if equal opportunity is real, the minister’s son must be able to fall as far as the laborer’s son can rise. This is highly relevant and logically sharp, because it exposes that “equal opportunity” usually imagines movement only upward. Her claim that a man who knows his low position reflects his own “incapacity” feels extra bitterness is also plausible, but she offers no examples or evidence that it leads to depression or crime. Her analogies are weaker. Comparing miner and minister to poet and mathematician assumes away the very differences in pay, danger, and power that make one job “higher,” and the soldier and general who admire each other is an idealized wartime image introduced with “if.” Her one historical example, that the Revolution of 1789 only swapped one inequality for another, gets a single sentence. Overall, her evidence persuasively exposes the limits of meritocracy but does little to show that her alternatives would work."
+},
+"essay": [
+"Weil’s ideal of honoring the miner as much as the minister is unrealistic on its own, because, as Stiglitz shows, those at the top use their power to shape both the rules and the way people think about income gaps; equal respect can follow a reduction in that power gap, but it cannot replace one.",
+"Weil and Gandhi both treat money-worship as a poison, but Weil’s remedy of changing what a society honors is more workable than asking individuals to give up the pursuit of wealth, because it reforms institutions and customs instead of depending on personal sacrifice.",
+"Luke 16 comforts the poor with honor after death, as Lazarus is consoled while the rich man suffers, but Weil’s insistence that respect be “genuinely expressed in institutions and customs” is the stronger response to poverty, because it demands dignity in this life rather than deferring it to the next."
+],
 "imgs": [
 {
 "pg": 1,
@@ -1781,6 +2731,267 @@ window.DATA = {
 "Fiesta",
 "Public festival; for Paz, a sacred, communal break from ordinary time and order."
 ]
+],
+"context": "Octavio Paz (1914–1998) was a Mexican poet, essayist, and diplomat who in 1990 became the first Mexican to win the Nobel Prize for Literature. He wrote The Labyrinth of Solitude (1950), nine essays that try to define Mexican identity, while posted as a diplomat in Paris, so he looks at his own country partly through outside eyes—which is why this excerpt compares Mexico with Paris and New York. Mexico was then a generation past the Revolution of 1910–1920 and modernizing quickly, but much of its population, especially in rural villages, remained very poor. As the headnote explains, Paz traced a “divided” and “suspicious” national character to centuries of conquest and occupation, from the Spanish conquest to French intervention under Napoleon III and U.S. military and economic power. The essay is named for the Day of the Dead, but this excerpt is about the fiesta in general: why do the poorest communities spend so much on celebration?",
+"walk": [
+{
+"pg": 2,
+"title": "A ritual people",
+"anchor": "The solitary Mexican loves fiestas and public gatherings. Any occasion for getting together will serve",
+"says": "Paz opens with a paradox: the “solitary” Mexican loves crowds and will use any excuse to celebrate. Mexicans are “a ritual people” with a crowded calendar: on the night of September 15 crowds shout the Grito “for a whole hour,” and around December 12 (the Virgin of Guadalupe) “time comes to a full stop” and becomes “a complete and perfect today.”",
+"does": "This opening observation introduces the two threads the essay braids together, solitude and celebration, and the idea of fiesta time standing outside ordinary time. The aside that crowds shout for an hour “the better, perhaps, to remain silent for the rest of the year” quietly previews his final conclusion.",
+"page": 2,
+"boxes": [
+[
+0.2028,
+0.0869,
+0.5306,
+0.0222
+],
+[
+0.201,
+0.1055,
+0.1371,
+0.0182
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "The mayor near Mitla",
+"anchor": "I remember asking the mayor of a village near Mitla, several years ago",
+"says": "National fiestas are “not enough”: every town has a patron saint, neighborhoods and trades have their own fairs, and every person has a saint’s day. Paz recalls asking a village mayor about the budget: “About 3,000 pesos a year. We are very poor,” and it is spent “Mostly on fiestas, señor,” because the village has two patron saints.",
+"does": "This anecdote is the essay’s only hard number and its central evidence. It turns a cultural observation into an economic puzzle that the rest of the essay tries to solve: why would the very poor spend most of their money on celebration?",
+"page": 2,
+"boxes": [
+[
+0.3028,
+0.5237,
+0.4191,
+0.017
+],
+[
+0.1916,
+0.5392,
+0.0707,
+0.0177
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Poverty measured in fiestas",
+"anchor": "Our poverty can be measured by the frequency and luxuriousness of our holidays",
+"says": "Paz states his claim about class directly: the poorer a people, the more numerous and lavish its fiestas. Wealthy countries have few, because people there have “other things to do,” and their crowds in Paris or New York are only couples and small groups, “agglomerations of solitary individuals” who never form “a living community.” For the poor Mexican, fiestas “make up for his poverty and misery”: “Fiestas are our only luxury.”",
+"does": "A comparison that reverses the outsider’s judgment: what looks like waste is the poor’s substitute for the theater, vacations, and cocktail parties of the middle class, and “perhaps better than” them. It also implies that wealth has its own kind of poverty, a missing community.",
+"page": 3,
+"boxes": [
+[
+0.3307,
+0.0855,
+0.3201,
+0.0255
+],
+[
+0.1179,
+0.1008,
+0.1979,
+0.0267
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Fiesta night: breaking out of solitude",
+"anchor": "the Mexican does not seek amusement: he seeks to escape from himself, to leap over the wall of solitude",
+"says": "In a long, noisy catalog (fireworks, pistols fired into the air, serenades, jokes shouted from balcony to balcony), the silent Mexican “opens out.” Friends who have exchanged only courtesies for months get drunk together, “discover that they are brothers, and sometimes, to prove it, kill each other.” Even the quarrels and stabbings belong to the fiesta, because its goal is escape from solitude, not fun.",
+"does": "This image-driven section moves the explanation from economics to psychology: the fiesta is “the brilliant reverse to our silence and apathy.” The rocket that rises, explodes, and “falls dizzily to earth” here is the same image Paz uses in his final sentence.",
+"page": 3,
+"boxes": [
+[
+0.1688,
+0.5015,
+0.4614,
+0.0275
+],
+[
+0.0953,
+0.5178,
+0.1966,
+0.0277
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "The sociologists: waste as investment",
+"anchor": "According to the interpretation of French sociologists, the fiesta is an excess, an expense",
+"says": "Paz presents a scholarly theory: by squandering, the community buys off the envy of gods and men, shows off its wealth and health, and sets “a magic trap,” because “Money calls to money.” Like New Year rites that kill the old year so a new one can be born, waste “attracts or promotes wealth,” an investment whose returns “cannot be measured or counted,” which makes the fiesta “one of the most ancient of economic forms.”",
+"does": "Bringing in expert authority answers the obvious objection that fiesta spending is irrational: even in economic terms it has a purpose. But Paz presents this view mainly so he can build past it.",
+"page": 3,
+"boxes": [
+[
+0.1104,
+0.6143,
+0.5141,
+0.0273
+],
+[
+0.0936,
+0.6307,
+0.0523,
+0.0258
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "The turn: sacred time, no ranks",
+"anchor": "This interpretation has always seemed to me to be incomplete. The fiesta is by nature sacred",
+"says": "Paz calls the economic explanation “incomplete”: the fiesta is sacred, “the advent of the unusual,” with its own logic, ethic, and economy that conflict with everyday norms, and participants “cast off all human or social rank.” In certain fiestas order disappears entirely: “Men disguise themselves as women, gentlemen as slaves, the poor as the rich,” and the army, the clergy, and the law are ridiculed.",
+"does": "This is the essay’s key turn, a concede-and-extend move: Paz accepts the sociologists’ point but argues that the fiesta’s deeper value is not economic. For a unit on social class, this is the crucial claim: for a short time, class hierarchy itself is suspended.",
+"page": 4,
+"boxes": [
+[
+0.2086,
+0.1985,
+0.5114,
+0.0154
+],
+[
+0.1879,
+0.2141,
+0.0896,
+0.0163
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "Revolt, revolution, re-creation",
+"anchor": "The fiesta is a revolution in the most literal sense of the word",
+"says": "The fiesta is “not only an excess” but “a revolt”: society frees itself from its own norms, ridicules its gods and laws, and “denies its own self,” plunging back into chaos where good and evil, sacred and profane merge, “a return that is also a beginning.” The group “emerges purified and strengthened,” and because everyone takes part, it is a true “re-creation,” unlike modern vacations, which are “as individualistic and sterile as the world that invented them.”",
+"does": "Using paradoxes (“Ritual death promotes a rebirth”) and the literal sense of revolution as a turning back, Paz argues that temporary disorder actually renews the social order. The “re-creation” versus “recreation” wordplay completes the contrast with rich societies begun in section 3.",
+"page": 4,
+"boxes": [
+[
+0.2048,
+0.5997,
+0.4289,
+0.015
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "The Mexican fiesta as explosion",
+"anchor": "the Mexican is not seeking to return, but to escape from himself, to exceed himself. Our fiestas are explosions",
+"says": "Paz now separates the Mexican fiesta from the general theory. It is significant that “a country as sorrowful as ours” has such joyous fiestas; without them “we would explode.” But the Mexican is not returning to origins; he wants to escape himself, so joy and sorrow “swallow each other up,” and “Fiesta night is also a night of mourning.”",
+"does": "This is the essay’s second turn: the general theory in sections 5–7 explains renewal, but the specifically Mexican fiesta exposes a wound. The fiesta becomes evidence for the book’s larger thesis about Mexican solitude.",
+"page": 5,
+"boxes": [
+[
+0.4026,
+0.5167,
+0.327,
+0.0207
+],
+[
+0.1933,
+0.5333,
+0.3908,
+0.0216
+]
+],
+"score": 1.0
+},
+{
+"pg": 6,
+"title": "Monologue, not dialogue: the skyrocket",
+"anchor": "since we cannot or dare not confront our own selves, we resort to the fiesta",
+"says": "The frenzy shows how “our solitude closes us off from communication with the world”: Mexicans know “the monologue... but not with the dialogue.” The fiesta is one of many “violent breaks,” alongside games that go “to extremes,” “our profligate spending, the reverse of our timid investments,” and sudden confessions, all “evidence that something inhibits and suffocates us.” It ends as “a drunken rapture that burns itself out, a pistol shot in the air, a skyrocket.”",
+"does": "The conclusion turns the defense of the fiesta into a diagnosis: the spending he defended as “our only luxury” is also a symptom. The closing image echoes the rockets of section 4 (brilliant, brief, and leaving nothing behind), so the essay ends ambivalent rather than celebratory.",
+"page": 6,
+"boxes": [
+[
+0.1973,
+0.2883,
+0.5152,
+0.0157
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "The mayor of a village near Mitla: the village’s income is “About 3,000 pesos a year,” spent “Mostly on fiestas, señor,” because it has two patron saints.",
+"type": "anecdote",
+"use": "Poverty “can be measured by the frequency and luxuriousness of our holidays”; the poor put fiestas first.",
+"eval": "Highly relevant and memorable: a real official’s own words make the abstract claim concrete. But it is a single conversation recalled from “several years ago” that no reader can check, and the mayor’s remark that the Governor and Federal Government “always help us to meet our expenses” raises a question Paz never addresses: who pays for the village’s other needs?"
+},
+{
+"ev": "The national calendar: the Grito at eleven o’clock on the night of September 15, when crowds shout “for a whole hour”; the days around December 12 for the Virgin of Guadalupe; plus patron-saint days, trade fairs, and every person’s saint’s day.",
+"type": "observation",
+"use": "Mexicans are “a ritual people” whose calendar is “crowded with fiestas.”",
+"eval": "Credible: these are public, verifiable holidays, and Paz writes as an insider. But they show only that fiestas are frequent, not that poverty causes them; religious tradition alone could explain much of the calendar."
+},
+{
+"ev": "The comparison with Paris and New York: when crowds gather in squares or stadiums, “there are couples and small groups, but they never form a living community.”",
+"type": "observation",
+"use": "Wealthy countries need few fiestas; “The modern masses are agglomerations of solitary individuals.”",
+"eval": "This is the only support for the rich-country half of his comparison, and it is impressionistic: no specific event, no data, and a claim about what crowds feel that an observer cannot really see. It works as a rhetorical contrast but is weak as proof."
+},
+{
+"ev": "The theory of unnamed “French sociologists”: the fiesta’s squandering buys off the gods, shows the community’s abundance, and attracts wealth (“Money calls to money”), making the fiesta “one of the most ancient of economic forms.”",
+"type": "expert testimony",
+"use": "Fiesta spending is not irrational; it works as a kind of investment.",
+"eval": "It adds scholarly weight and an economic logic, but the sociologists are never named or cited, so a reader cannot check them. Paz himself calls the theory “incomplete” and uses it as a stepping stone, not as proof of his own claim."
+},
+{
+"ev": "The fiesta-night scene: fireworks, pistols fired into the air, serenades, friends who “discover that they are brothers, and sometimes, to prove it, kill each other,” and happiness that “ends badly, in quarrels, insults, pistol shots, stabbings.”",
+"type": "image/detail",
+"use": "The fiesta is an escape from solitude, so its release is explosive and sometimes violent.",
+"eval": "Vivid and emotionally convincing, and the insider “we” gives it authority. But it is a composite picture rather than a documented event, and it generalizes about all Mexicans in a way that risks stereotype, especially by treating violence as a normal part of celebration."
+},
+{
+"ev": "Role reversals in certain fiestas: “Men disguise themselves as women, gentlemen as slaves, the poor as the rich. The army, the clergy, and the law are ridiculed.”",
+"type": "observation",
+"use": "The fiesta is a revolt in which “the customary hierarchies vanish,” including class.",
+"eval": "Relevant and concrete; role reversal is a well-known feature of carnival-type festivals (Paz himself mentions saturnalia). But he hedges (“In certain fiestas”) and names no specific fiesta, and a night of dressing as the rich does not change who is rich."
+}
+],
+"assume": [
+"That there is a single “Mexican” character (“the solitary Mexican”) shared across villages and cities, classes and regions; if that generalization fails, his psychological explanation of the fiesta becomes a stereotype rather than an insight.",
+"That needs of the spirit (community, release, meaning) are as real as material needs; only on this assumption is spending most of a poor village’s 3,000 pesos on fiestas a sensible choice rather than a misallocation that keeps it poor.",
+"That poverty causes frequent fiestas (they “make up for his poverty and misery”) rather than simply existing alongside them through religious tradition; his claim that poverty “can be measured” by fiestas depends on this causal link, which he never tests."
+],
+"objections": [
+{
+"obj": "The opportunity-cost objection: a village with only 3,000 pesos a year that spends most of it on fiestas is choosing a few nights of celebration over schools, clinics, or clean water. The fiesta does not make up for poverty; it helps keep the village poor. Singer would add that money spent on celebration could save lives.",
+"reply": "Paz answers that the fiesta is “our only luxury,” a need rather than a waste: it makes poverty bearable, and the community “emerges purified and strengthened.” He even borrows the sociologists’ view that waste is an investment, though one whose returns “cannot be measured or counted.” This explains why the choice makes sense from inside the community, but it admits its benefits cannot be shown, and in his last paragraph Paz lists “our profligate spending, the reverse of our timid investments” among the symptoms of something that “suffocates us,” partly conceding the critic’s point."
+},
+{
+"obj": "The stereotyping objection: Paz builds his argument on sweeping claims about “the Mexican” (silent, closed, explosive, sometimes deadly at fiestas), supported mostly by images and one anecdote. That treats a diverse nation as a single personality and can confirm outsiders’ prejudices.",
+"reply": "Paz could answer that he writes as an insider (“we,” “our”) and that his purpose is self-criticism, not praise: he ends by calling the fiesta “evidence that something inhibits and suffocates us,” and he admits uncertainty (“Do they forget themselves and show their true faces? Nobody knows.”). This defends his motive and honesty but not his method: insider status gives ethos, not evidence, so his claims work best as an interpretive lens rather than as proven facts."
+}
+],
+"model": {
+"q1": "Paz argues that Mexico’s frequent, lavish fiestas are not simply a waste of scarce money but a response to poverty and to a deep national solitude: for the poor they are “our only luxury,” a sacred, temporary revolt in which social ranks dissolve and the community is renewed. Yet the explosive, often violent way Mexicans celebrate shows how closed off they are the rest of the year; they can break out of their solitude only by breaking with themselves.",
+"q2": "Paz first establishes that Mexicans are “a ritual people” whose calendar is crowded with national, local, and personal fiestas. His anecdote of the mayor near Mitla, whose 3,000-peso budget goes “Mostly on fiestas,” turns this into an economic claim: poverty “can be measured” by fiestas, the poor’s “only luxury,” while rich societies are “agglomerations of solitary individuals.” This sets up the question of why the poor spend so much, and his first answer is psychological: in the fiesta the Mexican “opens out” and escapes his solitude. To answer the charge that this is wasteful, he presents the French sociologists’ view that squandering is an investment that attracts abundance. Building on this, he calls the theory “incomplete”: the fiesta is also a sacred revolt in which hierarchies vanish and society is reborn. Finally, he turns to what is specifically Mexican: these fiestas are “explosions” revealing how solitude cuts Mexicans off from real dialogue, so the fiesta is both remedy and symptom.",
+"q3": "Paz’s key evidence is the mayor near Mitla, whose village of “About 3,000 pesos a year” spends it “Mostly on fiestas.” It is highly relevant because it concretely links poverty and celebration, and Paz reports it firsthand, but it is a single conversation recalled years later, so it illustrates rather than proves that poverty “can be measured” by fiestas. His list of national fiestas (the Grito on September 15, the December 12 celebrations) is verifiable and shows how frequent fiestas are, yet that frequency could come from religious tradition rather than poverty. The French sociologists add scholarly authority, but they are unnamed and uncited, and Paz himself calls their theory “incomplete.” His comparison with crowds in Paris and New York is impressionistic, with no data at all. The vivid fiesta-night images are his most persuasive material, but they are composite generalizations about “the Mexican.” Overall, the evidence suits an interpretive essay, making his explanation plausible and memorable, but it is too anecdotal to establish the causal link between poverty and fiestas that his thesis asserts."
+},
+"essay": [
+"Singer would count a poor village’s fiesta budget as money that could have saved lives, but Paz shows why that calculation is incomplete: for people with little, communal celebration is a need rather than a luxury, so any fair standard of “necessities” must include the shared meaning that makes life bearable.",
+"Paz’s fiesta, where for one night “the poor” dress “as the rich,” shows that symbolic equality without structural change only makes inequality easier to endure; Simone Weil is right that equal respect must be built into everyday institutions rather than saved for festivals.",
+"Po Chü-i’s peony buyers and Paz’s fiesta-goers both spend lavishly on things they do not strictly need, but comparing them shows that luxury spending is morally troubling when it is private and blind to others’ suffering, and defensible when it is communal and paid for by the poor themselves."
 ],
 "imgs": [
 {
@@ -2080,6 +3291,285 @@ window.DATA = {
 "Tragedy of the commons",
 "Shared resources are overused because each user gains individually while costs are shared."
 ]
+],
+"context": "Garrett Hardin (1915–2003) was an ecologist at the University of California, Santa Barbara, already famous for “The Tragedy of the Commons,” his 1968 essay in the journal Science. He published “Lifeboat Ethics: The Case against Helping the Poor” in the popular magazine Psychology Today in 1974, a year of intense fear about population and food: the 1973 Arab oil embargo had caused the “energy crisis” he mentions, poor harvests had sent world grain prices soaring in 1972–74, and famines struck the Sahel, Ethiopia, and Bangladesh. In November 1974 the United Nations World Food Conference in Rome discussed building international grain reserves, close to the “World Food Bank” Hardin attacks. He wrote as a neo-Malthusian, in the line of Thomas Malthus and of Paul Ehrlich’s best-seller The Population Bomb (1968), and he aimed the essay at “Spaceship Earth,” a popular environmentalist image (used by Kenneth Boulding and Buckminster Fuller) of one planet whose passengers must share.",
+"walk": [
+{
+"pg": 2,
+"title": "Spaceship ethics vs. lifeboat ethics",
+"anchor": "In their enthusiastic but unrealistic generosity, they confuse the ethics of a spaceship with those of a lifeboat",
+"says": "Hardin starts from the environmentalists’ “spaceship” image (we all share one planet, so no one may take more than a fair share) and asks whether everyone really has “an equal right to an equal share.” A real spaceship would need a captain, he says, and Earth has none (the UN is “a toothless tiger”), so the better picture is that each rich nation is a lifeboat full of comparatively rich people while the world’s poor swim outside. Every lifeboat has a “limited capacity,” and the energy crisis shows the U.S. may already have exceeded its own.",
+"does": "This is rebuttal by replacement: instead of arguing against sharing head-on, he swaps his opponents’ metaphor for one in which sharing looks suicidal. Everything later depends on the reader accepting that a nation is a closed boat with a fixed capacity, so this is the first premise to question.",
+"page": 2,
+"boxes": [
+[
+0.2244,
+0.4472,
+0.5546,
+0.0427
+],
+[
+0.1381,
+0.479,
+0.3118,
+0.0305
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Three choices and the guilt reply",
+"anchor": "we could take them all into our boat, making a total of 150 in a boat designed for 60",
+"says": "With 50 people aboard, room for 60, and 100 swimmers begging to get in, taking everyone (as the Christian ideal of being “our brother’s keeper” or the Marxist “to each according to his needs” would require) sinks the boat: “Complete justice, complete catastrophe.” Admitting just 10 raises the question of which 10 and uses up the “safety factor,” so admitting none is “the only means of our survival.” To those who feel guilty he says, “Get out and yield your place to others”; the swimmer who takes the seat will feel no guilt, so the only result is that conscience leaves the boat.",
+"does": "The hypothetical is built like a puzzle with only one survivable answer, which makes refusal look like arithmetic rather than a moral choice. The guilt reply anticipates the reader’s discomfort and turns it against the guilty, but it shows only that individual guilt cannot fix the problem, not that refusing help is right.",
+"page": 3,
+"boxes": [
+[
+0.4936,
+0.1229,
+0.3735,
+0.0455
+],
+[
+0.1909,
+0.1436,
+0.312,
+0.0445
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "The reproduction gap",
+"anchor": "The people inside the lifeboats are doubling in numbers every 87 years",
+"says": "Hardin now adds “real world” numbers: the rich double every 87 years, the poor on average every 35. He imagines the U.S. (210 million people in 1973, growing 0.8 percent a year) pooling resources with 210 million people in seven poorer countries growing 3.3 percent a year (doubling every 21 years); after 87 years each American would be sharing with “more than eight people.” He concedes the trends may change but says U.S. growth will probably fall faster, and since reproduction is a “sovereign right,” the “philanthropic load” of sharing “can only increase.”",
+"does": "This turns a static picture (a full boat) into a dynamic one (a boat that fills faster every year), which is what makes sharing not just risky but self-defeating. He answers the obvious objection by conceding it and then turning it in his favor.",
+"page": 3,
+"boxes": [
+[
+0.7653,
+0.6636,
+0.0905,
+0.0369
+],
+[
+0.1497,
+0.6842,
+0.5117,
+0.0384
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "The tragedy of the commons",
+"anchor": "it takes only one less than everyone to ruin a system of voluntary restraint",
+"says": "Sharing fails, Hardin says, because it creates a commons. A farmer who owns a pasture keeps his herd within its carrying capacity because he alone suffers if it erodes; on a pasture open to all, the considerate herdsman who holds back only loses out to the selfish one, so “mutual ruin is inevitable if there are no controls.” Polluted air and water and collapsing ocean fisheries are his examples, and only “a responsible system of control” will save them.",
+"does": "This is the theoretical engine of the essay: once readers accept that an uncontrolled shared resource is always ruined, Hardin can label food aid and immigration “commons” and condemn them with the same logic. Note the two options he allows: private ownership or an uncontrolled free-for-all.",
+"page": 4,
+"boxes": [
+[
+0.6754,
+0.6929,
+0.1395,
+0.0569
+],
+[
+0.1361,
+0.7125,
+0.4778,
+0.059
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "Who really profits from food aid",
+"anchor": "a headline in the business magazine Forbes revealed the real power behind it",
+"says": "Hardin describes the proposed World Food Bank (nations deposit food according to ability and withdraw according to need), backed by Margaret Mead, U.N. Secretary General Kurt Waldheim, and Senators Kennedy and McGovern. He then examines Food for Peace (Public Law 480): taxpayers spent $7.9 billion on it from 1960 to 1970, while farmers, makers of machinery, fertilizer and pesticides, grain elevators, railroads, shipping lines, and a new government bureaucracy all profited. “Silent selfish interests” plus “highly vocal humanitarian apologists” made a powerful lobby, and he expects the same lobby to push for the food bank.",
+"does": "This argument about motives is meant to make readers suspicious of humanitarian language. Hardin then fairly concedes that selfish benefit “should not be a decisive argument” against a truly humanitarian program, and he pivots to consequences.",
+"page": 5,
+"boxes": [
+[
+0.6361,
+0.4045,
+0.2419,
+0.0256
+],
+[
+0.1615,
+0.4263,
+0.4702,
+0.0249
+]
+],
+"score": 1.0
+},
+{
+"pg": 7,
+"title": "No bailouts: famine as a “check”",
+"anchor": "the rate of their population growth would be periodically checked by crop failures and famines",
+"says": "Crop failures are certain, so “a wise and competent government” saves in good years, as Joseph taught Pharaoh; a food bank open “every time a need develops” means “slovenly rulers” never learn, and to the protest that hungry people are not to blame, Hardin answers that “the concept of blame is simply not relevant here.” Without outside food, poor countries’ growth would be checked by famine; with a food bank it continues “unchecked,” so in the long run the bank “increases the need without limit.” It is therefore “a commons in disguise,” in which “the less provident and less able will multiply at the expense of the abler and more provident,” and charity breeds “mistrust and antagonism rather than gratitude.”",
+"does": "This is the essay’s harshest claim, framed as “operational consequences” rather than blame so that sympathy for innocent victims seems beside the point. It joins the commons logic to the reproduction gap: aid removes the only brake on growth, so the boat fills faster.",
+"page": 7,
+"boxes": [
+[
+0.8181,
+0.0521,
+0.0287,
+0.0583
+],
+[
+0.2019,
+0.0695,
+0.6452,
+0.0596
+],
+[
+0.2001,
+0.0881,
+0.0732,
+0.057
+]
+],
+"score": 1.0
+},
+{
+"pg": 8,
+"title": "More food means more strain",
+"anchor": "every Indian life saved through medical or nutritional assistance from abroad diminishes the quality of life for those who remain",
+"says": "Even the Green Revolution (the Rockefeller- and Ford-funded “miracle rice” and “miracle wheat”) doesn’t help: whether it works is “possibly irrelevant,” and Rockefeller Foundation vice president Alan Gregg compared human growth to cancer, which demands food but is never cured by getting it. Every person born is “a draft” on food, air, water, forests, beaches, wildlife, scenery and solitude, so feeding more people lowers everything else per person. India, at 600 million and growing by 15 million a year, could reach 1.2 billion “in a mere 28 years,” and every life saved by foreign aid makes life worse for the rest.",
+"does": "Hardin anticipates the strongest practical rebuttal (“we can grow more food”) and answers it by widening carrying capacity from food to the whole environment. Here the cancer analogy and rhetorical questions (“will future generations of Indians thank us…?”) carry more weight than data.",
+"page": 8,
+"boxes": [
+[
+0.7772,
+0.5044,
+0.0518,
+0.0175
+],
+[
+0.1541,
+0.5227,
+0.6768,
+0.0201
+],
+[
+0.1521,
+0.5424,
+0.3861,
+0.0226
+]
+],
+"score": 1.0
+},
+{
+"pg": 9,
+"title": "Immigration moves people to the food",
+"anchor": "Unrestricted immigration, on the other hand, moves people to the food",
+"says": "Immigration is the commons people least want to discuss, Hardin says, because critics are called bigots; he admits past restrictions rested on ethnic slurs and claims of “inferior genetic stock” but says “There are other grounds.” With 400,000 legal and an estimated 600,000 illegal immigrants a year against a natural increase of 1.7 million, immigration supplies 19 to 37 percent of U.S. growth; setting aside the “quality” of immigrants, he argues only about quantity. A food bank moves food to people, immigration moves people to the food, and he backs closing the door with an anecdote about Japanese-American officials in Hawaii who want to save land for their grandchildren.",
+"does": "This extends the commons argument from food to people. The “quantity only” move is a preemptive rebuttal meant to make charges of bigotry “irrelevant,” and the Hawaii story is strategic: when descendants of immigrants argue for restriction, the position looks less like prejudice.",
+"page": 9,
+"boxes": [
+[
+0.4547,
+0.5213,
+0.442,
+0.0227
+],
+[
+0.1897,
+0.5412,
+0.1556,
+0.0251
+]
+],
+"score": 1.0
+},
+{
+"pg": 10,
+"title": "Pure justice vs. survival: the verdict",
+"anchor": "Clearly, the concept of pure justice produces an infinite regression to absurdity",
+"says": "To liberals who ask how people who are all immigrants can slam the door, Hardin concedes that Americans of non-Indian ancestry are “descendants of thieves,” but argues that returning the land would mean returning all the wealth derived from it, which is why law uses statutes of limitations; we must “begin the journey to tomorrow from the point where we are today.” Being generous with our own possessions differs from being generous with posterity’s, and since there is no world government to control reproduction and resources, “the sharing ethic of the spaceship is impossible.” Survival, he concludes, demands “the ethics of a lifeboat, harsh though they may be.”",
+"does": "A major concession followed by a reductio ad absurdum: he admits the injustice, then argues that taking justice all the way would undo everything, so it must yield to practicality. The closing appeal to posterity moves the moral spotlight from today’s poor to tomorrow’s grandchildren, letting harshness pose as responsibility.",
+"page": 10,
+"boxes": [
+[
+0.1158,
+0.6366,
+0.6687,
+0.0423
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "The lifeboat hypothetical: 50 people aboard, room for 60, 100 swimmers outside; taking all makes 150 in a boat built for 60.",
+"type": "hypothetical",
+"use": "Sharing with all the poor would destroy everyone, so rich nations must keep their safety factor and admit no one.",
+"eval": "Vivid and internally logical, but the conclusion is built into numbers Hardin chose: a fixed capacity of 60 and swimmers who outnumber passengers. Real nations are not sealed boats; their capacity depends on technology, trade, and how much each person consumes, so the example illustrates his view rather than proving it."
+},
+{
+"ev": "Population figures: rich nations double every 87 years, poor ones every 35 on average; the U.S. (210 million, 0.8 percent a year) vs. seven countries growing 3.3 percent a year (doubling in 21 years), leaving each American sharing with more than eight people after 87 years; 88 percent of today’s children are born poor.",
+"type": "statistic",
+"use": "Sharing will make the burden on the rich grow without limit.",
+"eval": "Precise and directly relevant, which gives the argument a scientific feel, but Hardin cites no sources and assumes rates stay fixed, which he himself admits they may not. His figures are also inconsistent: poor countries average a 35-year doubling time in one place and 2.5 percent a year (about 28 years) in another, yet his model uses a group growing at 3.3 percent, which exaggerates the gap."
+},
+{
+"ev": "Food for Peace (P.L. 480): $7.9 billion of taxpayer money from 1960 to 1970, $50 billion in other aid from 1948 to 1970, and a Forbes headline promising “Billions for U.S. Business”; farmers, equipment makers, grain elevators, railroads, and shippers all profited.",
+"type": "historical example",
+"use": "Humanitarian aid programs are driven by hidden selfish interests, and the same lobby will push for a World Food Bank.",
+"eval": "Concrete, checkable, and credible, since a business magazine boasting about profits is hard to dismiss. But it proves motive, not effect, as Hardin concedes; nothing in it shows that the food harmed recipients or raised their birth rates."
+},
+{
+"ev": "Alan Gregg, a vice president of the Rockefeller Foundation, likened human growth to cancer: “cancerous growths demand food; but, as far as I know, they have never been cured by getting it.”",
+"type": "expert testimony",
+"use": "Increasing food production (the Green Revolution) only feeds harmful growth.",
+"eval": "Clever choice of source, because Gregg worked inside the foundation that funded the Green Revolution. Still, it is an analogy, not data, and comparing people to a disease is emotionally loaded and assumes the very conclusion it is supposed to support; Hardin also calls the evidence on whether the Green Revolution works “possibly irrelevant,” sidestepping facts that could cut against him."
+},
+{
+"ev": "India: 600 million people growing by 15 million a year, forests a small fraction of what they were three centuries ago, and a projected 1.2 billion “in a mere 28 years.”",
+"type": "statistic",
+"use": "Every life saved by foreign aid lowers the quality of life for those who remain.",
+"eval": "Concrete and relevant to the claim that more people mean more environmental strain. As a prediction it overreached: India passed 1.2 billion only around 2011, well over 28 years later, and over that period its food production and life expectancy rose rather than collapsed; Hardin also never shows that foreign aid, rather than India’s own falling death rate, drove the growth."
+},
+{
+"ev": "At a meeting of Hawaiian officials in Honolulu, a speaker of Japanese ancestry asked what right they had to give away land “we hope to pass on to our grandchildren” by bringing more people from Japan.",
+"type": "personal experience",
+"use": "Even descendants of immigrants recognize that limited land justifies closing the door to immigration.",
+"eval": "Rhetorically smart, because the speaker’s own ancestry deflects the charge of bigotry. As evidence it is weak: one unnamed speaker remembered by Hardin, and small islands with “only so much room” are a poor model for a continental nation."
+}
+],
+"assume": [
+"A nation’s carrying capacity is fixed like the seats in a boat; this matters because if capacity can grow through technology and trade, or if rich nations can consume less, the swamping catastrophe is not inevitable.",
+"Poor people’s birth rates will stay high unless famine checks them; this matters because if better-fed, healthier, more educated families choose to have fewer children, aid could shrink the “philanthropic load” instead of multiplying it.",
+"The rich are in the boat because they are “abler and more provident,” so today’s distribution of wealth is a fair starting point; this matters because if rich nations’ wealth partly came from poor ones (which his “descendants of thieves” concession hints at), refusing to share is not neutral self-protection."
+],
+"objections": [
+{
+"obj": "The lifeboat is a false analogy. Nations are not sealed boats: rich nations import food, fuel, and minerals from poor ones and use far more resources per person, so the heaviest load on the planet’s carrying capacity comes from the passengers, not the swimmers.",
+"reply": "Hardin could answer that borders and sovereignty make nations work like separate boats whatever their trade, and that “every human born” is a draft on the environment. But he himself says “per-capita conversion of natural resources into pollutants” makes the commons worse, and by that measure an extra rich person strains the environment more than an extra poor one, so his reply does not fully work."
+},
+{
+"obj": "Aid can lower population growth. When child deaths fall, incomes rise, and women gain education, families have fewer children; since the 1970s world birth rates have fallen by about half, so feeding and treating the poor need not be something that “increases the need without limit.”",
+"reply": "Hardin anticipates part of this (“this discussion assumes that current population trends will continue … Quite so”) but answers only that U.S. growth will fall faster and that reproduction is a “sovereign right” no one can control. He never engages the mechanism by which security reduces births, and he waves away the Green Revolution’s results as “possibly irrelevant,” so on this point later history has largely undercut him."
+}
+],
+"model": {
+"q1": "Hardin argues that rich nations should behave like the passengers of a lifeboat with limited room: because poor nations’ populations grow much faster and any shared resource is ruined like a “commons,” food aid through a World Food Bank and unrestricted immigration would only enlarge the problem and sink everyone. To protect their survival and their descendants’ environment, rich nations should refuse such sharing, however harsh that seems.",
+"q2": "Hardin first replaces the “spaceship” metaphor with a lifeboat: Earth has no captain, so each rich nation is a boat of limited capacity surrounded by poor swimmers. This sets up his hypothetical: taking in all the swimmers sinks the boat (“complete justice, complete catastrophe”), so keeping a safety factor is the only way to survive. Building on this, he argues the danger grows over time, because the poor double every 21 to 35 years and the rich every 87. He then explains why sharing fails: it creates a “tragedy of the commons,” where no one has a reason to restrain use. Applying this, he calls a World Food Bank “a commons in disguise”: aid removes poor governments’ incentive to save, lets population grow until famine is only postponed, and, as India shows, strains the whole environment. Extending the same logic, immigration “moves people to the food.” To answer the objection that Americans are descendants of immigrants and thieves, he argues that “pure justice” leads to absurdity, concluding that posterity demands lifeboat ethics.",
+"q3": "Hardin’s strongest evidence is his population data. The contrast between a U.S. doubling time of 87 years and 21 years for seven poorer countries growing 3.3 percent a year is directly relevant to his claim that sharing will grow “without limit,” and the precise figures lend credibility. However, the projection assumes current rates will hold, which Hardin admits may not happen, and the group he models grows faster than his own 2.5 percent average for poor countries, exaggerating the gap. His Food for Peace example is concrete and credible ($7.9 billion of taxpayer money and a Forbes headline promising “Billions for U.S. Business”), but it shows only that aid served selfish interests, not that it harmed recipients, a limit Hardin concedes. His weakest support is analogy standing in for data: the lifeboat with room for exactly 60 and Alan Gregg’s comparison of human growth to cancer are vivid, but their conclusions are built into their assumptions. Overall, the evidence effectively conveys the urgency of overpopulation but does not prove that aid causes ruin, because its key predictions rest on trends assumed never to change."
+},
+"essay": [
+"Although Hardin and Peter Singer both judge actions by their consequences, Singer makes the stronger case: Hardin’s claim that aid only multiplies the poor rests on the assumption that birth rates never fall, while Singer’s demand that we give up luxuries to save lives depends on no such forecast.",
+"Hardin treats the line between the rich in the boat and the poor in the water as a natural fact of carrying capacity, but Joseph Stiglitz’s argument that inequality is “created” by policy and rent seeking suggests that who sits in the boat is itself a political choice, so the real ethical question is not whether to share but whether the rules that decide who is rich are fair.",
+"Hardin improves on Malthus by adding a mechanism, the tragedy of the commons, that explains why shared resources are overused, yet both arguments fail for the same reason: they treat the birth rates of the poor as fixed rather than as something that changes when people become more secure."
 ],
 "imgs": [
 {
