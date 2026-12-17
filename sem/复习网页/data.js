@@ -4592,6 +4592,261 @@ window.DATA = {
 "Judging actions by their consequences (greatest good)."
 ]
 ],
+"context": "Peter Singer (born 1946) is an Australian philosopher and a leading utilitarian, meaning he judges actions by their consequences. In his 1972 essay “Famine, Affluence, and Morality” he had already argued that if we can prevent something very bad without sacrificing anything of comparable moral importance, we ought to do it; this 1999 piece makes the same case for a general audience. It appeared in The New York Times Magazine on September 5, 1999, the month he began teaching at Princeton, where his appointment was drawing protests over his views on euthanasia for severely disabled infants. It was written during the U.S. economic boom of the late 1990s, when consumer spending was high while, by Singer’s figures, U.S. foreign aid was only 0.09 percent of GNP. He takes his central example and his $200 estimate from Peter Unger’s 1996 book Living High and Letting Die, and he later expanded the argument into the book The Life You Can Save (2009).",
+"walk": [
+{
+"pg": 1,
+"title": "Dora’s choice in Central Station",
+"anchor": "In the Brazilian film Central Station, Dora is a retired schoolteacher who makes ends meet",
+"says": "In the film, Dora, a retired schoolteacher who gets by writing letters for people who cannot read, delivers a homeless 9-year-old boy for $1,000 and buys a TV; when she learns he will be killed and his organs sold, she resolves the next morning to take him back. Singer adds that if she had shrugged (“he was only a street kid”), audiences would see her as “a monster”; she “redeems herself only by being prepared to bear considerable risks to save the boy.”",
+"does": "The opening case fixes a moral intuition nearly every reader shares, that trading a child’s life for a consumer good is monstrous, so that Singer can later turn it against the reader. Notice that Dora’s $1,000 matches the price of the suit he later says “could save five children's lives.”",
+"page": 1,
+"boxes": [
+[
+0.0564,
+0.6294,
+0.6506,
+0.0175
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "From Dora to the American consumer",
+"anchor": "what is the ethical distinction between a Brazilian who sells a homeless child to organ peddlers",
+"says": "Audiences who condemn Dora go home to comfort: the average U.S. family spends “almost one-third of its income” on things no more necessary than her TV (restaurants, stylish clothes, beach resorts), money that could mean “the difference between life and death” for children. Singer asks what separates Dora from an American who upgrades a TV instead of donating, and concedes real differences: sending a child to death “when he is standing right in front of you” takes “a chilling kind of heartlessness.” Still, as a utilitarian he judges the outcome “just as bad.”",
+"does": "This states the essay’s central question and makes its first concession. Singer then lowers the bar so non-utilitarians can follow: at the very least there is “a troubling incongruity” in condemning Dora but not the consumer, a modest claim that prepares the stronger case to come.",
+"page": 2,
+"boxes": [
+[
+0.3451,
+0.1541,
+0.591,
+0.016
+],
+[
+0.0583,
+0.1759,
+0.1233,
+0.0146
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Bob and the Bugatti",
+"anchor": "Bob is close to retirement. He has invested most of his savings in a very rare and valuable old car",
+"says": "Singer paraphrases a hypothetical from philosopher Peter Unger’s 1996 book Living High and Letting Die: Bob’s uninsured Bugatti holds most of his retirement savings. A runaway train will kill a child unless Bob throws a switch that diverts it onto the siding where the car is parked; he doesn’t, the child dies, and Bob enjoys his car for years. “Most of us will immediately respond” that Bob acted gravely wrong.",
+"does": "Because Dora’s case differed from the reader’s in obvious ways, Singer needs a cleaner test. Bob keeps the core of the dilemma (a life against a cherished possession) while stripping away the features that made Dora’s act worse.",
+"page": 2,
+"boxes": [
+[
+0.0583,
+0.5377,
+0.7134,
+0.0161
+]
+],
+"score": 1.0
+},
+{
+"pg": 2,
+"title": "Unger’s $200 estimate",
+"anchor": "Unger called up some experts and used the information they provided to offer some plausible estimates",
+"says": "Like Bob, we can save children by giving to Unicef or Oxfam America. Unger’s estimate, which includes fundraising, administrative, and delivery costs, is that $200 “would help a sickly 2-year-old transform into a healthy 6-year-old,” and he even prints the toll-free numbers for donating by credit card. Singer focuses on children because “no one can argue that children have brought their poverty on themselves.”",
+"does": "The $200 figure is the bridge between the hypothetical and real life: it turns the question of whether Bob should throw the switch into the question of whether you should give $200 Choosing children closes off the objection that the poor deserve their poverty.",
+"page": 2,
+"boxes": [
+[
+0.7949,
+0.8881,
+0.113,
+0.0174
+],
+[
+0.0564,
+0.9113,
+0.6175,
+0.0175
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Bob is more like us than Dora",
+"anchor": "Bob's situation resembles that of people able but unwilling to donate to overseas aid",
+"says": "Unlike Dora, Bob never looked into the child’s eyes; the child was “a complete stranger” and far away, and Bob did not mislead him or start the chain of events that endangered him. In every one of these respects Bob is like the person who can donate but doesn’t. So “If you still think that it was very wrong of Bob not to throw the switch,” it is hard to deny that it is “also very wrong not to send money.”",
+"does": "This is the core analogy, framed as a conditional: if Bob was wrong, so are you. Singer’s escape clause (“Unless, that is, there is some morally important difference... that I have overlooked”) invites the reader to find one, which organizes the rest of the essay as a series of rebuttals.",
+"page": 3,
+"boxes": [
+[
+0.1253,
+0.2441,
+0.6115,
+0.0161
+]
+],
+"score": 1.0
+},
+{
+"pg": 3,
+"title": "Rebutting uncertainty and the crowd",
+"anchor": "To answer this question affirmatively is to endorse follow-the-crowd ethics",
+"says": "Two possible differences fail. Aid is uncertain, but Unger’s $200 already rests on “conservative assumptions” about how much money reaches its target; and although “hundreds of millions” could give $200 while only Bob can save his child, imagining Carol, Dave, Emma, and others down to Ziggy all sacrificing children for their cars would not excuse Bob. That is “follow-the-crowd ethics,” the kind that led many Germans “to look away” from Nazi atrocities, so non-donors act “at least as badly as Bob,” and readers should donate $200 “before reading further.”",
+"does": "A rebuttal by counterexample: extending the hypothetical to many Bobs shows that a duty is not diluted by being shared. The call to pick up the phone ends the first stage of the argument with a modest conclusion: give $200.",
+"page": 3,
+"boxes": [
+[
+0.6693,
+0.6191,
+0.1803,
+0.0161
+],
+[
+0.0564,
+0.6423,
+0.3986,
+0.0164
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "There’s the rub: no stopping point",
+"anchor": "Since there are a lot of desperately needy children in the world, there will always be another child",
+"says": "Singer immediately raises the stakes: the money for a restaurant dinner could also save a child, and since there will always be another child, when can you stop? He tests the limit on Bob: should he still throw the switch if it cost him a toe, a foot, a whole leg? Most people would excuse Bob only when the sacrifice becomes “very significant indeed,” and the equivalent for most middle-class Americans “could easily be more like $200,000.”",
+"does": "Here the argument turns from a small duty ($200) to a radical one, using the reader’s own judgment of Bob as the measuring stick. Singer admits “we can’t decide moral issues by taking opinion polls,” but uses the intuition to show the bar is far higher than readers assumed.",
+"page": 4,
+"boxes": [
+[
+0.3495,
+0.0494,
+0.5471,
+0.0131
+],
+[
+0.0583,
+0.0712,
+0.1786,
+0.0147
+]
+],
+"score": 1.0
+},
+{
+"pg": 4,
+"title": "Too demanding? Fair share? Government?",
+"anchor": "should it prevail if we know that others are not doing their fair share and that children will die preventable deaths",
+"says": "Singer concedes that a world where wealthy Americans give most of their wealth to strangers is unlikely, and he wouldn’t chastise someone giving 10 percent, since praise and blame follow “normal behavior”; still, such people “should be doing much more.” To “why should I give more than my fair share?” and “the Government ought to increase its overseas aid,” he answers with the real world: U.S. aid is 0.09 percent of GNP, far below the UN target of 0.7 percent (Japan 0.22, Denmark 0.97), so extra giving still saves lives, and insisting on a fair share would be “taking fairness too far.”",
+"does": "Concession plus rebuttal: separating what deserves blame from what we ought to do lets Singer sound reasonable without lowering his standard. The aid statistics move the debate from an ideal world to “the real world,” where the fair-share limit no longer holds.",
+"page": 4,
+"boxes": [
+[
+0.5102,
+0.8386,
+0.3977,
+0.0146
+],
+[
+0.0564,
+0.8605,
+0.4613,
+0.016
+]
+],
+"score": 1.0
+},
+{
+"pg": 5,
+"title": "The Singer solution and the last turn",
+"anchor": "whatever money you're spending on luxuries, not necessities, should be given away",
+"says": "Everyone “with wealth surplus to his or her essential needs” should give “most of it” to people in life-threatening poverty; using a Conference Board figure ($30,000 in necessities for a $50,000 household), he sets donations near $20,000, or $70,000 for a $100,000 household. Evolutionary psychologists may be right that people won’t do this, but they “would be wrong to draw a moral conclusion from those facts.” The essay ends: Bob “was not unlucky at all. We are all in that situation.”",
+"does": "The formula makes the abstract duty concrete, the is/ought distinction answers the final objection (human nature), and the last line completes the analogy: the reader was Bob all along.",
+"page": 5,
+"boxes": [
+[
+0.4797,
+0.2295,
+0.4601,
+0.0177
+],
+[
+0.0564,
+0.2527,
+0.1635,
+0.0164
+]
+],
+"score": 1.0
+}
+],
+"evidence": [
+{
+"ev": "Dora in the Brazilian film Central Station, who delivers a homeless 9-year-old for $1,000, spends some of it on a TV, then takes him back after learning he will be killed for his organs.",
+"type": "analogy",
+"use": "Trading a child’s life for a non-essential purchase is monstrous, and the American consumer’s spending raises the same moral question.",
+"eval": "Relevant because it captures an intuition nearly every reader shares, and it is vivid. But it is fiction, and Singer himself concedes the disanalogies: Dora deceives the boy, sets his danger in motion, and faces him in person, so the case supports only “a troubling incongruity,” not equivalence."
+},
+{
+"ev": "Peter Unger’s Bob, who lets a runaway train kill a child rather than divert it onto the siding where his uninsured Bugatti, most of his retirement savings, is parked.",
+"type": "hypothetical",
+"use": "Failing to donate money that could save a child is as wrong as Bob’s refusal to throw the switch.",
+"eval": "The strongest support for his logic because it is controlled: the child is a distant stranger and Bob did not create the danger, exactly as with a non-donor, and it comes from a published philosopher. Its limit is that Bob’s rescue is certain, immediate, and his alone, while a donation’s effect is probabilistic and shared by millions, differences Singer must then argue away."
+},
+{
+"ev": "Unger’s estimate, built from information supplied by experts he consulted, that $200 donated to Unicef or Oxfam America “would help a sickly 2-year-old transform into a healthy 6-year-old,” counting fundraising, administrative, and delivery costs.",
+"type": "statistic",
+"use": "Ordinary readers have the same power as Bob: $200 can save a child’s life.",
+"eval": "This is the hinge of the whole argument, and it is fairly credible: it includes overhead and, Singer says, rests on “conservative assumptions” about how much aid reaches its target. But it is secondhand (Singer reports Unger, who reports unnamed experts) with no method shown, and it dates from a 1996 book; if the number is wrong, the analogy to Bob weakens."
+},
+{
+"ev": "Household spending figures: the average U.S. family spends “almost one-third of its income” on non-necessities (no source given), and a $50,000 household spends about $30,000 on necessities, according to the Conference Board, “a nonprofit economic research organization.”",
+"type": "statistic",
+"use": "Most Americans have a large surplus, so a $50,000 household should give about $20,000 and a $100,000 household about $70,000.",
+"eval": "The Conference Board is a named research source, which strengthens the formula. But the one-third figure is unsourced, “around $30,000” is an average that ignores family size, location, and health costs, and the claim that it “holds for higher incomes as well” has no support at all."
+},
+{
+"ev": "Official aid figures: the U.S. gives 0.09 percent of GNP, far below the UN-recommended 0.7 percent and “not even half of Japan’s 0.22 percent or a tenth of Denmark’s 0.97 percent.”",
+"type": "statistic",
+"use": "Government will not do the job, so private giving beyond a “fair share” still saves lives.",
+"eval": "Precise, comparative, and checkable, so it effectively answers the objection that the government ought to handle aid. Its limit is scope: it measures only government aid, not private giving, and it predicts only what will happen “at least in the next year.”"
+},
+{
+"ev": "The comparison of “follow-the-crowd ethics” to the ethics that “led many Germans to look away when the Nazi atrocities were being committed.”",
+"type": "historical example",
+"use": "The fact that most people don’t give does not excuse anyone who can.",
+"eval": "Relevant to the logical point (responsibility is not diluted because others also fail), and the case is universally known. But it is extreme and emotionally loaded: comparing readers who skip a donation to bystanders of atrocities may feel exaggerated and alienate the very audience he is trying to persuade."
+}
+],
+"assume": [
+"That distance and relationship make no moral difference: a child you will never meet counts as much as one nearby. Many readers believe they owe more to family, neighbors, and fellow citizens, and if such special obligations are legitimate, the reader’s situation is not Bob’s.",
+"That money given reliably becomes lives saved, without long-term harm. Singer addresses whether aid reaches its target, but not whether saving lives today removes the causes of poverty or creates dependency (Hardin’s worry), and his equation of luxury spending with letting a child die rests on this.",
+"That a clear, shared line can be drawn between “necessities” and “luxuries.” His formula (give everything beyond about $30,000) depends on it, yet what is necessary varies by family, place, and culture; Paz, for example, would count a village fiesta as a need."
+],
+"objections": [
+{
+"obj": "The demandingness objection: giving away $70,000 of a $100,000 income, indeed everything not strictly necessary, leaves no room for personal goals, family, culture, or saving. A morality almost no one can live by is not a real duty, and it may lead people to give nothing at all, shrugging that it is “fine for saints but not for them.”",
+"reply": "Singer raises this objection himself. He concedes such a world is unlikely and that he wouldn’t chastise someone giving 10 percent, because praise and blame track “normal behavior”; but what we ought to do is a separate question, and the fact that human nature isn’t altruistic enough cannot answer it (evolutionary psychologists “would be wrong to draw a moral conclusion from those facts”). Logically the is/ought reply holds, but practically it concedes the worry: his hope that knowing the standard is “the first step” is not evidence that a demanding standard produces more giving than a moderate one."
+},
+{
+"obj": "The disanalogy objection: Bob faces a one-time emergency with a certain outcome that only he can prevent, while global poverty is chronic, has structural causes (Stiglitz) and population pressures (Hardin), and aid’s effects are uncertain and spread across millions of possible donors. Refusing to give is therefore not like refusing to throw the switch.",
+"reply": "Singer answers parts of this. On uncertainty, Unger’s $200 already uses “conservative assumptions”; on shared responsibility, the many-Bobs variation (Carol through Ziggy) shows that others’ failure doesn’t excuse you; on fair share, others aren’t giving, so extra money still saves lives. The replies are strong on the many-donors point but thinner on uncertainty, since they rest on one secondhand estimate, and he never addresses whether saving a child today changes the conditions that will endanger the next one."
+}
+],
+"model": {
+"q1": "Singer argues that anyone with money beyond what they need for necessities is morally obligated to give most of it to aid organizations that save people from life-threatening poverty. Because about $200 can save a child’s life, spending that money on luxuries such as a better TV, dinners out, or a new suit is morally comparable to Bob letting a child die to save his Bugatti, and the fact that almost no one else gives that much is no excuse.",
+"q2": "Singer first uses the film character Dora, whom audiences would call a monster for trading a boy’s life for a TV, to fix an intuition readers already hold. He then turns it on them: since Americans spend about a third of their income on non-necessities, what separates them from Dora? Conceding that Dora’s case differs because the child stands before her, he introduces Unger’s Bob, a case built to remove those differences. Unger’s $200 estimate links Bob to the reader: if Bob was wrong not to save the child, so is anyone who keeps $200. To answer the objections that aid is uncertain and that millions of others could give, he cites Unger’s conservative assumptions and rejects “follow-the-crowd ethics.” Building on this, he argues there is no stopping point at $200, and that neither a “fair share” nor government aid limits the duty, because others are not giving. This leads to his formula (give away whatever is spent on luxuries) and the final claim that we are all Bob.",
+"q3": "Singer’s central evidence is Peter Unger’s estimate that $200 can help “a sickly 2-year-old transform into a healthy 6-year-old.” It is highly relevant because it converts the reader’s spending into lives and connects the Bob hypothetical to real choices. It is fairly credible: Unger consulted experts and counted fundraising, administrative, and delivery costs under “conservative assumptions.” But it is secondhand, the experts are unnamed, no method is shown, and the whole analogy rests on this one number. The Conference Board figure ($30,000 in necessities for a $50,000 household) comes from a named research organization, yet Singer’s claim that it “holds for higher incomes as well” is unsupported, and his “almost one-third of its income” statistic has no source. The aid figures (U.S. 0.09 percent of GNP versus the UN’s 0.7 percent target) are specific and verifiable and effectively answer the objection that the government should handle aid. The Dora and Bob cases are hypotheticals, not facts; they persuade because they are carefully controlled, but they simplify the uncertainty of real aid. Overall, the evidence convincingly shows that small sums can save lives but is too thin to justify his exact dollar formula."
+},
+"essay": [
+"Singer is right that distance does not reduce our duty to a dying child, but Hardin exposes the weak point in his case: an argument for giving away most of our income must show that aid reduces suffering over time, not only that $200 can save one life today.",
+"Because Stiglitz shows that extreme inequality is created by rules that favor those at the top, Singer’s solution, voluntary charity by individuals, treats a political problem as a matter of private conscience; the affluent would meet their obligation better by supporting changes to those rules than by writing checks.",
+"Luke 16 and Singer agree that the comfortable will be judged by how they treat the suffering at their gate, but Singer’s secular version is more demanding because it removes the gate: if distance does not matter, every reader with surplus money stands where the rich man stood before Lazarus."
+],
 "imgs": [
 {
 "pg": 1,
